@@ -1,6 +1,8 @@
 package com.tvquizlock.mvp.service
 
 import android.accessibilityservice.AccessibilityService
+import android.content.Context
+import android.media.AudioManager
 import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
 
@@ -8,8 +10,8 @@ import android.view.accessibility.AccessibilityEvent
  * Accessibility service. Two jobs, both active ONLY while the lock is on
  * (flag set by QuizLockActivity / TimerService via SharedPreferences):
  *  1. Swallow BACK so the child cannot back out of the lock screen.
- *  2. Inject KEYCODE_MEDIA_PAUSE into the video app underneath, so the
- *     video actually pauses instead of playing muted behind the overlay.
+ *  2. Send KEYCODE_MEDIA_PAUSE so the video underneath actually pauses
+ *     instead of playing muted behind the overlay.
  * Config: res/xml/accessibility_service_config.xml. The service does
  * nothing when the lock is off — it must not interfere with normal viewing.
  */
@@ -20,11 +22,9 @@ class QuizAccessibilityService : AccessibilityService() {
     }
 
     fun requestPause() {
-        // dispatchKeyEvent is protected, so this must be an instance method.
-        // Some vendor players ignore it — overlay + mute is the fallback,
-        // see OverlayLockService. Do not use shell/input commands here.
-        dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PAUSE))
-        dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_MEDIA_PAUSE))
+        val am = getSystemService(Context.AUDIO_SERVICE) as? AudioManager ?: return
+        am.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PAUSE))
+        am.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_MEDIA_PAUSE))
     }
 
     override fun onAccessibilityEvent(event: AccessibilityEvent?) { /* monitoring only */ }
