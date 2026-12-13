@@ -45,12 +45,6 @@ class LauncherActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_launcher)
-        // First run -> permission wizard blocks everything until 5/5 granted.
-        if (!PermissionWizardActivity.allGranted(this)) {
-            startActivity(Intent(this, PermissionWizardActivity::class.java))
-            return
-        }
-        TimerService.start(this)
         bindVideoEntries()
         findViewById<Button>(R.id.btn_supported_tvs).setOnClickListener {
             startActivity(Intent(this, SupportedTvsActivity::class.java))
@@ -59,10 +53,36 @@ class LauncherActivity : AppCompatActivity() {
             Toast.makeText(this, "内置视频 Week 2 接入，当前仅支持已安装的视频 App", Toast.LENGTH_SHORT).show()
         }
         findViewById<View>(R.id.corner_hotspot).setOnClickListener { onCornerTap() }
+        findViewById<Button>(R.id.btn_parent_settings).setOnClickListener {
+            startActivity(Intent(this, ParentSettingsActivity::class.java))
+        }
+    }
+
+    private var routedFirstRun = false
+
+    private fun routeFirstRun() {
+        if (routedFirstRun) return
+        val prefs = getSharedPreferences("quiz", MODE_PRIVATE)
+        if (!prefs.getBoolean("setup_done", false)) {
+            routedFirstRun = true
+            startActivity(
+                Intent(this, ParentSettingsActivity::class.java)
+                    .putExtra("first_setup", true)
+            )
+            return
+        }
+        if (!PermissionWizardActivity.allGranted(this)) {
+            routedFirstRun = true
+            startActivity(Intent(this, PermissionWizardActivity::class.java))
+            return
+        }
+        TimerService.start(this)
     }
 
     override fun onResume() {
         super.onResume()
+        routedFirstRun = false
+        routeFirstRun()
         updateRemaining()
     }
 
