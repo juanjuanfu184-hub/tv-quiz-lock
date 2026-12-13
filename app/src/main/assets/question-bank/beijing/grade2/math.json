@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g2-math-01",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "9 × 2 = ?",
+    "options": [
+      "22",
+      "20",
+      "16",
+      "18"
+    ],
+    "answerIndex": 3,
+    "explanation": "9乘2等于18。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-02",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "8 × 3 = ?",
+    "options": [
+      "28",
+      "22",
+      "26",
+      "24"
+    ],
+    "answerIndex": 3,
+    "explanation": "8乘3等于24。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-03",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "6 × 8 = ?",
+    "options": [
+      "46",
+      "48",
+      "52",
+      "50"
+    ],
+    "answerIndex": 1,
+    "explanation": "6乘8等于48。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-04",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "3 × 2 = ?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "3乘2等于6。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-05",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "8 × 7 = ?",
+    "options": [
+      "60",
+      "54",
+      "56",
+      "58"
+    ],
+    "answerIndex": 2,
+    "explanation": "8乘7等于56。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-06",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "6 × 3 = ?",
+    "options": [
+      "20",
+      "22",
+      "18",
+      "16"
+    ],
+    "answerIndex": 2,
+    "explanation": "6乘3等于18。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-07",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "2 × 3 = ?",
+    "options": [
+      "8",
+      "10",
+      "4",
+      "6"
+    ],
+    "answerIndex": 3,
+    "explanation": "2乘3等于6。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-08",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "7 × 7 = ?",
+    "options": [
+      "47",
+      "51",
+      "49",
+      "53"
+    ],
+    "answerIndex": 2,
+    "explanation": "7乘7等于49。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-09",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "4 × 6 = ?",
+    "options": [
+      "26",
+      "28",
+      "22",
+      "24"
+    ],
+    "answerIndex": 3,
+    "explanation": "4乘6等于24。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-10",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "4 × 3 = ?",
+    "options": [
+      "14",
+      "10",
+      "16",
+      "12"
+    ],
+    "answerIndex": 3,
+    "explanation": "4乘3等于12。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-11",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "认识长度单位",
+    "stem": "1米等于多少厘米？",
+    "options": [
+      "10厘米",
+      "50厘米",
+      "100厘米",
+      "1000厘米"
+    ],
+    "answerIndex": 2,
+    "explanation": "1米=100厘米。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-12",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "认识时间",
+    "stem": "1小时等于多少分钟？",
+    "options": [
+      "30分钟",
+      "45分钟",
+      "60分钟",
+      "90分钟"
+    ],
+    "answerIndex": 2,
+    "explanation": "1小时=60分钟。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g2-math-13",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "44 + 54 = ?",
+    "options": [
+      "97",
+      "98",
+      "100",
+      "99"
+    ],
+    "answerIndex": 1,
+    "explanation": "44加54等于98。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g2-math-14",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "68 + 18 = ?",
+    "options": [
+      "86",
+      "85",
+      "87",
+      "88"
+    ],
+    "answerIndex": 0,
+    "explanation": "68加18等于86。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g2-math-15",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "90 + 6 = ?",
+    "options": [
+      "97",
+      "98",
+      "95",
+      "96"
+    ],
+    "answerIndex": 3,
+    "explanation": "90加6等于96。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g2-math-16",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "58 + 26 = ?",
+    "options": [
+      "86",
+      "83",
+      "85",
+      "84"
+    ],
+    "answerIndex": 3,
+    "explanation": "58加26等于84。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g2-math-17",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "每排有5个座位，8排一共有多少个座位？",
+    "options": [
+      "37",
+      "46",
+      "43",
+      "40"
+    ],
+    "answerIndex": 3,
+    "explanation": "5×8=40，一共40个。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g2-math-18",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "14 + 34 = ?",
+    "options": [
+      "48",
+      "50",
+      "49",
+      "47"
+    ],
+    "answerIndex": 0,
+    "explanation": "14+34=48。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g2-math-19",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "36 + 24 = ?",
+    "options": [
+      "62",
+      "59",
+      "61",
+      "60"
+    ],
+    "answerIndex": 3,
+    "explanation": "36+24=60。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g2-math-20",
+    "city": "beijing",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "16 + 25 = ?",
+    "options": [
+      "41",
+      "42",
+      "43",
+      "40"
+    ],
+    "answerIndex": 0,
+    "explanation": "16+25=41。",
+    "difficulty": 3
+  }
+]

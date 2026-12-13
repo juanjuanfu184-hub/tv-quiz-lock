@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g2-chinese-01",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "“明亮”的反义词是？",
+    "options": [
+      "黑暗",
+      "光明",
+      "清楚",
+      "闪亮"
+    ],
+    "answerIndex": 0,
+    "explanation": "“明亮”的反义词是“黑暗”。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-chinese-02",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "句子排序与标点",
+    "stem": "“广州是广东省的省会”这句话应该用什么标点结尾？",
+    "options": [
+      "逗号",
+      "句号",
+      "问号",
+      "感叹号"
+    ],
+    "answerIndex": 1,
+    "explanation": "陈述句用句号。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-03",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
+    "stem": "“春眠不觉晓”中的“春眠”指什么？",
+    "options": [
+      "春天的睡眠",
+      "夏天的睡眠",
+      "秋天的睡眠",
+      "冬天的睡眠"
+    ],
+    "answerIndex": 0,
+    "explanation": "“春眠”指春天的睡眠。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-04",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "广州的“骑楼”指的是什么？",
+    "options": [
+      "楼下可以走路的楼房",
+      "高楼",
+      "平房",
+      "地下室"
+    ],
+    "answerIndex": 0,
+    "explanation": "骑楼是楼下留出人行道的楼房，岭南特色。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-05",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "“一（ ）红花”填什么量词？",
+    "options": [
+      "条",
+      "朵",
+      "只",
+      "头"
+    ],
+    "answerIndex": 1,
+    "explanation": "“一朵红花”是正确搭配。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-chinese-06",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与多音字",
+    "stem": "“珠江”的“珠”读？",
+    "options": [
+      "zhū",
+      "zhu",
+      "zhú",
+      "zhù"
+    ],
+    "answerIndex": 0,
+    "explanation": "“珠”读 zhū。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g2-chinese-07",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "句子排序与标点",
+    "stem": "有疑问的句子句末用什么标点？",
+    "options": [
+      "句号",
+      "逗号",
+      "问号",
+      "顿号"
+    ],
+    "answerIndex": 2,
+    "explanation": "疑问句句末用问号。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-08",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与多音字",
+    "stem": "“乐”在“音乐”中读？",
+    "options": [
+      "lè",
+      "yuè",
+      "yào",
+      "lào"
+    ],
+    "answerIndex": 1,
+    "explanation": "“音乐”的“乐”读 yuè。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-09",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "“一（ ）小河”填什么量词？",
+    "options": [
+      "条",
+      "只",
+      "个",
+      "朵"
+    ],
+    "answerIndex": 0,
+    "explanation": "“一条小河”是正确搭配。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-chinese-10",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "“高兴”的近义词是？",
+    "options": [
+      "难过",
+      "伤心",
+      "快乐",
+      "生气"
+    ],
+    "answerIndex": 2,
+    "explanation": "“高兴”的近义词是“快乐”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-11",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
+    "stem": "《春晓》的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "孟浩然",
+      "王维"
+    ],
+    "answerIndex": 2,
+    "explanation": "《春晓》是孟浩然的诗。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-chinese-12",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
+    "stem": "“欲穷千里目”的下一句是？",
+    "options": [
+      "白日依山尽",
+      "黄河入海流",
+      "更上一层楼",
+      "处处闻啼鸟"
+    ],
+    "answerIndex": 2,
+    "explanation": "《登鹳雀楼》：欲穷千里目，更上一层楼。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-chinese-13",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "“美丽”的近义词是？",
+    "options": [
+      "丑陋",
+      "漂亮",
+      "难看",
+      "安静"
+    ],
+    "answerIndex": 1,
+    "explanation": "“美丽”的近义词是“漂亮”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-14",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与多音字",
+    "stem": "“乐”在“快乐”中读？",
+    "options": [
+      "yuè",
+      "lè",
+      "yào",
+      "lào"
+    ],
+    "answerIndex": 1,
+    "explanation": "“快乐”的“乐”读 lè。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-15",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
+    "stem": "孟浩然是哪个朝代的诗人？",
+    "options": [
+      "唐朝",
+      "宋朝",
+      "明朝",
+      "清朝"
+    ],
+    "answerIndex": 0,
+    "explanation": "孟浩然是唐代诗人。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-chinese-16",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
+    "stem": "“春眠不觉晓”的下一句是？",
+    "options": [
+      "处处闻啼鸟",
+      "夜来风雨声",
+      "花落知多少",
+      "白日依山尽"
+    ],
+    "answerIndex": 0,
+    "explanation": "《春晓》：春眠不觉晓，处处闻啼鸟。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-17",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与多音字",
+    "stem": "“都”在“首都”中读？",
+    "options": [
+      "dōu",
+      "dū",
+      "dú",
+      "dù"
+    ],
+    "answerIndex": 1,
+    "explanation": "“首都”的“都”读 dū。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g2-chinese-18",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与多音字",
+    "stem": "“长”在“长短”中读？",
+    "options": [
+      "cháng",
+      "zhǎng",
+      "chàng",
+      "zhang"
+    ],
+    "answerIndex": 0,
+    "explanation": "“长短”的“长”读 cháng。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-19",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
+    "stem": "“白日依山尽”的下一句是？",
+    "options": [
+      "黄河入海流",
+      "欲穷千里目",
+      "更上一层楼",
+      "春眠不觉晓"
+    ],
+    "answerIndex": 0,
+    "explanation": "《登鹳雀楼》：白日依山尽，黄河入海流。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-chinese-20",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "chinese",
+    "knowledgePoint": "词语搭配与近义词",
+    "stem": "“大”的反义词是？",
+    "options": [
+      "多",
+      "小",
+      "高",
+      "长"
+    ],
+    "answerIndex": 1,
+    "explanation": "“大”的反义词是“小”。",
+    "difficulty": 1
+  }
+]

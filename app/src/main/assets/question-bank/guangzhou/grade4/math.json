@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g4-math-01",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "7710 + 133 = ?",
+    "options": [
+      "7843",
+      "8043",
+      "7943",
+      "7743"
+    ],
+    "answerIndex": 0,
+    "explanation": "7710加133等于7843。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-02",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "1344 + 178 = ?",
+    "options": [
+      "1422",
+      "1722",
+      "1622",
+      "1522"
+    ],
+    "answerIndex": 3,
+    "explanation": "1344加178等于1522。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-03",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "8837 + 468 = ?",
+    "options": [
+      "9205",
+      "9505",
+      "9305",
+      "9405"
+    ],
+    "answerIndex": 2,
+    "explanation": "8837加468等于9305。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-04",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "7218 + 840 = ?",
+    "options": [
+      "8058",
+      "8258",
+      "7958",
+      "8158"
+    ],
+    "answerIndex": 0,
+    "explanation": "7218加840等于8058。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-05",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "4700 + 103 = ?",
+    "options": [
+      "5003",
+      "4803",
+      "4903",
+      "4703"
+    ],
+    "answerIndex": 1,
+    "explanation": "4700加103等于4803。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-06",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "2863 + 803 = ?",
+    "options": [
+      "3666",
+      "3566",
+      "3766",
+      "3866"
+    ],
+    "answerIndex": 0,
+    "explanation": "2863加803等于3666。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-07",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "5044 + 255 = ?",
+    "options": [
+      "5199",
+      "5499",
+      "5399",
+      "5299"
+    ],
+    "answerIndex": 3,
+    "explanation": "5044加255等于5299。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-08",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "7856 + 715 = ?",
+    "options": [
+      "8571",
+      "8471",
+      "8671",
+      "8771"
+    ],
+    "answerIndex": 0,
+    "explanation": "7856加715等于8571。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-09",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "1048 + 761 = ?",
+    "options": [
+      "1809",
+      "2009",
+      "1909",
+      "1709"
+    ],
+    "answerIndex": 0,
+    "explanation": "1048加761等于1809。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-10",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "7929 + 713 = ?",
+    "options": [
+      "8842",
+      "8642",
+      "8742",
+      "8542"
+    ],
+    "answerIndex": 1,
+    "explanation": "7929加713等于8642。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-11",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "角与平行四边形",
+    "stem": "直角是多少度？",
+    "options": [
+      "45度",
+      "90度",
+      "180度",
+      "360度"
+    ],
+    "answerIndex": 1,
+    "explanation": "直角是90度。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-12",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "统计与条形图",
+    "stem": "条形统计图中，条形越长表示数量怎么样？",
+    "options": [
+      "越少",
+      "越多",
+      "不变",
+      "无法判断"
+    ],
+    "answerIndex": 1,
+    "explanation": "条形越长，数量越多。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-math-13",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "14 × 9 = ?",
+    "options": [
+      "126",
+      "131",
+      "121",
+      "136"
+    ],
+    "answerIndex": 0,
+    "explanation": "14乘9等于126。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-math-14",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "70 × 4 = ?",
+    "options": [
+      "275",
+      "285",
+      "290",
+      "280"
+    ],
+    "answerIndex": 3,
+    "explanation": "70乘4等于280。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-math-15",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "15 × 7 = ?",
+    "options": [
+      "100",
+      "105",
+      "110",
+      "115"
+    ],
+    "answerIndex": 1,
+    "explanation": "15乘7等于105。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-math-16",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "36 × 4 = ?",
+    "options": [
+      "144",
+      "154",
+      "139",
+      "149"
+    ],
+    "answerIndex": 0,
+    "explanation": "36乘4等于144。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-math-17",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "43 × 2 = ?",
+    "options": [
+      "86",
+      "96",
+      "91",
+      "81"
+    ],
+    "answerIndex": 0,
+    "explanation": "43乘2等于86。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-math-18",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "82 × 7 = ?",
+    "options": [
+      "584",
+      "579",
+      "574",
+      "569"
+    ],
+    "answerIndex": 2,
+    "explanation": "82乘7等于574。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-math-19",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "小数初步认识",
+    "stem": "10.5 + 1.0 = ?",
+    "options": [
+      "11.6",
+      "10.6",
+      "11.5",
+      "10.5"
+    ],
+    "answerIndex": 2,
+    "explanation": "10.5加1等于11.5。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g4-math-20",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "小数初步认识",
+    "stem": "10.7 + 1.0 = ?",
+    "options": [
+      "10.7",
+      "11.8",
+      "10.8",
+      "11.7"
+    ],
+    "answerIndex": 3,
+    "explanation": "10.7加1等于11.7。",
+    "difficulty": 3
+  }
+]

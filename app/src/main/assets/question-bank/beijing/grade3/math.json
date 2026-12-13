@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g3-math-01",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "572 + 36 = ?",
+    "options": [
+      "608",
+      "618",
+      "628",
+      "598"
+    ],
+    "answerIndex": 0,
+    "explanation": "572加36等于608。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-02",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "385 + 83 = ?",
+    "options": [
+      "458",
+      "468",
+      "478",
+      "488"
+    ],
+    "answerIndex": 1,
+    "explanation": "385加83等于468。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-03",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "429 + 71 = ?",
+    "options": [
+      "490",
+      "500",
+      "520",
+      "510"
+    ],
+    "answerIndex": 1,
+    "explanation": "429加71等于500。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-04",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "807 + 29 = ?",
+    "options": [
+      "846",
+      "836",
+      "826",
+      "856"
+    ],
+    "answerIndex": 1,
+    "explanation": "807加29等于836。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-05",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "859 + 97 = ?",
+    "options": [
+      "966",
+      "946",
+      "976",
+      "956"
+    ],
+    "answerIndex": 3,
+    "explanation": "859加97等于956。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-06",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "736 + 50 = ?",
+    "options": [
+      "776",
+      "796",
+      "786",
+      "806"
+    ],
+    "answerIndex": 2,
+    "explanation": "736加50等于786。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-07",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "313 + 78 = ?",
+    "options": [
+      "391",
+      "411",
+      "381",
+      "401"
+    ],
+    "answerIndex": 0,
+    "explanation": "313加78等于391。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-08",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "881 + 19 = ?",
+    "options": [
+      "920",
+      "890",
+      "910",
+      "900"
+    ],
+    "answerIndex": 3,
+    "explanation": "881加19等于900。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-09",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "557 + 50 = ?",
+    "options": [
+      "617",
+      "607",
+      "627",
+      "597"
+    ],
+    "answerIndex": 1,
+    "explanation": "557加50等于607。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-10",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "三位数加减法",
+    "stem": "684 + 39 = ?",
+    "options": [
+      "723",
+      "713",
+      "733",
+      "743"
+    ],
+    "answerIndex": 0,
+    "explanation": "684加39等于723。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-11",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "分数初步认识",
+    "stem": "把一个苹果平均分成4份，每份是这个苹果的几分之几？",
+    "options": [
+      "四分之一",
+      "二分之一",
+      "三分之一",
+      "四分之三"
+    ],
+    "answerIndex": 0,
+    "explanation": "平均分成4份，每份是四分之一。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-12",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "分数初步认识",
+    "stem": "1天有24小时，8小时是1天的几分之几？",
+    "options": [
+      "二分之一",
+      "三分之一",
+      "四分之一",
+      "六分之一"
+    ],
+    "answerIndex": 1,
+    "explanation": "8÷24=1/3，是三分之一。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-math-13",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "表内乘除法",
+    "stem": "365 ÷ 5 = ?",
+    "options": [
+      "77",
+      "75",
+      "71",
+      "73"
+    ],
+    "answerIndex": 3,
+    "explanation": "365除以5等于73。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-math-14",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "表内乘除法",
+    "stem": "102 ÷ 2 = ?",
+    "options": [
+      "55",
+      "51",
+      "53",
+      "49"
+    ],
+    "answerIndex": 1,
+    "explanation": "102除以2等于51。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-math-15",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "表内乘除法",
+    "stem": "100 ÷ 5 = ?",
+    "options": [
+      "18",
+      "22",
+      "20",
+      "24"
+    ],
+    "answerIndex": 2,
+    "explanation": "100除以5等于20。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-math-16",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "表内乘除法",
+    "stem": "92 ÷ 2 = ?",
+    "options": [
+      "46",
+      "44",
+      "48",
+      "50"
+    ],
+    "answerIndex": 0,
+    "explanation": "92除以2等于46。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-math-17",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "表内乘除法",
+    "stem": "147 ÷ 7 = ?",
+    "options": [
+      "21",
+      "23",
+      "19",
+      "25"
+    ],
+    "answerIndex": 0,
+    "explanation": "147除以7等于21。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-math-18",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "表内乘除法",
+    "stem": "305 ÷ 5 = ?",
+    "options": [
+      "65",
+      "61",
+      "63",
+      "59"
+    ],
+    "answerIndex": 1,
+    "explanation": "305除以5等于61。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-math-19",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "周长与面积初步",
+    "stem": "正方形的边长是4厘米，它的周长是多少厘米？",
+    "options": [
+      "14",
+      "16",
+      "20",
+      "18"
+    ],
+    "answerIndex": 1,
+    "explanation": "正方形周长=边长×4，4×4=16厘米。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g3-math-20",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "math",
+    "knowledgePoint": "周长与面积初步",
+    "stem": "正方形的边长是9厘米，它的周长是多少厘米？",
+    "options": [
+      "38",
+      "40",
+      "36",
+      "34"
+    ],
+    "answerIndex": 2,
+    "explanation": "正方形周长=边长×4，9×4=36厘米。",
+    "difficulty": 3
+  }
+]

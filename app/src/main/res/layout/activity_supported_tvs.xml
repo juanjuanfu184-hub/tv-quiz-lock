@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Supported TVs screen: current-device auto-detection on top, then the
+     A/B/C lists. Opened from the launcher and from the permission wizard,
+     so a parent never has to look the list up in a document. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="48dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="支持的电视" android:textSize="36sp" android:textColor="#FFFFFF" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="当前这台电视" android:textSize="28sp" android:textColor="#FFE082"
+        android:layout_marginTop="32dp" />
+    <TextView android:id="@+id/tv_current_info"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="检测中…" android:textSize="24sp" android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp" />
+    <TextView android:id="@+id/tv_detected"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="26sp" android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp" />
+
+    <TextView android:id="@+id/tv_generic_rule"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="22sp" android:textColor="#BDBDBD"
+        android:layout_marginTop="24dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="A 类（14 个）— 可直接装：U 盘装 APK 即可" android:textSize="28sp" android:textColor="#81C784"
+        android:layout_marginTop="32dp" />
+    <LinearLayout android:id="@+id/section_a_list"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="B 类（4 个）— 需ADB安装：要电脑 + ADB，个别机型禁第三方桌面" android:textSize="28sp" android:textColor="#FFB74D"
+        android:layout_marginTop="32dp" />
+    <LinearLayout android:id="@+id/section_b_list"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="C 类（5 个）— 须走盒子：系统不是安卓，APK 装不上" android:textSize="28sp" android:textColor="#E57373"
+        android:layout_marginTop="32dp" />
+    <LinearLayout android:id="@+id/section_c_list"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="C 类办法：外接一个安卓盒子（小米盒子/当贝盒子等）接电视 HDMI 口，答题锁装在盒子上；再把电视其他信号源锁掉、收起电视原遥控器。盒子版购买与安装指引见家长端第 2 步。"
+        android:textSize="22sp" android:textColor="#FFFFFF" android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btn_back"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="返回" android:textSize="24sp" android:layout_marginTop="40dp" />
+</LinearLayout>
+</ScrollView>

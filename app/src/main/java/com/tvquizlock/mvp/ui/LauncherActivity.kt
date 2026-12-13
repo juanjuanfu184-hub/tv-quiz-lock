@@ -1,0 +1,110 @@
+package com.tvquizlock.mvp.ui
+
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Bundle
+import android.view.View
+import android.widget.Button
+import android.widget.TextView
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+import com.tvquizlock.mvp.R
+import com.tvquizlock.mvp.service.TimerService
+
+/**
+ * Child desktop. This Activity owns the HOME intent-filter (see Manifest):
+ * pressing HOME returns here, never to the vendor launcher.
+ * Only whitelisted video entries are shown. Settings is hidden: tapping the
+ * corner 5 times (or entering the parent PIN) opens ParentSettingsActivity.
+ *
+ * Week 1 — TODO 已补齐：占位入口换成真实包名探测。每个视频 App 给
+ * 一组候选包名（不同品牌/版本包名可能不同），用
+ * PackageManager.getLaunchIntentForPackage 逐个探测，第一个能
+ * 启动的才显示入口；一个都探测不到就隐藏该按钮，不显示点不开
+ * 的假入口。包名是“候选探测”，不是写死保证——Week 3 真机适配
+ * 时按小米/TCL/海信/创维逐家核对实际包名（见 compatibility 矩阵）。
+ */
+class LauncherActivity : AppCompatActivity() {
+
+    private data class VideoApp(
+        val buttonId: Int,
+        val label: String,
+        val candidatePackages: List<String>
+    )
+
+    private val videoApps = listOf(
+        VideoApp(R.id.btn_video_iqiyi, "爱奇艺", listOf("com.qiyi.video")),
+        VideoApp(R.id.btn_video_tencent, "腾讯视频", listOf("com.tencent.qqlive")),
+        VideoApp(R.id.btn_video_youku, "优酷", listOf("com.youku.phone", "com.youku.tv")),
+        VideoApp(R.id.btn_video_bilibili, "哔哩哔哩", listOf("tv.danmaku.bili", "com.bilibili.app.tv", "tv.danmaku.bilibilihd"))
+    )
+
+    private var cornerTaps = 0
+    private var lastTapMs = 0L
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_launcher)
+        // First run -> permission wizard blocks everything until 5/5 granted.
+        if (!PermissionWizardActivity.allGranted(this)) {
+            startActivity(Intent(this, PermissionWizardActivity::class.java))
+            return
+        }
+        TimerService.start(this)
+        bindVideoEntries()
+        findViewById<Button>(R.id.btn_supported_tvs).setOnClickListener {
+            startActivity(Intent(this, SupportedTvsActivity::class.java))
+        }
+        findViewById<Button>(R.id.btn_video_builtin).setOnClickListener {
+            Toast.makeText(this, "内置视频 Week 2 接入，当前仅支持已安装的视频 App", Toast.LENGTH_SHORT).show()
+        }
+        findViewById<View>(R.id.corner_hotspot).setOnClickListener { onCornerTap() }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        updateRemaining()
+    }
+
+    private fun updateRemaining() {
+        val remaining = getSharedPreferences("quiz", MODE_PRIVATE)
+            .getLong("remainingSeconds", -1)
+        val text = findViewById<TextView>(R.id.tv_remaining)
+        text.text = if (remaining >= 0) {
+            "还能看 ${remaining / 60} 分钟"
+        } else {
+            "正在计时"
+        }
+    }
+
+    private fun bindVideoEntries() {
+        val pm: PackageManager = packageManager
+        for (app in videoApps) {
+            val button = findViewById<Button>(app.buttonId)
+            val launchIntent = app.candidatePackages.firstNotNullOfOrNull { pkg ->
+                try { pm.getLaunchIntentForPackage(pkg) } catch (e: Exception) { null }
+            }
+            if (launchIntent == null) {
+                button.visibility = View.GONE // not installed: hide, don't show a dead entry
+            } else {
+                button.visibility = View.VISIBLE
+                button.setOnClickListener { startActivity(launchIntent) }
+            }
+        }
+    }
+
+    private fun onCornerTap() {
+        val now = System.currentTimeMillis()
+        cornerTaps = if (now - lastTapMs < 2000) cornerTaps + 1 else 1
+        lastTapMs = now
+        if (cornerTaps >= 5) {
+            cornerTaps = 0
+            startActivity(Intent(this, ParentSettingsActivity::class.java))
+        }
+    }
+
+    // BACK on the launcher does nothing: a child must not be able to
+    // back out of the launcher into the vendor home.
+    @Deprecated("Deprecated in Java")
+    override fun onBackPressed() { /* intentionally empty */ }
+}

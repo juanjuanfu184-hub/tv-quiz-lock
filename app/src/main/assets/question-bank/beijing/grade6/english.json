@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g6-english-01",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "We ___ visit the Great Wall next week.",
+    "options": [
+      "will",
+      "was",
+      "are",
+      "were"
+    ],
+    "answerIndex": 0,
+    "explanation": "下周用将来时 will visit。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-english-02",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短文",
+    "stem": "“颐和园”的英文是？",
+    "options": [
+      "the Forbidden City",
+      "the Summer Palace",
+      "the Temple of Heaven",
+      "the Great Wall"
+    ],
+    "answerIndex": 1,
+    "explanation": "颐和园是 the Summer Palace。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g6-english-03",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "文化与节日话题",
+    "stem": "“圣诞节”的英文是？",
+    "options": [
+      "Spring Festival",
+      "Christmas",
+      "Mid-Autumn Festival",
+      "Dragon Boat Festival"
+    ],
+    "answerIndex": 1,
+    "explanation": "圣诞节是 Christmas。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-english-04",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "You ___ finish your homework first.",
+    "options": [
+      "must",
+      "may",
+      "can",
+      "will"
+    ],
+    "answerIndex": 0,
+    "explanation": "必须先完成作业：must。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-05",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短文",
+    "stem": "Mary likes reading. She reads books ___.",
+    "options": [
+      "every day",
+      "yesterday",
+      "last week",
+      "tomorrow"
+    ],
+    "answerIndex": 0,
+    "explanation": "习惯性动作：every day。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-english-06",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "She ___ be a teacher in the future.",
+    "options": [
+      "is",
+      "will",
+      "was",
+      "are"
+    ],
+    "answerIndex": 1,
+    "explanation": "将来用 will be。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-english-07",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "文化与节日话题",
+    "stem": "北京的“庙会”通常在什么时候举行？",
+    "options": [
+      "Spring Festival",
+      "Christmas",
+      "Mid-Autumn Festival",
+      "Dragon Boat Festival"
+    ],
+    "answerIndex": 0,
+    "explanation": "庙会常在春节期间举行。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-08",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "文化与节日话题",
+    "stem": "“中秋节”的英文是？",
+    "options": [
+      "Spring Festival",
+      "Mid-Autumn Festival",
+      "Dragon Boat Festival",
+      "Christmas"
+    ],
+    "answerIndex": 1,
+    "explanation": "中秋节是 Mid-Autumn Festival。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-09",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "句型 If / Because",
+    "stem": "If you study hard, you ___ pass the exam.",
+    "options": [
+      "will",
+      "was",
+      "were",
+      "are"
+    ],
+    "answerIndex": 0,
+    "explanation": "条件句主句用将来时 will。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g6-english-10",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短文",
+    "stem": "Beijing is the capital of China. It is in the north of China. Beijing is in the ___ of China.",
+    "options": [
+      "south",
+      "north",
+      "east",
+      "west"
+    ],
+    "answerIndex": 1,
+    "explanation": "北京在中国北方。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-11",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "I ___ visit the Summer Palace tomorrow.",
+    "options": [
+      "am",
+      "is",
+      "will",
+      "was"
+    ],
+    "answerIndex": 2,
+    "explanation": "明天用将来时 will。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-12",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "“明天会下雨”用英语怎么说？",
+    "options": [
+      "It rains tomorrow.",
+      "It will rain tomorrow.",
+      "It rained tomorrow.",
+      "It is rain tomorrow."
+    ],
+    "answerIndex": 1,
+    "explanation": "明天用将来时 will rain。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-13",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "We ___ go to the Great Wall next Sunday.",
+    "options": [
+      "will",
+      "was",
+      "are",
+      "were"
+    ],
+    "answerIndex": 0,
+    "explanation": "下周日用将来时 will。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-english-14",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "句型 If / Because",
+    "stem": "I like Beijing ___ it is the capital of China.",
+    "options": [
+      "but",
+      "so",
+      "because",
+      "if"
+    ],
+    "answerIndex": 2,
+    "explanation": "因为是首都：because。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-15",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "文化与节日话题",
+    "stem": "“春节”的英文是？",
+    "options": [
+      "Mid-Autumn Festival",
+      "Spring Festival",
+      "Dragon Boat Festival",
+      "Christmas"
+    ],
+    "answerIndex": 1,
+    "explanation": "春节是 Spring Festival。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-16",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "句型 If / Because",
+    "stem": "I like English ___ it is interesting.",
+    "options": [
+      "but",
+      "so",
+      "because",
+      "if"
+    ],
+    "answerIndex": 2,
+    "explanation": "因为有趣：because。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-17",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短文",
+    "stem": "Tom gets up at 7:00 every morning. He ___ at 7:00.",
+    "options": [
+      "gets up",
+      "get up",
+      "got up",
+      "getting up"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tom 第三人称单数，用 gets up。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-18",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "将来时与情态动词",
+    "stem": "I ___ go to Beijing tomorrow.",
+    "options": [
+      "am",
+      "is",
+      "will",
+      "was"
+    ],
+    "answerIndex": 2,
+    "explanation": "明天用将来时 will。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-english-19",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "句型 If / Because",
+    "stem": "If it rains, we ___ at home.",
+    "options": [
+      "stay",
+      "will stay",
+      "stayed",
+      "staying"
+    ],
+    "answerIndex": 1,
+    "explanation": "If 引导条件句，主句用将来时 will stay。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-english-20",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "english",
+    "knowledgePoint": "句型 If / Because",
+    "stem": "I am happy ___ I pass the exam.",
+    "options": [
+      "because",
+      "if",
+      "but",
+      "so"
+    ],
+    "answerIndex": 0,
+    "explanation": "因为用 because。",
+    "difficulty": 1
+  }
+]

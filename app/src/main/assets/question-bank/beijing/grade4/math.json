@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g4-math-01",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "8199 + 403 = ?",
+    "options": [
+      "8802",
+      "8502",
+      "8702",
+      "8602"
+    ],
+    "answerIndex": 3,
+    "explanation": "8199加403等于8602。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-02",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "4475 + 427 = ?",
+    "options": [
+      "5002",
+      "5102",
+      "4902",
+      "4802"
+    ],
+    "answerIndex": 2,
+    "explanation": "4475加427等于4902。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-03",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "4845 + 338 = ?",
+    "options": [
+      "5283",
+      "5183",
+      "5383",
+      "5083"
+    ],
+    "answerIndex": 1,
+    "explanation": "4845加338等于5183。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-04",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "1334 + 507 = ?",
+    "options": [
+      "1741",
+      "1941",
+      "2041",
+      "1841"
+    ],
+    "answerIndex": 3,
+    "explanation": "1334加507等于1841。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-05",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "1424 + 422 = ?",
+    "options": [
+      "1846",
+      "1746",
+      "2046",
+      "1946"
+    ],
+    "answerIndex": 0,
+    "explanation": "1424加422等于1846。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-06",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "7025 + 838 = ?",
+    "options": [
+      "7863",
+      "8063",
+      "7963",
+      "7763"
+    ],
+    "answerIndex": 0,
+    "explanation": "7025加838等于7863。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-07",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "4878 + 589 = ?",
+    "options": [
+      "5567",
+      "5667",
+      "5467",
+      "5367"
+    ],
+    "answerIndex": 2,
+    "explanation": "4878加589等于5467。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-08",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "3047 + 702 = ?",
+    "options": [
+      "3749",
+      "3649",
+      "3849",
+      "3949"
+    ],
+    "answerIndex": 0,
+    "explanation": "3047加702等于3749。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-09",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "2174 + 655 = ?",
+    "options": [
+      "2729",
+      "2929",
+      "2829",
+      "3029"
+    ],
+    "answerIndex": 2,
+    "explanation": "2174加655等于2829。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-10",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "3160 + 237 = ?",
+    "options": [
+      "3397",
+      "3297",
+      "3597",
+      "3497"
+    ],
+    "answerIndex": 0,
+    "explanation": "3160加237等于3397。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-11",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "角与平行四边形",
+    "stem": "直角是多少度？",
+    "options": [
+      "45度",
+      "90度",
+      "180度",
+      "360度"
+    ],
+    "answerIndex": 1,
+    "explanation": "直角是90度。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-12",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "统计与条形图",
+    "stem": "条形统计图中，条形越长表示数量怎么样？",
+    "options": [
+      "越少",
+      "越多",
+      "不变",
+      "无法判断"
+    ],
+    "answerIndex": 1,
+    "explanation": "条形越长，数量越多。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g4-math-13",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "59 × 4 = ?",
+    "options": [
+      "241",
+      "246",
+      "236",
+      "231"
+    ],
+    "answerIndex": 2,
+    "explanation": "59乘4等于236。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g4-math-14",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "19 × 6 = ?",
+    "options": [
+      "124",
+      "119",
+      "109",
+      "114"
+    ],
+    "answerIndex": 3,
+    "explanation": "19乘6等于114。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g4-math-15",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "53 × 7 = ?",
+    "options": [
+      "366",
+      "371",
+      "381",
+      "376"
+    ],
+    "answerIndex": 1,
+    "explanation": "53乘7等于371。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g4-math-16",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "99 × 5 = ?",
+    "options": [
+      "490",
+      "500",
+      "505",
+      "495"
+    ],
+    "answerIndex": 3,
+    "explanation": "99乘5等于495。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g4-math-17",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "66 × 8 = ?",
+    "options": [
+      "528",
+      "523",
+      "533",
+      "538"
+    ],
+    "answerIndex": 0,
+    "explanation": "66乘8等于528。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g4-math-18",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "43 × 6 = ?",
+    "options": [
+      "263",
+      "253",
+      "268",
+      "258"
+    ],
+    "answerIndex": 3,
+    "explanation": "43乘6等于258。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g4-math-19",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "小数初步认识",
+    "stem": "9.7 + 1.0 = ?",
+    "options": [
+      "9.8",
+      "10.8",
+      "10.7",
+      "9.7"
+    ],
+    "answerIndex": 2,
+    "explanation": "9.7加1等于10.7。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g4-math-20",
+    "city": "beijing",
+    "grade": 4,
+    "subject": "math",
+    "knowledgePoint": "小数初步认识",
+    "stem": "18.6 + 1.0 = ?",
+    "options": [
+      "19.7",
+      "18.6",
+      "19.6",
+      "18.7"
+    ],
+    "answerIndex": 2,
+    "explanation": "18.6加1等于19.6。",
+    "difficulty": 3
+  }
+]

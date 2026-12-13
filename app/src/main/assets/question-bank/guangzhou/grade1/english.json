@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g1-english-01",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "Which letter comes after A?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answerIndex": 0,
+    "explanation": "A 后面是 B。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-02",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "What number is “three”?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 2,
+    "explanation": "three 是 3。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-03",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "广州塔“小蛮腰”晚上常亮什么颜色的灯？",
+    "options": [
+      "colourful lights",
+      "only white lights",
+      "only black lights",
+      "no lights"
+    ],
+    "answerIndex": 0,
+    "explanation": "广州塔晚上常亮彩色灯光。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-english-04",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“鼻子”的英文是？",
+    "options": [
+      "mouth",
+      "nose",
+      "eye",
+      "ear"
+    ],
+    "answerIndex": 1,
+    "explanation": "鼻子是 nose。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g1-english-05",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "What is this? (手)",
+    "options": [
+      "foot",
+      "hand",
+      "head",
+      "leg"
+    ],
+    "answerIndex": 1,
+    "explanation": "手是 hand。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-06",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“你好，广州欢迎你”用英语怎么说？",
+    "options": [
+      "Hello, welcome to Guangzhou.",
+      "Goodbye, Guangzhou.",
+      "Thank you, Guangzhou.",
+      "Sorry, Guangzhou."
+    ],
+    "answerIndex": 0,
+    "explanation": "欢迎来广州：welcome to Guangzhou。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-07",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“早茶”的英文常怎么说？",
+    "options": [
+      "morning tea",
+      "afternoon tea",
+      "evening tea",
+      "night tea"
+    ],
+    "answerIndex": 0,
+    "explanation": "早茶常译为 morning tea。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g1-english-08",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "What is this? (眼睛)",
+    "options": [
+      "eye",
+      "ear",
+      "nose",
+      "mouth"
+    ],
+    "answerIndex": 0,
+    "explanation": "眼睛是 eye。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-09",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "广州的木棉花主要是什么颜色？",
+    "options": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "answerIndex": 0,
+    "explanation": "木棉花是红色的。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-10",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "What color is an apple? (红苹果)",
+    "options": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "answerIndex": 1,
+    "explanation": "红苹果是 red。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-english-11",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "What color is the sun?",
+    "options": [
+      "blue",
+      "green",
+      "yellow",
+      "black"
+    ],
+    "answerIndex": 2,
+    "explanation": "太阳是黄色的。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-12",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“谢谢”的英文是？",
+    "options": [
+      "Sorry.",
+      "Hello.",
+      "Thank you.",
+      "Goodbye."
+    ],
+    "answerIndex": 2,
+    "explanation": "谢谢是 Thank you.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-13",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“再见”的英文是？",
+    "options": [
+      "Hello.",
+      "Good morning.",
+      "Goodbye.",
+      "Thank you."
+    ],
+    "answerIndex": 2,
+    "explanation": "再见是 Goodbye.。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-english-14",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“珠江”的英文是？",
+    "options": [
+      "the Pearl River",
+      "the Yellow River",
+      "the Yangtze River",
+      "the Pearl Lake"
+    ],
+    "answerIndex": 0,
+    "explanation": "珠江是 the Pearl River。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-15",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "How many letters are there in English?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "answerIndex": 2,
+    "explanation": "英语有 26 个字母。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-english-16",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "别人说 “How are you?” 你可以回答？",
+    "options": [
+      "I am fine, thank you.",
+      "Goodbye.",
+      "Thank you.",
+      "Sorry."
+    ],
+    "answerIndex": 0,
+    "explanation": "可以回答 I am fine, thank you.。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-english-17",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“你好”的英文是？",
+    "options": [
+      "Hello.",
+      "Goodbye.",
+      "Thank you.",
+      "Sorry."
+    ],
+    "answerIndex": 0,
+    "explanation": "你好是 Hello.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-18",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "Which letter comes before C?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "answerIndex": 1,
+    "explanation": "C 前面是 B。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-19",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "Which letter is the first letter of “Guangzhou”?",
+    "options": [
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "answerIndex": 1,
+    "explanation": "Guangzhou 的首字母是 G。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-english-20",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“耳朵”的英文是？",
+    "options": [
+      "eye",
+      "ear",
+      "nose",
+      "mouth"
+    ],
+    "answerIndex": 1,
+    "explanation": "耳朵是 ear。",
+    "difficulty": 2
+  }
+]

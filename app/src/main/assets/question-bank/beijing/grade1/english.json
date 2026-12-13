@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g1-english-01",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“爸爸”的英文是？",
+    "options": [
+      "mother",
+      "father",
+      "sister",
+      "brother"
+    ],
+    "answerIndex": 1,
+    "explanation": "爸爸是 father。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-02",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "天安门城楼主要是什么颜色？",
+    "options": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "answerIndex": 0,
+    "explanation": "天安门城楼以红色为主。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-english-03",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“你好，北京欢迎你”用英语怎么说？",
+    "options": [
+      "Hello, welcome to Beijing.",
+      "Goodbye, Beijing.",
+      "Thank you, Beijing.",
+      "Sorry, Beijing."
+    ],
+    "answerIndex": 0,
+    "explanation": "欢迎来北京：welcome to Beijing。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-04",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "What color is grass?",
+    "options": [
+      "red",
+      "green",
+      "yellow",
+      "white"
+    ],
+    "answerIndex": 1,
+    "explanation": "草是绿色的。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-05",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“你好”的英文是？",
+    "options": [
+      "Hello.",
+      "Goodbye.",
+      "Thank you.",
+      "Sorry."
+    ],
+    "answerIndex": 0,
+    "explanation": "你好是 Hello.。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-06",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "别人说 “How are you?” 你可以回答？",
+    "options": [
+      "I am fine, thank you.",
+      "Goodbye.",
+      "Thank you.",
+      "Sorry."
+    ],
+    "answerIndex": 0,
+    "explanation": "可以回答 I am fine, thank you.。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-english-07",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "北京的故宫主要是什么颜色？",
+    "options": [
+      "red and yellow",
+      "blue and green",
+      "black and white",
+      "pink and purple"
+    ],
+    "answerIndex": 0,
+    "explanation": "故宫以红墙黄瓦为主。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-08",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "How many fingers do you have on one hand?",
+    "options": [
+      "three",
+      "four",
+      "five",
+      "six"
+    ],
+    "answerIndex": 2,
+    "explanation": "一只手有五根手指。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-09",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "How many letters are there in English?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "answerIndex": 2,
+    "explanation": "英语有 26 个字母。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-english-10",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "Which letter is the first letter of “Beijing”?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 1,
+    "explanation": "Beijing 的首字母是 B。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-11",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "Which letter is the first letter of “apple”?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answerIndex": 1,
+    "explanation": "apple 的首字母是 A。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g1-english-12",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "颜色与数字1-10",
+    "stem": "What color is an apple? (红苹果)",
+    "options": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "answerIndex": 1,
+    "explanation": "红苹果是 red。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-english-13",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“谢谢”的英文是？",
+    "options": [
+      "Sorry.",
+      "Hello.",
+      "Thank you.",
+      "Goodbye."
+    ],
+    "answerIndex": 2,
+    "explanation": "谢谢是 Thank you.。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-14",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "What is this? (手)",
+    "options": [
+      "foot",
+      "hand",
+      "head",
+      "leg"
+    ],
+    "answerIndex": 1,
+    "explanation": "手是 hand。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-15",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“耳朵”的英文是？",
+    "options": [
+      "eye",
+      "ear",
+      "nose",
+      "mouth"
+    ],
+    "answerIndex": 1,
+    "explanation": "耳朵是 ear。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-english-16",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“长城”的英文是？",
+    "options": [
+      "the Great Wall",
+      "the Great River",
+      "the Great Mountain",
+      "the Great Lake"
+    ],
+    "answerIndex": 0,
+    "explanation": "长城是 the Great Wall。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-17",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "早上好应该怎么说？",
+    "options": [
+      "Good night.",
+      "Good morning.",
+      "Goodbye.",
+      "Good evening."
+    ],
+    "answerIndex": 1,
+    "explanation": "早上好是 Good morning.。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-18",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "身体部位与家庭成员",
+    "stem": "“胡同”的英文说法常译为什么？",
+    "options": [
+      "hutong",
+      "street",
+      "road",
+      "park"
+    ],
+    "answerIndex": 0,
+    "explanation": "胡同常译为 hutong。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g1-english-19",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "26个英文字母",
+    "stem": "Which letter comes before C?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "answerIndex": 1,
+    "explanation": "C 前面是 B。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-english-20",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "english",
+    "knowledgePoint": "日常问候",
+    "stem": "“再见”的英文是？",
+    "options": [
+      "Hello.",
+      "Good morning.",
+      "Goodbye.",
+      "Thank you."
+    ],
+    "answerIndex": 2,
+    "explanation": "再见是 Goodbye.。",
+    "difficulty": 2
+  }
+]

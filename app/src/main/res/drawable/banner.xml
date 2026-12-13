@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp" android:height="180dp"
+    android:viewportWidth="320" android:viewportHeight="180">
+    <!-- Placeholder Leanback banner (Week 1). Replace with brand art before release. -->
+    <path android:fillColor="#1B5E20"
+        android:pathData="M0,0h320v180H0z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M20,90h120v16H20zM20,116h90v12H20z" />
+</vector>

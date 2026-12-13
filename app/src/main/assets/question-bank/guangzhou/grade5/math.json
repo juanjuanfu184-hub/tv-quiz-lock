@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g5-math-01",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "7.5 × 7 = ?",
+    "options": [
+      "52.5",
+      "54.5",
+      "53.5",
+      "51.5"
+    ],
+    "answerIndex": 0,
+    "explanation": "7.5×7=52.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-02",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "5.5 × 2 = ?",
+    "options": [
+      "13",
+      "12",
+      "11",
+      "10"
+    ],
+    "answerIndex": 2,
+    "explanation": "5.5×2=11。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-03",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "6.5 × 8 = ?",
+    "options": [
+      "52",
+      "54",
+      "53",
+      "51"
+    ],
+    "answerIndex": 0,
+    "explanation": "6.5×8=52。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-04",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "7.5 × 3 = ?",
+    "options": [
+      "22.5",
+      "21.5",
+      "24.5",
+      "23.5"
+    ],
+    "answerIndex": 0,
+    "explanation": "7.5×3=22.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-05",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "4.5 × 5 = ?",
+    "options": [
+      "24.5",
+      "21.5",
+      "22.5",
+      "23.5"
+    ],
+    "answerIndex": 2,
+    "explanation": "4.5×5=22.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-06",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "7.5 × 5 = ?",
+    "options": [
+      "36.5",
+      "37.5",
+      "38.5",
+      "39.5"
+    ],
+    "answerIndex": 1,
+    "explanation": "7.5×5=37.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-07",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "3.5 × 7 = ?",
+    "options": [
+      "25.5",
+      "24.5",
+      "23.5",
+      "26.5"
+    ],
+    "answerIndex": 1,
+    "explanation": "3.5×7=24.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-08",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "9.5 × 8 = ?",
+    "options": [
+      "77",
+      "76",
+      "78",
+      "75"
+    ],
+    "answerIndex": 1,
+    "explanation": "9.5×8=76。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-09",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "6.5 × 9 = ?",
+    "options": [
+      "59.5",
+      "57.5",
+      "58.5",
+      "60.5"
+    ],
+    "answerIndex": 2,
+    "explanation": "6.5×9=58.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-10",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "9.5 × 3 = ?",
+    "options": [
+      "28.5",
+      "27.5",
+      "30.5",
+      "29.5"
+    ],
+    "answerIndex": 0,
+    "explanation": "9.5×3=28.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-11",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "分数加减法",
+    "stem": "1/2 + 1/4 = ?",
+    "options": [
+      "1/4",
+      "1/3",
+      "3/4",
+      "1/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "1/2=2/4，2/4+1/4=3/4。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-12",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "分数加减法",
+    "stem": "3/5 - 1/5 = ?",
+    "options": [
+      "1/5",
+      "2/5",
+      "4/5",
+      "1/2"
+    ],
+    "answerIndex": 1,
+    "explanation": "同分母分数相减，分母不变，分子相减，3-1=2，是2/5。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-math-13",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是12厘米，宽是5厘米，面积是多少平方厘米？",
+    "options": [
+      "57",
+      "60",
+      "66",
+      "63"
+    ],
+    "answerIndex": 1,
+    "explanation": "长方形面积=长×宽，12×5=60平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-math-14",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是10厘米，宽是3厘米，面积是多少平方厘米？",
+    "options": [
+      "33",
+      "36",
+      "27",
+      "30"
+    ],
+    "answerIndex": 3,
+    "explanation": "长方形面积=长×宽，10×3=30平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-math-15",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是6厘米，宽是8厘米，面积是多少平方厘米？",
+    "options": [
+      "54",
+      "51",
+      "48",
+      "45"
+    ],
+    "answerIndex": 2,
+    "explanation": "长方形面积=长×宽，6×8=48平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-math-16",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是8厘米，宽是11厘米，面积是多少平方厘米？",
+    "options": [
+      "94",
+      "88",
+      "85",
+      "91"
+    ],
+    "answerIndex": 1,
+    "explanation": "长方形面积=长×宽，8×11=88平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-math-17",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是4厘米，宽是10厘米，面积是多少平方厘米？",
+    "options": [
+      "46",
+      "37",
+      "43",
+      "40"
+    ],
+    "answerIndex": 3,
+    "explanation": "长方形面积=长×宽，4×10=40平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-math-18",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "长方体与正方体",
+    "stem": "正方体的棱长是4厘米，它的体积是多少立方厘米？",
+    "options": [
+      "59",
+      "74",
+      "64",
+      "69"
+    ],
+    "answerIndex": 2,
+    "explanation": "正方体体积=棱长³，4³=64立方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-math-19",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "长方体与正方体",
+    "stem": "正方体的棱长是5厘米，它的体积是多少立方厘米？",
+    "options": [
+      "120",
+      "135",
+      "130",
+      "125"
+    ],
+    "answerIndex": 3,
+    "explanation": "正方体体积=棱长³，5³=125立方厘米。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g5-math-20",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "44 + 50 = ?",
+    "options": [
+      "95",
+      "93",
+      "96",
+      "94"
+    ],
+    "answerIndex": 3,
+    "explanation": "44+50=94。",
+    "difficulty": 3
+  }
+]

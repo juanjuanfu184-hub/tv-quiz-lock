@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g1-chinese-01",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“花”可以组成哪个词？",
+    "options": [
+      "花朵",
+      "花火",
+      "花山",
+      "花人"
+    ],
+    "answerIndex": 0,
+    "explanation": "“花朵”是常用词。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-02",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“京”可以组成哪个词？",
+    "options": [
+      "北京",
+      "京水",
+      "京山",
+      "京花"
+    ],
+    "answerIndex": 0,
+    "explanation": "“北京”是常用词。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-03",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "北京的“故宫”又叫什么？",
+    "options": [
+      "紫禁城",
+      "颐和园",
+      "长城",
+      "天坛"
+    ],
+    "answerIndex": 0,
+    "explanation": "故宫又叫紫禁城。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-chinese-04",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "“天安门”在哪个城市？",
+    "options": [
+      "北京",
+      "上海",
+      "广州",
+      "西安"
+    ],
+    "answerIndex": 0,
+    "explanation": "天安门在北京。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-05",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "北京的冬天经常下什么？",
+    "options": [
+      "雨",
+      "雪",
+      "冰雹",
+      "台风"
+    ],
+    "answerIndex": 1,
+    "explanation": "北京冬天常下雪。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g1-chinese-06",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "一年有几个季节？",
+    "options": [
+      "2个",
+      "3个",
+      "4个",
+      "5个"
+    ],
+    "answerIndex": 2,
+    "explanation": "一年有春夏秋冬四个季节。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-07",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "太阳从哪边升起？",
+    "options": [
+      "东边",
+      "西边",
+      "南边",
+      "北边"
+    ],
+    "answerIndex": 0,
+    "explanation": "太阳从东边升起。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-08",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“人”的拼音是？",
+    "options": [
+      "rén",
+      "rì",
+      "shān",
+      "dà"
+    ],
+    "answerIndex": 0,
+    "explanation": "“人”读 rén。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-09",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“水”的拼音是？",
+    "options": [
+      "huǒ",
+      "shuǐ",
+      "mù",
+      "tǔ"
+    ],
+    "answerIndex": 1,
+    "explanation": "“水”读 shuǐ。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-10",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "北京的标志性建筑是？",
+    "options": [
+      "天安门",
+      "东方明珠",
+      "小蛮腰",
+      "黄鹤楼"
+    ],
+    "answerIndex": 0,
+    "explanation": "天安门是北京的标志。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-11",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "北京的“北”的拼音是？",
+    "options": [
+      "běi",
+      "nán",
+      "xī",
+      "dōng"
+    ],
+    "answerIndex": 0,
+    "explanation": "“北”读 běi。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-12",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "声母“b、p、m、f”中，哪个读“摸”？",
+    "options": [
+      "b",
+      "p",
+      "m",
+      "f"
+    ],
+    "answerIndex": 2,
+    "explanation": "m 读“摸”。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g1-chinese-13",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“明”是由哪两个字组成的？",
+    "options": [
+      "日和月",
+      "山和水",
+      "天和地",
+      "人和口"
+    ],
+    "answerIndex": 0,
+    "explanation": "“明”由“日”和“月”组成。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-chinese-14",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“月”的拼音是？",
+    "options": [
+      "yuè",
+      "rì",
+      "xīng",
+      "yún"
+    ],
+    "answerIndex": 0,
+    "explanation": "“月”读 yuè。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-15",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "《静夜思》的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "白居易",
+      "王维"
+    ],
+    "answerIndex": 0,
+    "explanation": "《静夜思》是李白的诗。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-chinese-16",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“天”的拼音是？",
+    "options": [
+      "dì",
+      "tiān",
+      "rén",
+      "dà"
+    ],
+    "answerIndex": 1,
+    "explanation": "“天”读 tiān。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-17",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“大”可以组成哪个词？",
+    "options": [
+      "大树",
+      "大月",
+      "大水",
+      "大火"
+    ],
+    "answerIndex": 0,
+    "explanation": "“大树”是常用词。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g1-chinese-18",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“上”和“下”是一对什么词？",
+    "options": [
+      "近义词",
+      "反义词",
+      "同音词",
+      "多音字"
+    ],
+    "answerIndex": 1,
+    "explanation": "“上”和“下”意思相反，是反义词。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-chinese-19",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "“白毛浮绿水”的下一句是？",
+    "options": [
+      "曲项向天歌",
+      "红掌拨清波",
+      "低头思故乡",
+      "举头望明月"
+    ],
+    "answerIndex": 1,
+    "explanation": "《咏鹅》：白毛浮绿水，红掌拨清波。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g1-chinese-20",
+    "city": "beijing",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "“红灯停，绿灯行”说的是什么规则？",
+    "options": [
+      "交通规则",
+      "课堂规则",
+      "游戏规则",
+      "吃饭规则"
+    ],
+    "answerIndex": 0,
+    "explanation": "红灯停、绿灯行是交通规则。",
+    "difficulty": 2
+  }
+]

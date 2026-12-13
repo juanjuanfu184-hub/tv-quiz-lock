@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g2-math-01",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "6 × 2 = ?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answerIndex": 1,
+    "explanation": "6乘2等于12。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-02",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "8 × 8 = ?",
+    "options": [
+      "66",
+      "62",
+      "68",
+      "64"
+    ],
+    "answerIndex": 3,
+    "explanation": "8乘8等于64。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-03",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "9 × 3 = ?",
+    "options": [
+      "29",
+      "25",
+      "27",
+      "31"
+    ],
+    "answerIndex": 2,
+    "explanation": "9乘3等于27。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-04",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "8 × 3 = ?",
+    "options": [
+      "26",
+      "24",
+      "28",
+      "22"
+    ],
+    "answerIndex": 1,
+    "explanation": "8乘3等于24。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-05",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "9 × 6 = ?",
+    "options": [
+      "56",
+      "52",
+      "54",
+      "58"
+    ],
+    "answerIndex": 2,
+    "explanation": "9乘6等于54。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-06",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "6 × 7 = ?",
+    "options": [
+      "44",
+      "40",
+      "42",
+      "46"
+    ],
+    "answerIndex": 2,
+    "explanation": "6乘7等于42。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-07",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "8 × 9 = ?",
+    "options": [
+      "74",
+      "72",
+      "76",
+      "70"
+    ],
+    "answerIndex": 1,
+    "explanation": "8乘9等于72。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-08",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "2 × 6 = ?",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "16"
+    ],
+    "answerIndex": 2,
+    "explanation": "2乘6等于12。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-09",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "6 × 3 = ?",
+    "options": [
+      "16",
+      "20",
+      "22",
+      "18"
+    ],
+    "answerIndex": 3,
+    "explanation": "6乘3等于18。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-10",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "67 + 13 = ?",
+    "options": [
+      "81",
+      "82",
+      "80",
+      "79"
+    ],
+    "answerIndex": 2,
+    "explanation": "67加13等于80。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-11",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "认识长度单位",
+    "stem": "1米等于多少厘米？",
+    "options": [
+      "10厘米",
+      "50厘米",
+      "100厘米",
+      "1000厘米"
+    ],
+    "answerIndex": 2,
+    "explanation": "1米=100厘米。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-12",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "认识时间",
+    "stem": "1小时等于多少分钟？",
+    "options": [
+      "30分钟",
+      "45分钟",
+      "60分钟",
+      "90分钟"
+    ],
+    "answerIndex": 2,
+    "explanation": "1小时=60分钟。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-math-13",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "72 + 18 = ?",
+    "options": [
+      "89",
+      "90",
+      "92",
+      "91"
+    ],
+    "answerIndex": 1,
+    "explanation": "72加18等于90。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-math-14",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "64 + 30 = ?",
+    "options": [
+      "95",
+      "94",
+      "96",
+      "93"
+    ],
+    "answerIndex": 1,
+    "explanation": "64加30等于94。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-math-15",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "100以内加减法",
+    "stem": "40 + 45 = ?",
+    "options": [
+      "86",
+      "85",
+      "84",
+      "87"
+    ],
+    "answerIndex": 1,
+    "explanation": "40加45等于85。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-math-16",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "每排有8个座位，3排一共有多少个座位？",
+    "options": [
+      "30",
+      "24",
+      "27",
+      "21"
+    ],
+    "answerIndex": 1,
+    "explanation": "8×3=24，一共24个。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-math-17",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "乘法口诀",
+    "stem": "每排有5个座位，9排一共有多少个座位？",
+    "options": [
+      "42",
+      "48",
+      "51",
+      "45"
+    ],
+    "answerIndex": 3,
+    "explanation": "5×9=45，一共45个。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-math-18",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "26 + 36 = ?",
+    "options": [
+      "61",
+      "64",
+      "62",
+      "63"
+    ],
+    "answerIndex": 2,
+    "explanation": "26+36=62。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-math-19",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "15 + 41 = ?",
+    "options": [
+      "57",
+      "55",
+      "56",
+      "58"
+    ],
+    "answerIndex": 2,
+    "explanation": "15+41=56。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g2-math-20",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "44 + 45 = ?",
+    "options": [
+      "89",
+      "90",
+      "91",
+      "88"
+    ],
+    "answerIndex": 0,
+    "explanation": "44+45=89。",
+    "difficulty": 3
+  }
+]

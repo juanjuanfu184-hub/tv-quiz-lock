@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Permission wizard: 5 rows, each row is RED until granted. Finish is
+     disabled in code until 5/5 (see PermissionWizardActivity). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="48dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="家长设置：请逐项打开以下 5 个权限" android:textSize="32sp" android:textColor="#FFFFFF" />
+    <TextView android:id="@+id/row_overlay" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="1. 悬浮窗权限（锁屏要盖在视频上面）" android:textSize="24sp" android:textColor="#FF5252" />
+    <Button android:id="@+id/btn_overlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去打开悬浮窗" />
+    <TextView android:id="@+id/row_usage" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="2. 使用情况访问（知道孩子在看哪个 App）" android:textSize="24sp" android:textColor="#FF5252" />
+    <Button android:id="@+id/btn_usage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去打开使用情况访问" />
+    <TextView android:id="@+id/row_accessibility" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="3. 无障碍服务（拦截返回键、暂停视频）" android:textSize="24sp" android:textColor="#FF5252" />
+    <Button android:id="@+id/btn_accessibility" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去打开无障碍" />
+    <TextView android:id="@+id/row_battery" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="4. 忽略电池优化（后台计时不被杀掉）" android:textSize="24sp" android:textColor="#FF5252" />
+    <Button android:id="@+id/btn_battery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去打开电池优化豁免" />
+    <TextView android:id="@+id/row_boot" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="5. 开机自启（断电重启后锁还在）" android:textSize="24sp" android:textColor="#FF5252" />
+    <Button android:id="@+id/btn_boot_confirm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我已在电视设置里打开自启" />
+    <Button android:id="@+id/btn_finish" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="完成，进入儿童桌面" android:enabled="false" />
+    <Button android:id="@+id/btn_supported_tvs" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="先看看：支持的电视（我家电视能不能装）" android:layout_marginTop="24dp" />
+</LinearLayout>

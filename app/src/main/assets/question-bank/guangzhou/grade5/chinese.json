@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g5-chinese-01",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与概括",
+    "stem": "“欲作家书意万重”的意思是？",
+    "options": [
+      "想写家书，心里有说不完的话",
+      "家书很难写",
+      "家书很重",
+      "不想写家书"
+    ],
+    "answerIndex": 0,
+    "explanation": "“意万重”指心里有说不完的话。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-02",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "文言文初步",
+    "stem": "“学而时习之”的下一句是？",
+    "options": [
+      "不亦说乎",
+      "温故而知新",
+      "三人行必有我师",
+      "学而不思则罔"
+    ],
+    "answerIndex": 0,
+    "explanation": "《论语》：学而时习之，不亦说乎。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-03",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与概括",
+    "stem": "广州的“陈家祠”是什么地方？",
+    "options": [
+      "岭南祠堂建筑",
+      "学校",
+      "市场",
+      "车站"
+    ],
+    "answerIndex": 0,
+    "explanation": "陈家祠是岭南祠堂建筑的代表。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-04",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
+    "stem": "“复恐匆匆说不尽”的下一句是？",
+    "options": [
+      "行人临发又开封",
+      "明月何时照我还",
+      "欲作家书意万重",
+      "春风又绿江南岸"
+    ],
+    "answerIndex": 0,
+    "explanation": "《秋思》：复恐匆匆说不尽，行人临发又开封。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-05",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
+    "stem": "“洛阳城里见秋风”出自哪首诗？",
+    "options": [
+      "《泊船瓜洲》",
+      "《秋思》",
+      "《静夜思》",
+      "《春晓》"
+    ],
+    "answerIndex": 1,
+    "explanation": "出自张籍的《秋思》。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-06",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "文言文初步",
+    "stem": "“学而不思则罔”中“罔”的意思是？",
+    "options": [
+      "迷惑",
+      "网",
+      "忘记",
+      "学习"
+    ],
+    "answerIndex": 0,
+    "explanation": "“罔”指迷惑、糊涂。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-07",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "说明方法",
+    "stem": "“太阳离我们约有一亿五千万千米远”用了哪种说明方法？",
+    "options": [
+      "打比方",
+      "列数字",
+      "举例子",
+      "作比较"
+    ],
+    "answerIndex": 1,
+    "explanation": "用具体数字说明，是列数字。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-08",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "文言文初步",
+    "stem": "“三人行，必有我师焉”出自哪本书？",
+    "options": [
+      "《论语》",
+      "《孟子》",
+      "《诗经》",
+      "《史记》"
+    ],
+    "answerIndex": 0,
+    "explanation": "出自《论语》。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-09",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
+    "stem": "《泊船瓜洲》的作者是？",
+    "options": [
+      "苏轼",
+      "王安石",
+      "李白",
+      "杜甫"
+    ],
+    "answerIndex": 1,
+    "explanation": "《泊船瓜洲》是王安石的诗。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-10",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "说明方法",
+    "stem": "介绍珠江时，用“珠江全长2320千米”用了什么说明方法？",
+    "options": [
+      "列数字",
+      "打比方",
+      "举例子",
+      "作比较"
+    ],
+    "answerIndex": 0,
+    "explanation": "用具体数字，是列数字。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-11",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
+    "stem": "张籍是哪个朝代的诗人？",
+    "options": [
+      "唐朝",
+      "宋朝",
+      "明朝",
+      "清朝"
+    ],
+    "answerIndex": 0,
+    "explanation": "张籍是唐代诗人。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-12",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
+    "stem": "“明月何时照我还”中的“还”是什么意思？",
+    "options": [
+      "回来",
+      "还书",
+      "还有",
+      "还给"
+    ],
+    "answerIndex": 0,
+    "explanation": "“还”指回到家乡。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-chinese-13",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "说明方法",
+    "stem": "“大象的体重相当于六头牛”用了哪种说明方法？",
+    "options": [
+      "列数字",
+      "作比较",
+      "打比方",
+      "举例子"
+    ],
+    "answerIndex": 1,
+    "explanation": "用牛作比较，是作比较。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-chinese-14",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "文言文初步",
+    "stem": "“思而不学则殆”中“殆”的意思是？",
+    "options": [
+      "危险、有害",
+      "安全",
+      "快乐",
+      "安静"
+    ],
+    "answerIndex": 0,
+    "explanation": "“殆”指危险、有害。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-chinese-15",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "文言文初步",
+    "stem": "“学而不思则罔，思而不学则殆”出自哪本书？",
+    "options": [
+      "《论语》",
+      "《孟子》",
+      "《诗经》",
+      "《史记》"
+    ],
+    "answerIndex": 0,
+    "explanation": "出自《论语》。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-chinese-16",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "说明方法",
+    "stem": "“鲸每天要吃三吨食物”用了哪种说明方法？",
+    "options": [
+      "打比方",
+      "列数字",
+      "举例子",
+      "作比较"
+    ],
+    "answerIndex": 1,
+    "explanation": "用具体数字，是列数字。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-chinese-17",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与概括",
+    "stem": "《秋思》中诗人思念的是什么？",
+    "options": [
+      "家乡和亲人",
+      "朋友",
+      "老师",
+      "风景"
+    ],
+    "answerIndex": 0,
+    "explanation": "《秋思》表达对家乡和亲人的思念。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-chinese-18",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与概括",
+    "stem": "概括文章主要内容，一般要抓住什么？",
+    "options": [
+      "主要人物和主要事件",
+      "所有细节",
+      "第一句话",
+      "最后一句话"
+    ],
+    "answerIndex": 0,
+    "explanation": "概括要抓住主要人物和主要事件。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-chinese-19",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
+    "stem": "“春风又绿江南岸”的下一句是？",
+    "options": [
+      "明月何时照我还",
+      "洛阳城里见秋风",
+      "欲作家书意万重",
+      "秋风萧瑟天气凉"
+    ],
+    "answerIndex": 0,
+    "explanation": "《泊船瓜洲》：春风又绿江南岸，明月何时照我还。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g5-chinese-20",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "chinese",
+    "knowledgePoint": "文言文初步",
+    "stem": "“温故而知新”的意思是？",
+    "options": [
+      "复习旧知识，获得新理解",
+      "只学新知识",
+      "忘记旧知识",
+      "不学习"
+    ],
+    "answerIndex": 0,
+    "explanation": "温习旧知识，能有新体会。",
+    "difficulty": 3
+  }
+]

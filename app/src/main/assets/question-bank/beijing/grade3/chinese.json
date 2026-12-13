@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g3-chinese-01",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“快乐”的反义词是？",
+    "options": [
+      "高兴",
+      "开心",
+      "悲伤",
+      "愉快"
+    ],
+    "answerIndex": 2,
+    "explanation": "“快乐”的反义词是“悲伤”。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-02",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“温暖”的反义词是？",
+    "options": [
+      "温和",
+      "寒冷",
+      "炎热",
+      "凉爽"
+    ],
+    "answerIndex": 1,
+    "explanation": "“温暖”的反义词是“寒冷”。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-03",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“仔细”的近义词是？",
+    "options": [
+      "马虎",
+      "认真",
+      "粗心",
+      "大意"
+    ],
+    "answerIndex": 1,
+    "explanation": "“仔细”的近义词是“认真”。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-04",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“弯曲”的反义词是？",
+    "options": [
+      "笔直",
+      "弯弯",
+      "曲折",
+      "弯曲"
+    ],
+    "answerIndex": 0,
+    "explanation": "“弯曲”的反义词是“笔直”。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-chinese-05",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "“长城”在北京的哪个方向？",
+    "options": [
+      "北京北部山区",
+      "市中心",
+      "北京南部",
+      "北京东部平原"
+    ],
+    "answerIndex": 0,
+    "explanation": "长城主要在北京北部山区。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g3-chinese-06",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "北京的“颐和园”是什么地方？",
+    "options": [
+      "皇家园林",
+      "学校",
+      "市场",
+      "车站"
+    ],
+    "answerIndex": 0,
+    "explanation": "颐和园是皇家园林。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-07",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "比喻句中，“弯弯的月亮像小船”把月亮比作什么？",
+    "options": [
+      "小船",
+      "星星",
+      "太阳",
+      "云朵"
+    ],
+    "answerIndex": 0,
+    "explanation": "把月亮比作小船。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-08",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "北京版课文里常读的《咏柳》的作者是？",
+    "options": [
+      "李白",
+      "贺知章",
+      "杜甫",
+      "白居易"
+    ],
+    "answerIndex": 1,
+    "explanation": "《咏柳》是贺知章的诗。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-09",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "“日出江花红胜火”的下一句是？",
+    "options": [
+      "春来江水绿如蓝",
+      "疑是银河落九天",
+      "更上一层楼",
+      "花落知多少"
+    ],
+    "answerIndex": 0,
+    "explanation": "《忆江南》：日出江花红胜火，春来江水绿如蓝。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-chinese-10",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“爪”和“瓜”有什么关系？",
+    "options": [
+      "同音字",
+      "形近字",
+      "近义词",
+      "反义词"
+    ],
+    "answerIndex": 1,
+    "explanation": "“爪”和“瓜”字形相近，是形近字。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-chinese-11",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“尽”在“尽力”中读？",
+    "options": [
+      "jìn",
+      "jǐn",
+      "jīng",
+      "jìng"
+    ],
+    "answerIndex": 0,
+    "explanation": "“尽力”的“尽”读 jìn。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-chinese-12",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“雄伟”的近义词是？",
+    "options": [
+      "矮小",
+      "壮观",
+      "平凡",
+      "普通"
+    ],
+    "answerIndex": 1,
+    "explanation": "“雄伟”的近义词是“壮观”。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-13",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“著名”的近义词是？",
+    "options": [
+      "出名",
+      "无名",
+      "平凡",
+      "普通"
+    ],
+    "answerIndex": 0,
+    "explanation": "“著名”的近义词是“出名”。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g3-chinese-14",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“兴”在“高兴”中读？",
+    "options": [
+      "xīng",
+      "xìng",
+      "xíng",
+      "xiǎng"
+    ],
+    "answerIndex": 1,
+    "explanation": "“高兴”的“兴”读 xìng。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-15",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“首都”的“首”是什么意思？",
+    "options": [
+      "头、第一",
+      "手",
+      "脚",
+      "尾巴"
+    ],
+    "answerIndex": 0,
+    "explanation": "“首”有头、第一的意思。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-16",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“行”在“银行”中读？",
+    "options": [
+      "xíng",
+      "háng",
+      "xìng",
+      "hàng"
+    ],
+    "answerIndex": 1,
+    "explanation": "“银行”的“行”读 háng。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g3-chinese-17",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "写一件事，一般要写清楚什么？",
+    "options": [
+      "时间、地点、人物、事情",
+      "只写时间",
+      "只写地点",
+      "只写人物"
+    ],
+    "answerIndex": 0,
+    "explanation": "记事要写清时间、地点、人物和事情经过。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-18",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "《望庐山瀑布》的作者是？",
+    "options": [
+      "杜甫",
+      "李白",
+      "白居易",
+      "苏轼"
+    ],
+    "answerIndex": 1,
+    "explanation": "《望庐山瀑布》是李白的诗。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-19",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "“飞流直下三千尺”的下一句是？",
+    "options": [
+      "疑是银河落九天",
+      "黄河入海流",
+      "更上一层楼",
+      "处处闻啼鸟"
+    ],
+    "answerIndex": 0,
+    "explanation": "《望庐山瀑布》：飞流直下三千尺，疑是银河落九天。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g3-chinese-20",
+    "city": "beijing",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "“萧萧梧叶送寒声”出自哪首诗？",
+    "options": [
+      "《夜书所见》",
+      "《望庐山瀑布》",
+      "《春晓》",
+      "《静夜思》"
+    ],
+    "answerIndex": 0,
+    "explanation": "“萧萧梧叶送寒声”出自《夜书所见》。",
+    "difficulty": 2
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g1-chinese-01",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“上”和“下”是一对什么词？",
+    "options": [
+      "近义词",
+      "反义词",
+      "同音词",
+      "多音字"
+    ],
+    "answerIndex": 1,
+    "explanation": "“上”和“下”意思相反，是反义词。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-chinese-02",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "“红灯停，绿灯行”说的是什么规则？",
+    "options": [
+      "交通规则",
+      "课堂规则",
+      "游戏规则",
+      "吃饭规则"
+    ],
+    "answerIndex": 0,
+    "explanation": "红灯停、绿灯行是交通规则。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-chinese-03",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“明”是由哪两个字组成的？",
+    "options": [
+      "日和月",
+      "山和水",
+      "天和地",
+      "人和口"
+    ],
+    "answerIndex": 0,
+    "explanation": "“明”由“日”和“月”组成。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-chinese-04",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "太阳从哪边升起？",
+    "options": [
+      "东边",
+      "西边",
+      "南边",
+      "北边"
+    ],
+    "answerIndex": 0,
+    "explanation": "太阳从东边升起。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-05",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "一年有几个季节？",
+    "options": [
+      "2个",
+      "3个",
+      "4个",
+      "5个"
+    ],
+    "answerIndex": 2,
+    "explanation": "一年有春夏秋冬四个季节。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-06",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“天”的拼音是？",
+    "options": [
+      "dì",
+      "tiān",
+      "rén",
+      "dà"
+    ],
+    "answerIndex": 1,
+    "explanation": "“天”读 tiān。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-07",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“大”可以组成哪个词？",
+    "options": [
+      "大树",
+      "大月",
+      "大水",
+      "大火"
+    ],
+    "answerIndex": 0,
+    "explanation": "“大树”是常用词。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-08",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“山”的拼音是？",
+    "options": [
+      "tiān",
+      "dà",
+      "shān",
+      "rén"
+    ],
+    "answerIndex": 2,
+    "explanation": "“山”读 shān。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-09",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "声母“b、p、m、f”中，哪个读“摸”？",
+    "options": [
+      "b",
+      "p",
+      "m",
+      "f"
+    ],
+    "answerIndex": 2,
+    "explanation": "m 读“摸”。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g1-chinese-10",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“日”的拼音是？",
+    "options": [
+      "rì",
+      "yuè",
+      "shān",
+      "shuǐ"
+    ],
+    "answerIndex": 0,
+    "explanation": "“日”读 rì。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-11",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "广州的市花是？",
+    "options": [
+      "桃花",
+      "木棉花",
+      "荷花",
+      "菊花"
+    ],
+    "answerIndex": 1,
+    "explanation": "广州的市花是木棉花。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-12",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "《静夜思》的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "白居易",
+      "王维"
+    ],
+    "answerIndex": 0,
+    "explanation": "《静夜思》是李白的诗。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-chinese-13",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“羊城”是哪个城市的别称？",
+    "options": [
+      "北京",
+      "上海",
+      "广州",
+      "西安"
+    ],
+    "answerIndex": 2,
+    "explanation": "广州别称“羊城”。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-chinese-14",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "广州的母亲河是？",
+    "options": [
+      "长江",
+      "黄河",
+      "珠江",
+      "淮河"
+    ],
+    "answerIndex": 2,
+    "explanation": "珠江是广州的母亲河。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-15",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "“白毛浮绿水”的下一句是？",
+    "options": [
+      "曲项向天歌",
+      "红掌拨清波",
+      "低头思故乡",
+      "举头望明月"
+    ],
+    "answerIndex": 1,
+    "explanation": "《咏鹅》：白毛浮绿水，红掌拨清波。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g1-chinese-16",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "广州的“广”的拼音是？",
+    "options": [
+      "guǎng",
+      "guāng",
+      "gǎng",
+      "guàng"
+    ],
+    "answerIndex": 0,
+    "explanation": "“广”读 guǎng。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-17",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "看图说话与阅读常识",
+    "stem": "广州的天气通常怎么样？",
+    "options": [
+      "很冷",
+      "温暖湿润",
+      "很干燥",
+      "常下雪"
+    ],
+    "answerIndex": 1,
+    "explanation": "广州温暖湿润。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g1-chinese-18",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《静夜思》《咏鹅》",
+    "stem": "“床前明月光”的下一句是？",
+    "options": [
+      "疑是地上霜",
+      "举头望明月",
+      "低头思故乡",
+      "春眠不觉晓"
+    ],
+    "answerIndex": 0,
+    "explanation": "《静夜思》：床前明月光，疑是地上霜。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-19",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "拼音与声母韵母",
+    "stem": "“水”的拼音是？",
+    "options": [
+      "huǒ",
+      "shuǐ",
+      "mù",
+      "tǔ"
+    ],
+    "answerIndex": 1,
+    "explanation": "“水”读 shuǐ。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g1-chinese-20",
+    "city": "guangzhou",
+    "grade": 1,
+    "subject": "chinese",
+    "knowledgePoint": "汉字组词",
+    "stem": "“州”可以组成哪个词？",
+    "options": [
+      "广州",
+      "州水",
+      "州山",
+      "州花"
+    ],
+    "answerIndex": 0,
+    "explanation": "“广州”是常用词。",
+    "difficulty": 1
+  }
+]

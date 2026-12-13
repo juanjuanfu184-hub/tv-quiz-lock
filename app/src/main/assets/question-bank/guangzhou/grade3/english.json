@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g3-english-01",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "职业与场所单词",
+    "stem": "“学校”的英文是？",
+    "options": [
+      "hospital",
+      "school",
+      "park",
+      "shop"
+    ],
+    "answerIndex": 1,
+    "explanation": "学校是 school。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-02",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "月份与季节",
+    "stem": "一年中第一个月是？",
+    "options": [
+      "February",
+      "January",
+      "March",
+      "December"
+    ],
+    "answerIndex": 1,
+    "explanation": "一月是 January。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-03",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "句型 What is this? / Where is",
+    "stem": "“你是谁？”用英语怎么说？",
+    "options": [
+      "What are you?",
+      "Where are you?",
+      "Who are you?",
+      "How are you?"
+    ],
+    "answerIndex": 2,
+    "explanation": "你是谁：Who are you?。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-english-04",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "月份与季节",
+    "stem": "广州的冬天天气怎么样？",
+    "options": [
+      "It is warm in winter in Guangzhou.",
+      "It is cold in winter in Guangzhou.",
+      "It is snowy in winter in Guangzhou.",
+      "It is freezing in winter in Guangzhou."
+    ],
+    "answerIndex": 0,
+    "explanation": "广州冬天温暖。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-05",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "一般现在时",
+    "stem": "She ___ apples.",
+    "options": [
+      "like",
+      "likes",
+      "liking",
+      "liked"
+    ],
+    "answerIndex": 1,
+    "explanation": "she 作主语，like 加 s：likes。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-06",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "句型 What is this? / Where is",
+    "stem": "“这是什么？”用英语怎么说？",
+    "options": [
+      "What is this?",
+      "Where is this?",
+      "Who is this?",
+      "How is this?"
+    ],
+    "answerIndex": 0,
+    "explanation": "这是什么：What is this?。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-07",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "句型 What is this? / Where is",
+    "stem": "“我的书在哪里？”用英语怎么说？",
+    "options": [
+      "What is my book?",
+      "Where is my book?",
+      "Who is my book?",
+      "How is my book?"
+    ],
+    "answerIndex": 1,
+    "explanation": "我的书在哪里：Where is my book?。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-08",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "一般现在时",
+    "stem": "He ___ to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "went"
+    ],
+    "answerIndex": 1,
+    "explanation": "he 作主语，一般现在时动词加 s：goes。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-09",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "职业与场所单词",
+    "stem": "“公园”的英文是？",
+    "options": [
+      "school",
+      "park",
+      "shop",
+      "hospital"
+    ],
+    "answerIndex": 1,
+    "explanation": "公园是 park。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-english-10",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "句型 What is this? / Where is",
+    "stem": "“广州塔在哪里？”用英语怎么说？",
+    "options": [
+      "What is Canton Tower?",
+      "Where is Canton Tower?",
+      "Who is Canton Tower?",
+      "How is Canton Tower?"
+    ],
+    "answerIndex": 1,
+    "explanation": "广州塔在哪里：Where is Canton Tower?。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-11",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "一般现在时",
+    "stem": "They ___ football on Sunday.",
+    "options": [
+      "plays",
+      "play",
+      "playing",
+      "played"
+    ],
+    "answerIndex": 1,
+    "explanation": "they 作主语，动词用原形 play。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-english-12",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "职业与场所单词",
+    "stem": "“厨师”的英文是？",
+    "options": [
+      "teacher",
+      "doctor",
+      "cook",
+      "farmer"
+    ],
+    "answerIndex": 2,
+    "explanation": "厨师是 cook。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-13",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "月份与季节",
+    "stem": "“六月”的英文是？",
+    "options": [
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "answerIndex": 1,
+    "explanation": "六月是 June。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g3-english-14",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "月份与季节",
+    "stem": "一年有几个月？",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answerIndex": 2,
+    "explanation": "一年有 12 个月。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-english-15",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "职业与场所单词",
+    "stem": "“医生”的英文是？",
+    "options": [
+      "teacher",
+      "doctor",
+      "farmer",
+      "driver"
+    ],
+    "answerIndex": 1,
+    "explanation": "医生是 doctor。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-16",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "月份与季节",
+    "stem": "“十二月”的英文是？",
+    "options": [
+      "November",
+      "October",
+      "December",
+      "September"
+    ],
+    "answerIndex": 2,
+    "explanation": "十二月是 December。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g3-english-17",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "月份与季节",
+    "stem": "“春天”的英文是？",
+    "options": [
+      "summer",
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "answerIndex": 3,
+    "explanation": "春天是 spring。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-18",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "一般现在时",
+    "stem": "He ___ in Guangzhou.",
+    "options": [
+      "live",
+      "lives",
+      "living",
+      "lived"
+    ],
+    "answerIndex": 1,
+    "explanation": "he 作主语，用 lives。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-english-19",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "职业与场所单词",
+    "stem": "“农民”的英文是？",
+    "options": [
+      "teacher",
+      "doctor",
+      "farmer",
+      "driver"
+    ],
+    "answerIndex": 2,
+    "explanation": "农民是 farmer。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-english-20",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "english",
+    "knowledgePoint": "一般现在时",
+    "stem": "They ___ morning tea every Sunday.",
+    "options": [
+      "has",
+      "have",
+      "having",
+      "had"
+    ],
+    "answerIndex": 1,
+    "explanation": "they 作主语，用 have。",
+    "difficulty": 2
+  }
+]

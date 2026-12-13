@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g4-chinese-01",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "修辞手法",
+    "stem": "“红红的太阳像一个大火球”用了什么修辞？",
+    "options": [
+      "拟人",
+      "比喻",
+      "夸张",
+      "排比"
+    ],
+    "answerIndex": 1,
+    "explanation": "把太阳比作大火球，是比喻。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-02",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《题西林壁》《游山西村》",
+    "stem": "“只缘身在此山中”的“缘”是什么意思？",
+    "options": [
+      "因为",
+      "沿着",
+      "缘分",
+      "边缘"
+    ],
+    "answerIndex": 0,
+    "explanation": "“只缘”指只因为。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-03",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "修辞手法",
+    "stem": "“木棉花开了，红红的像一团火”用了什么修辞？",
+    "options": [
+      "拟人",
+      "比喻",
+      "夸张",
+      "排比"
+    ],
+    "answerIndex": 1,
+    "explanation": "把木棉花比作一团火，是比喻。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-04",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“守株待兔”告诉我们什么道理？",
+    "options": [
+      "要勤劳，不能等运气",
+      "兔子很可爱",
+      "树桩很有用",
+      "要多种树"
+    ],
+    "answerIndex": 0,
+    "explanation": "“守株待兔”讽刺不劳而获、死守教条。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-05",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《题西林壁》《游山西村》",
+    "stem": "《游山西村》的作者陆游是哪个朝代的诗人？",
+    "options": [
+      "唐朝",
+      "宋朝",
+      "明朝",
+      "清朝"
+    ],
+    "answerIndex": 1,
+    "explanation": "陆游是宋代诗人。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-06",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《题西林壁》《游山西村》",
+    "stem": "“不识庐山真面目”的上一句是？",
+    "options": [
+      "横看成岭侧成峰",
+      "只缘身在此山中",
+      "远近高低各不同",
+      "山重水复疑无路"
+    ],
+    "answerIndex": 1,
+    "explanation": "上一句是“只缘身在此山中”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-07",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“五羊衔谷”与哪个城市有关？",
+    "options": [
+      "北京",
+      "上海",
+      "广州",
+      "西安"
+    ],
+    "answerIndex": 2,
+    "explanation": "“五羊衔谷”是广州的传说。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-08",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "说明文阅读常识",
+    "stem": "介绍广州塔时，用“广州塔高600米”用了什么说明方法？",
+    "options": [
+      "列数字",
+      "打比方",
+      "举例子",
+      "作比较"
+    ],
+    "answerIndex": 0,
+    "explanation": "用具体数字，是列数字。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-09",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“亡羊补牢”的意思是？",
+    "options": [
+      "羊丢了就不要了",
+      "出了问题及时补救，还不晚",
+      "羊圈要加固",
+      "要多养羊"
+    ],
+    "answerIndex": 1,
+    "explanation": "“亡羊补牢”指出问题后及时补救还不晚。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-10",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“生机勃勃”最适合形容什么？",
+    "options": [
+      "春天的广州",
+      "冬天的雪地",
+      "沙漠",
+      "冰面"
+    ],
+    "answerIndex": 0,
+    "explanation": "“生机勃勃”形容春天生机盎然。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-11",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《题西林壁》《游山西村》",
+    "stem": "“横看成岭侧成峰”的下一句是？",
+    "options": [
+      "远近高低各不同",
+      "不识庐山真面目",
+      "只缘身在此山中",
+      "山重水复疑无路"
+    ],
+    "answerIndex": 0,
+    "explanation": "《题西林壁》：横看成岭侧成峰，远近高低各不同。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-12",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“井底之蛙”比喻什么人？",
+    "options": [
+      "见识短浅的人",
+      "住在井里的人",
+      "喜欢青蛙的人",
+      "会游泳的人"
+    ],
+    "answerIndex": 0,
+    "explanation": "“井底之蛙”比喻见识短浅的人。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-chinese-13",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "修辞手法",
+    "stem": "“小鸟在枝头唱歌”用了什么修辞？",
+    "options": [
+      "比喻",
+      "拟人",
+      "夸张",
+      "排比"
+    ],
+    "answerIndex": 1,
+    "explanation": "把小鸟写成会唱歌的人，是拟人。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-chinese-14",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "修辞手法",
+    "stem": "“珠江像一条玉带”用了什么修辞？",
+    "options": [
+      "拟人",
+      "比喻",
+      "夸张",
+      "排比"
+    ],
+    "answerIndex": 1,
+    "explanation": "把珠江比作玉带，是比喻。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-chinese-15",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“画蛇添足”的意思是？",
+    "options": [
+      "画蛇很简单",
+      "做了多余的事，反而坏事",
+      "蛇画得很像",
+      "要多画几笔"
+    ],
+    "answerIndex": 1,
+    "explanation": "“画蛇添足”指做了多余的事，反而弄巧成拙。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-chinese-16",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "修辞手法",
+    "stem": "“桃花潭水深千尺，不及汪伦送我情”用了什么修辞？",
+    "options": [
+      "比喻",
+      "拟人",
+      "夸张",
+      "排比"
+    ],
+    "answerIndex": 2,
+    "explanation": "“深千尺”是夸张。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-chinese-17",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《题西林壁》《游山西村》",
+    "stem": "“山重水复疑无路”的下一句是？",
+    "options": [
+      "柳暗花明又一村",
+      "只缘身在此山中",
+      "远近高低各不同",
+      "更上一层楼"
+    ],
+    "answerIndex": 0,
+    "explanation": "《游山西村》：山重水复疑无路，柳暗花明又一村。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-chinese-18",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "成语积累",
+    "stem": "“一心一意”的意思是？",
+    "options": [
+      "三心二意",
+      "专心致志",
+      "一会儿这样一会儿那样",
+      "心不在焉"
+    ],
+    "answerIndex": 1,
+    "explanation": "“一心一意”指专心致志。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-chinese-19",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "说明文阅读常识",
+    "stem": "说明文常用的说明方法不包括哪一个？",
+    "options": [
+      "举例子",
+      "列数字",
+      "打比方",
+      "写对话"
+    ],
+    "answerIndex": 3,
+    "explanation": "写对话不是说明方法。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g4-chinese-20",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《题西林壁》《游山西村》",
+    "stem": "《题西林壁》的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "苏轼",
+      "王安石"
+    ],
+    "answerIndex": 2,
+    "explanation": "《题西林壁》是苏轼的诗。",
+    "difficulty": 3
+  }
+]

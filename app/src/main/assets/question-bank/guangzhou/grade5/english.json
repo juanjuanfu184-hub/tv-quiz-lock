@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g5-english-01",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "过去时",
+    "stem": "She ___ a book last night.",
+    "options": [
+      "read",
+      "reads",
+      "reading",
+      "readed"
+    ],
+    "answerIndex": 0,
+    "explanation": "read 的过去式仍是 read（读音不同）。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-02",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "过去时",
+    "stem": "They ___ TV last night.",
+    "options": [
+      "watch",
+      "watches",
+      "watched",
+      "watching"
+    ],
+    "answerIndex": 2,
+    "explanation": "last night 用过去时 watched。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-english-03",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "学校生活与兴趣爱好",
+    "stem": "“足球”的英文是？",
+    "options": [
+      "basketball",
+      "football",
+      "volleyball",
+      "tennis"
+    ],
+    "answerIndex": 1,
+    "explanation": "足球是 football。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-04",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "学校生活与兴趣爱好",
+    "stem": "“我最喜欢的科目是英语”用英语怎么说？",
+    "options": [
+      "My favourite subject is English.",
+      "My favourite subject are English.",
+      "My favourite subjects is English.",
+      "My favourite subject is England."
+    ],
+    "answerIndex": 0,
+    "explanation": "最喜欢的科目：My favourite subject is English.。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g5-english-05",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "过去时",
+    "stem": "“昨天”的英文是？",
+    "options": [
+      "today",
+      "tomorrow",
+      "yesterday",
+      "now"
+    ],
+    "answerIndex": 2,
+    "explanation": "昨天是 yesterday。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-06",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短句",
+    "stem": "My mother is a teacher. She ___ English.",
+    "options": [
+      "teach",
+      "teaches",
+      "teaching",
+      "taught"
+    ],
+    "answerIndex": 1,
+    "explanation": "she 作主语，一般现在时 teaches。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-english-07",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "句型 Can you / Could you",
+    "stem": "— Can you sing? — ___",
+    "options": [
+      "Yes, I can.",
+      "Yes, I do.",
+      "Yes, I am.",
+      "Yes, I have."
+    ],
+    "answerIndex": 0,
+    "explanation": "Can 引导的问句回答 Yes, I can.。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-english-08",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短句",
+    "stem": "“我昨天去了公园”用英语怎么说？",
+    "options": [
+      "I go to the park yesterday.",
+      "I went to the park yesterday.",
+      "I goes to the park yesterday.",
+      "I going to the park yesterday."
+    ],
+    "answerIndex": 1,
+    "explanation": "昨天用过去时 went。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-09",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "句型 Can you / Could you",
+    "stem": "— Can you speak Cantonese? — ___",
+    "options": [
+      "Yes, I can.",
+      "Yes, I do.",
+      "Yes, I am.",
+      "Yes, I have."
+    ],
+    "answerIndex": 0,
+    "explanation": "Can 问句回答 Yes, I can.。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-english-10",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短句",
+    "stem": "Guangzhou is in the south of China. Guangzhou is in the ___ of China.",
+    "options": [
+      "north",
+      "south",
+      "east",
+      "west"
+    ],
+    "answerIndex": 1,
+    "explanation": "广州在中国南方。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-11",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "学校生活与兴趣爱好",
+    "stem": "“我喜欢吃点心”用英语怎么说？",
+    "options": [
+      "I like eating dim sum.",
+      "I like eat dim sum.",
+      "I likes eating dim sum.",
+      "I like eating dimsums."
+    ],
+    "answerIndex": 0,
+    "explanation": "喜欢吃点心：I like eating dim sum.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-12",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "句型 Can you / Could you",
+    "stem": "“你能帮我吗？”用英语怎么说？",
+    "options": [
+      "Can you help me?",
+      "You help me?",
+      "Can I help me?",
+      "Help you can?"
+    ],
+    "answerIndex": 0,
+    "explanation": "你能帮我吗：Can you help me?。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-13",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "过去时",
+    "stem": "I ___ to school yesterday.",
+    "options": [
+      "go",
+      "goes",
+      "went",
+      "going"
+    ],
+    "answerIndex": 2,
+    "explanation": "昨天用过去时 went。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-14",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "学校生活与兴趣爱好",
+    "stem": "“我喜欢画画”用英语怎么说？",
+    "options": [
+      "I like drawing.",
+      "I like draw.",
+      "I likes drawing.",
+      "I like draws."
+    ],
+    "answerIndex": 0,
+    "explanation": "喜欢做某事用 like + 动词-ing：drawing。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-15",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "学校生活与兴趣爱好",
+    "stem": "“音乐”的英文是？",
+    "options": [
+      "art",
+      "music",
+      "sport",
+      "math"
+    ],
+    "answerIndex": 1,
+    "explanation": "音乐是 music。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-english-16",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短句",
+    "stem": "Tom has a dog. The dog is ___.",
+    "options": [
+      "Tom's",
+      "Toms",
+      "Tom",
+      "Tomes"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tom 的狗：Tom's dog。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g5-english-17",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "阅读理解短句",
+    "stem": "“珠江很长”用英语怎么说？",
+    "options": [
+      "The Pearl River is long.",
+      "The Pearl River is short.",
+      "The Pearl River is high.",
+      "The Pearl River is wide."
+    ],
+    "answerIndex": 0,
+    "explanation": "珠江很长：The Pearl River is long.。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g5-english-18",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "过去时",
+    "stem": "We ___ Canton Tower yesterday.",
+    "options": [
+      "visit",
+      "visits",
+      "visited",
+      "visiting"
+    ],
+    "answerIndex": 2,
+    "explanation": "昨天用过去时 visited。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-19",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "句型 Can you / Could you",
+    "stem": "“你能带我去珠江吗？”用英语怎么说？",
+    "options": [
+      "Can you take me to the Pearl River?",
+      "Can you take me to Beijing?",
+      "Can you take me to school?",
+      "Can you take me to the park?"
+    ],
+    "answerIndex": 0,
+    "explanation": "带我去珠江：take me to the Pearl River。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g5-english-20",
+    "city": "guangzhou",
+    "grade": 5,
+    "subject": "english",
+    "knowledgePoint": "句型 Can you / Could you",
+    "stem": "“你会游泳吗？”用英语怎么说？",
+    "options": [
+      "Can you swim?",
+      "Do you swim?",
+      "Are you swim?",
+      "You can swim?"
+    ],
+    "answerIndex": 0,
+    "explanation": "你会游泳吗：Can you swim?。",
+    "difficulty": 1
+  }
+]

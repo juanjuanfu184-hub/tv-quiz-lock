@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g2-english-01",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "星期与天气",
+    "stem": "“今天天气晴朗”用英语怎么说？",
+    "options": [
+      "It is rainy today.",
+      "It is sunny today.",
+      "It is snowy today.",
+      "It is cloudy today."
+    ],
+    "answerIndex": 1,
+    "explanation": "晴朗是 sunny。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-02",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "句型 This is / I like",
+    "stem": "“这是一只猫”用英语怎么说？",
+    "options": [
+      "This is a dog.",
+      "This is a cat.",
+      "That is a cat.",
+      "This is an apple."
+    ],
+    "answerIndex": 1,
+    "explanation": "这是一只猫：This is a cat.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-03",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "星期与天气",
+    "stem": "“广州今天很热”用英语怎么说？",
+    "options": [
+      "It is hot in Guangzhou today.",
+      "It is cold in Guangzhou today.",
+      "It is warm in Guangzhou today.",
+      "It is cool in Guangzhou today."
+    ],
+    "answerIndex": 0,
+    "explanation": "今天很热：It is hot today.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-04",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "星期与天气",
+    "stem": "下雨天用英语怎么说？",
+    "options": [
+      "sunny",
+      "rainy",
+      "windy",
+      "cloudy"
+    ],
+    "answerIndex": 1,
+    "explanation": "下雨是 rainy。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-05",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "句型 This is / I like",
+    "stem": "“这是我的书”用英语怎么说？",
+    "options": [
+      "This is my book.",
+      "That is my book.",
+      "This is my pen.",
+      "This is your book."
+    ],
+    "answerIndex": 0,
+    "explanation": "这是我的书：This is my book.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-06",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "动物与食物单词",
+    "stem": "广州的特色小吃“肠粉”的英文常怎么说？",
+    "options": [
+      "rice noodle roll",
+      "apple pie",
+      "banana cake",
+      "rice cake"
+    ],
+    "answerIndex": 0,
+    "explanation": "肠粉常译为 rice noodle roll。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-07",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "星期与天气",
+    "stem": "星期天用英语怎么说？",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Friday"
+    ],
+    "answerIndex": 1,
+    "explanation": "星期天是 Sunday。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-08",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "数字11-20",
+    "stem": "广州有 11 个区，11 用英语怎么说？",
+    "options": [
+      "ten",
+      "eleven",
+      "twelve",
+      "thirteen"
+    ],
+    "answerIndex": 1,
+    "explanation": "11 是 eleven。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-09",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "句型 This is / I like",
+    "stem": "“我喜欢苹果”用英语怎么说？",
+    "options": [
+      "I like apples.",
+      "I like apple.",
+      "I likes apples.",
+      "I like an apple."
+    ],
+    "answerIndex": 0,
+    "explanation": "我喜欢苹果：I like apples.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-10",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "动物与食物单词",
+    "stem": "“鱼”的英文是？",
+    "options": [
+      "bird",
+      "cat",
+      "fish",
+      "dog"
+    ],
+    "answerIndex": 2,
+    "explanation": "鱼是 fish。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-11",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "数字11-20",
+    "stem": "11 + 2 = ?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answerIndex": 1,
+    "explanation": "11+2=13。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-12",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "句型 This is / I like",
+    "stem": "“这是广州塔”用英语怎么说？",
+    "options": [
+      "This is Canton Tower.",
+      "That is Canton Tower.",
+      "This is Guangzhou.",
+      "This is the Pearl River."
+    ],
+    "answerIndex": 0,
+    "explanation": "这是广州塔：This is Canton Tower.。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g2-english-13",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "句型 This is / I like",
+    "stem": "“我喜欢红色”用英语怎么说？",
+    "options": [
+      "I like red.",
+      "I like blue.",
+      "I like green.",
+      "I like yellow."
+    ],
+    "answerIndex": 0,
+    "explanation": "我喜欢红色：I like red.。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-english-14",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "动物与食物单词",
+    "stem": "“木棉花”是广州的市花，英文怎么说？",
+    "options": [
+      "kapok flower",
+      "rose",
+      "lotus",
+      "peony"
+    ],
+    "answerIndex": 0,
+    "explanation": "木棉花是 kapok flower。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-english-15",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "数字11-20",
+    "stem": "What number is “twenty”?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "answerIndex": 3,
+    "explanation": "twenty 是 20。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-english-16",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "数字11-20",
+    "stem": "What number is “twelve”?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "20"
+    ],
+    "answerIndex": 2,
+    "explanation": "twelve 是 12。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-english-17",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "星期与天气",
+    "stem": "广州的夏天天气怎么样？",
+    "options": [
+      "It is hot in summer in Guangzhou.",
+      "It is cold in summer in Guangzhou.",
+      "It is snowy in summer in Guangzhou.",
+      "It is cool in summer in Guangzhou."
+    ],
+    "answerIndex": 0,
+    "explanation": "广州夏天很热。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-english-18",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "动物与食物单词",
+    "stem": "“香蕉”的英文是？",
+    "options": [
+      "apple",
+      "banana",
+      "orange",
+      "grape"
+    ],
+    "answerIndex": 1,
+    "explanation": "香蕉是 banana。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g2-english-19",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "动物与食物单词",
+    "stem": "“苹果”的英文是？",
+    "options": [
+      "banana",
+      "apple",
+      "orange",
+      "pear"
+    ],
+    "answerIndex": 1,
+    "explanation": "苹果是 apple。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g2-english-20",
+    "city": "guangzhou",
+    "grade": 2,
+    "subject": "english",
+    "knowledgePoint": "动物与食物单词",
+    "stem": "What animal says “moo”?",
+    "options": [
+      "dog",
+      "cat",
+      "cow",
+      "bird"
+    ],
+    "answerIndex": 2,
+    "explanation": "牛叫 moo。",
+    "difficulty": 3
+  }
+]

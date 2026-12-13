@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g3-chinese-01",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "广州的“早茶”主要是什么？",
+    "options": [
+      "早上喝茶吃点心",
+      "早上跑步",
+      "早上读书",
+      "早上游泳"
+    ],
+    "answerIndex": 0,
+    "explanation": "早茶是早上喝茶、吃点心的习俗。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g3-chinese-02",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "“飞流直下三千尺”的下一句是？",
+    "options": [
+      "疑是银河落九天",
+      "黄河入海流",
+      "更上一层楼",
+      "处处闻啼鸟"
+    ],
+    "answerIndex": 0,
+    "explanation": "《望庐山瀑布》：飞流直下三千尺，疑是银河落九天。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-03",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“著名”的近义词是？",
+    "options": [
+      "出名",
+      "无名",
+      "平凡",
+      "普通"
+    ],
+    "answerIndex": 0,
+    "explanation": "“著名”的近义词是“出名”。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g3-chinese-04",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“羊城”的“羊”和下面哪个字是形近字？",
+    "options": [
+      "洋",
+      "羊",
+      "美",
+      "善"
+    ],
+    "answerIndex": 0,
+    "explanation": "“羊”和“洋”字形相近。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-05",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“快乐”的反义词是？",
+    "options": [
+      "高兴",
+      "开心",
+      "悲伤",
+      "愉快"
+    ],
+    "answerIndex": 2,
+    "explanation": "“快乐”的反义词是“悲伤”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-06",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“温暖”的反义词是？",
+    "options": [
+      "温和",
+      "寒冷",
+      "炎热",
+      "凉爽"
+    ],
+    "answerIndex": 1,
+    "explanation": "“温暖”的反义词是“寒冷”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-07",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“仔细”的近义词是？",
+    "options": [
+      "马虎",
+      "认真",
+      "粗心",
+      "大意"
+    ],
+    "answerIndex": 1,
+    "explanation": "“仔细”的近义词是“认真”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-08",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "《望庐山瀑布》的作者是？",
+    "options": [
+      "杜甫",
+      "李白",
+      "白居易",
+      "苏轼"
+    ],
+    "answerIndex": 1,
+    "explanation": "《望庐山瀑布》是李白的诗。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-09",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "《夜书所见》中“夜书”是什么意思？",
+    "options": [
+      "夜里读书",
+      "夜里写字",
+      "夜里睡觉",
+      "夜里看月亮"
+    ],
+    "answerIndex": 0,
+    "explanation": "“夜书”指夜里读书、写诗。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-10",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“美丽”的近义词是？",
+    "options": [
+      "丑陋",
+      "漂亮",
+      "难看",
+      "安静"
+    ],
+    "answerIndex": 1,
+    "explanation": "“美丽”的近义词是“漂亮”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-11",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“兴”在“高兴”中读？",
+    "options": [
+      "xīng",
+      "xìng",
+      "xíng",
+      "xiǎng"
+    ],
+    "answerIndex": 1,
+    "explanation": "“高兴”的“兴”读 xìng。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-12",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "广州的“小蛮腰”指的是什么？",
+    "options": [
+      "广州塔",
+      "白云山",
+      "珠江",
+      "陈家祠"
+    ],
+    "answerIndex": 0,
+    "explanation": "“小蛮腰”是广州塔的别称。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-13",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
+    "stem": "“萧萧梧叶送寒声”出自哪首诗？",
+    "options": [
+      "《夜书所见》",
+      "《望庐山瀑布》",
+      "《春晓》",
+      "《静夜思》"
+    ],
+    "answerIndex": 0,
+    "explanation": "“萧萧梧叶送寒声”出自《夜书所见》。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-chinese-14",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "比喻句中，“弯弯的月亮像小船”把月亮比作什么？",
+    "options": [
+      "小船",
+      "星星",
+      "太阳",
+      "云朵"
+    ],
+    "answerIndex": 0,
+    "explanation": "把月亮比作小船。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-15",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“尽”在“尽力”中读？",
+    "options": [
+      "jìn",
+      "jǐn",
+      "jīng",
+      "jìng"
+    ],
+    "answerIndex": 0,
+    "explanation": "“尽力”的“尽”读 jìn。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-chinese-16",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "写一件事，一般要写清楚什么？",
+    "options": [
+      "时间、地点、人物、事情",
+      "只写时间",
+      "只写地点",
+      "只写人物"
+    ],
+    "answerIndex": 0,
+    "explanation": "记事要写清时间、地点、人物和事情经过。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g3-chinese-17",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作常识",
+    "stem": "“日出江花红胜火”的下一句是？",
+    "options": [
+      "春来江水绿如蓝",
+      "疑是银河落九天",
+      "更上一层楼",
+      "花落知多少"
+    ],
+    "answerIndex": 0,
+    "explanation": "《忆江南》：日出江花红胜火，春来江水绿如蓝。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-chinese-18",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "多音字与形近字",
+    "stem": "“爪”和“瓜”有什么关系？",
+    "options": [
+      "同音字",
+      "形近字",
+      "近义词",
+      "反义词"
+    ],
+    "answerIndex": 1,
+    "explanation": "“爪”和“瓜”字形相近，是形近字。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-chinese-19",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“弯曲”的反义词是？",
+    "options": [
+      "笔直",
+      "弯弯",
+      "曲折",
+      "弯曲"
+    ],
+    "answerIndex": 0,
+    "explanation": "“弯曲”的反义词是“笔直”。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g3-chinese-20",
+    "city": "guangzhou",
+    "grade": 3,
+    "subject": "chinese",
+    "knowledgePoint": "近义词与反义词",
+    "stem": "“炎热”的反义词是？",
+    "options": [
+      "温暖",
+      "寒冷",
+      "凉爽",
+      "燥热"
+    ],
+    "answerIndex": 1,
+    "explanation": "“炎热”的反义词是“寒冷”。",
+    "difficulty": 2
+  }
+]

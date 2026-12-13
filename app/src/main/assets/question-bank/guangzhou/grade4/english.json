@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g4-english-01",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "比较级与最高级",
+    "stem": "This book is ___ than that one.",
+    "options": [
+      "big",
+      "bigger",
+      "biggest",
+      "bigly"
+    ],
+    "answerIndex": 1,
+    "explanation": "比较级用 bigger。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-02",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "比较级与最高级",
+    "stem": "My bag is ___ than yours.",
+    "options": [
+      "heavy",
+      "heavier",
+      "heaviest",
+      "heavily"
+    ],
+    "answerIndex": 1,
+    "explanation": "比较级用 heavier。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-english-03",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "交通与购物用语",
+    "stem": "在广州坐地铁用英语怎么说？",
+    "options": [
+      "by bus",
+      "by subway",
+      "by bike",
+      "by train"
+    ],
+    "answerIndex": 1,
+    "explanation": "坐地铁是 by subway。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-04",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "句型 How many / How much",
+    "stem": "How many ___ are there in the classroom?",
+    "options": [
+      "water",
+      "students",
+      "milk",
+      "rice"
+    ],
+    "answerIndex": 1,
+    "explanation": "How many 后接可数名词 students。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-english-05",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "现在进行时",
+    "stem": "I am ___ now.",
+    "options": [
+      "read",
+      "reading",
+      "reads",
+      "readed"
+    ],
+    "answerIndex": 1,
+    "explanation": "现在进行时用 be + 动词-ing：reading。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-06",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "交通与购物用语",
+    "stem": "“公共汽车”的英文是？",
+    "options": [
+      "car",
+      "bus",
+      "bike",
+      "train"
+    ],
+    "answerIndex": 1,
+    "explanation": "公共汽车是 bus。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-07",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "现在进行时",
+    "stem": "She is ___ TV now.",
+    "options": [
+      "watch",
+      "watches",
+      "watching",
+      "watched"
+    ],
+    "answerIndex": 2,
+    "explanation": "现在进行时用 watching。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-08",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "交通与购物用语",
+    "stem": "“多少钱”用英语怎么说？",
+    "options": [
+      "How many",
+      "How much",
+      "How old",
+      "How big"
+    ],
+    "answerIndex": 1,
+    "explanation": "多少钱用 How much。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-english-09",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "比较级与最高级",
+    "stem": "Tom is taller than Jim. Jim is ___ than Tom.",
+    "options": [
+      "taller",
+      "shorter",
+      "tallest",
+      "shortest"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tom 比 Jim 高，Jim 比 Tom 矮：shorter。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g4-english-10",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "比较级与最高级",
+    "stem": "He is the ___ boy in our class.",
+    "options": [
+      "tall",
+      "taller",
+      "tallest",
+      "tallly"
+    ],
+    "answerIndex": 2,
+    "explanation": "最高级用 tallest。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-11",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "现在进行时",
+    "stem": "We are ___ the Pearl River now.",
+    "options": [
+      "visit",
+      "visits",
+      "visiting",
+      "visited"
+    ],
+    "answerIndex": 2,
+    "explanation": "现在进行时用 visiting。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-12",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "句型 How many / How much",
+    "stem": "“这本书多少钱？”用英语怎么说？",
+    "options": [
+      "How many is this book?",
+      "How much is this book?",
+      "How old is this book?",
+      "How big is this book?"
+    ],
+    "answerIndex": 1,
+    "explanation": "价格用 How much。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-13",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "比较级与最高级",
+    "stem": "This is the ___ river in China.",
+    "options": [
+      "long",
+      "longer",
+      "longest",
+      "longly"
+    ],
+    "answerIndex": 2,
+    "explanation": "最高级用 longest。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-english-14",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "现在进行时",
+    "stem": "They are ___ football now.",
+    "options": [
+      "play",
+      "plays",
+      "playing",
+      "played"
+    ],
+    "answerIndex": 2,
+    "explanation": "现在进行时用 playing。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-english-15",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "比较级与最高级",
+    "stem": "Canton Tower is ___ than most buildings in Guangzhou.",
+    "options": [
+      "tall",
+      "taller",
+      "tallest",
+      "tallly"
+    ],
+    "answerIndex": 1,
+    "explanation": "比较级用 taller。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-16",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "现在进行时",
+    "stem": "She is ___ dim sum now.",
+    "options": [
+      "eat",
+      "eats",
+      "eating",
+      "ate"
+    ],
+    "answerIndex": 2,
+    "explanation": "现在进行时用 eating。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g4-english-17",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "句型 How many / How much",
+    "stem": "“你有多少本书？”用英语怎么说？",
+    "options": [
+      "How much books do you have?",
+      "How many books do you have?",
+      "How old are you?",
+      "How are you?"
+    ],
+    "answerIndex": 1,
+    "explanation": "可数名词用 How many。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-18",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "句型 How many / How much",
+    "stem": "“广州有多少个区？”用英语怎么说？",
+    "options": [
+      "How many districts are there in Guangzhou?",
+      "How much districts are there in Guangzhou?",
+      "How old is Guangzhou?",
+      "How big is Guangzhou?"
+    ],
+    "answerIndex": 0,
+    "explanation": "多少个区用 How many。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g4-english-19",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "交通与购物用语",
+    "stem": "“点心”的英文常怎么说？",
+    "options": [
+      "dim sum",
+      "rice",
+      "noodles",
+      "bread"
+    ],
+    "answerIndex": 0,
+    "explanation": "点心常译为 dim sum。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g4-english-20",
+    "city": "guangzhou",
+    "grade": 4,
+    "subject": "english",
+    "knowledgePoint": "交通与购物用语",
+    "stem": "“火车”的英文是？",
+    "options": [
+      "bus",
+      "car",
+      "train",
+      "bike"
+    ],
+    "answerIndex": 2,
+    "explanation": "火车是 train。",
+    "difficulty": 1
+  }
+]

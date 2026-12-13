@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g6-math-01",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "32的50%是多少？",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answerIndex": 1,
+    "explanation": "32×50%=16.0。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-02",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "74的20%是多少？",
+    "options": [
+      "18",
+      "16",
+      "12",
+      "14.8"
+    ],
+    "answerIndex": 3,
+    "explanation": "74×20%=14.8。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-03",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "84的25%是多少？",
+    "options": [
+      "21",
+      "23",
+      "19",
+      "25"
+    ],
+    "answerIndex": 0,
+    "explanation": "84×25%=21.0。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-04",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "51的50%是多少？",
+    "options": [
+      "27",
+      "29",
+      "25.5",
+      "23"
+    ],
+    "answerIndex": 2,
+    "explanation": "51×50%=25.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-05",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "45的10%是多少？",
+    "options": [
+      "6",
+      "4.5",
+      "8",
+      "2"
+    ],
+    "answerIndex": 1,
+    "explanation": "45×10%=4.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-06",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "37的50%是多少？",
+    "options": [
+      "16",
+      "18.5",
+      "22",
+      "20"
+    ],
+    "answerIndex": 1,
+    "explanation": "37×50%=18.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-07",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "62的20%是多少？",
+    "options": [
+      "16",
+      "12.4",
+      "14",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "62×20%=12.4。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-08",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "31的10%是多少？",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "3.1"
+    ],
+    "answerIndex": 3,
+    "explanation": "31×10%=3.1。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-09",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "89的25%是多少？",
+    "options": [
+      "20",
+      "22.25",
+      "24",
+      "26"
+    ],
+    "answerIndex": 1,
+    "explanation": "89×25%=22.25。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-10",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "20的10%是多少？",
+    "options": [
+      "6",
+      "0",
+      "2",
+      "4"
+    ],
+    "answerIndex": 2,
+    "explanation": "20×10%=2.0。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-11",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "比与比例",
+    "stem": "3 : 4 的比值是多少？",
+    "options": [
+      "3/4",
+      "4/3",
+      "7",
+      "12"
+    ],
+    "answerIndex": 0,
+    "explanation": "比值是前项除以后项，3÷4=3/4。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-12",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "分数与百分数",
+    "stem": "把 0.25 化成百分数是多少？",
+    "options": [
+      "2.5%",
+      "25%",
+      "250%",
+      "0.25%"
+    ],
+    "answerIndex": 1,
+    "explanation": "0.25=25%。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g6-math-13",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "圆的周长与面积",
+    "stem": "圆的半径是6厘米，它的面积大约是多少平方厘米？（π取3.14）",
+    "options": [
+      "36",
+      "37.68",
+      "113.04",
+      "153.86"
+    ],
+    "answerIndex": 2,
+    "explanation": "圆面积=πr²，3.14×6×6=113.04平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-math-14",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "圆的周长与面积",
+    "stem": "圆的半径是8厘米，它的面积大约是多少平方厘米？（π取3.14）",
+    "options": [
+      "64",
+      "254.34",
+      "50.24",
+      "200.96"
+    ],
+    "answerIndex": 3,
+    "explanation": "圆面积=πr²，3.14×8×8=200.96平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-math-15",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "圆的周长与面积",
+    "stem": "圆的半径是5厘米，它的面积大约是多少平方厘米？（π取3.14）",
+    "options": [
+      "31.4",
+      "25",
+      "113.04",
+      "78.5"
+    ],
+    "answerIndex": 3,
+    "explanation": "圆面积=πr²，3.14×5×5=78.50平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-math-16",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "方程与负数初步",
+    "stem": "x + 9 = 14，x 是多少？",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "answerIndex": 0,
+    "explanation": "x=14-9=5。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-math-17",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "方程与负数初步",
+    "stem": "x + 6 = 11，x 是多少？",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "answerIndex": 1,
+    "explanation": "x=11-6=5。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-math-18",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "32 + 47 = ?",
+    "options": [
+      "81",
+      "79",
+      "78",
+      "80"
+    ],
+    "answerIndex": 1,
+    "explanation": "32+47=79。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g6-math-19",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "3 + 27 = ?",
+    "options": [
+      "32",
+      "30",
+      "31",
+      "29"
+    ],
+    "answerIndex": 1,
+    "explanation": "3+27=30。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g6-math-20",
+    "city": "beijing",
+    "grade": 6,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "47 + 21 = ?",
+    "options": [
+      "67",
+      "70",
+      "69",
+      "68"
+    ],
+    "answerIndex": 3,
+    "explanation": "47+21=68。",
+    "difficulty": 3
+  }
+]

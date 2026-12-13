@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quiz lock screen: stem on top, 2x2 option grid (D-pad friendly). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1B5E20"
+    android:padding="48dp">
+
+    <TextView android:id="@+id/tv_timer_note"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="时间到！答对才能继续看电视" android:textSize="32sp" android:textColor="#FFFFFF" />
+    <TextView android:id="@+id/tv_stem"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="题目加载中…" android:textSize="36sp" android:textColor="#FFFFFF"
+        android:layout_marginTop="32dp" />
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:columnCount="2" android:rowCount="2" android:layout_marginTop="48dp">
+        <Button android:id="@+id/opt_0" android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1" android:text="A" android:textSize="28sp" />
+        <Button android:id="@+id/opt_1" android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1" android:text="B" android:textSize="28sp" />
+        <Button android:id="@+id/opt_2" android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1" android:text="C" android:textSize="28sp" />
+        <Button android:id="@+id/opt_3" android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1" android:text="D" android:textSize="28sp" />
+    </GridLayout>
+    <TextView android:id="@+id/tv_explanation"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="24sp" android:textColor="#FFE082"
+        android:layout_marginTop="32dp" />
+</LinearLayout>

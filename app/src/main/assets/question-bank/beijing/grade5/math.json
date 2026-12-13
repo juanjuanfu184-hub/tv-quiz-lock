@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-g5-math-01",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "6.5 × 5 = ?",
+    "options": [
+      "33.5",
+      "32.5",
+      "34.5",
+      "31.5"
+    ],
+    "answerIndex": 1,
+    "explanation": "6.5×5=32.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-02",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "7.5 × 2 = ?",
+    "options": [
+      "14",
+      "16",
+      "15",
+      "17"
+    ],
+    "answerIndex": 2,
+    "explanation": "7.5×2=15。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-03",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "3.5 × 3 = ?",
+    "options": [
+      "10.5",
+      "12.5",
+      "11.5",
+      "9.5"
+    ],
+    "answerIndex": 0,
+    "explanation": "3.5×3=10.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-04",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "5.5 × 4 = ?",
+    "options": [
+      "23",
+      "22",
+      "24",
+      "21"
+    ],
+    "answerIndex": 1,
+    "explanation": "5.5×4=22。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-05",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "5.5 × 7 = ?",
+    "options": [
+      "39.5",
+      "37.5",
+      "40.5",
+      "38.5"
+    ],
+    "answerIndex": 3,
+    "explanation": "5.5×7=38.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-06",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "7.5 × 4 = ?",
+    "options": [
+      "30",
+      "32",
+      "31",
+      "29"
+    ],
+    "answerIndex": 0,
+    "explanation": "7.5×4=30。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-07",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "2.5 × 6 = ?",
+    "options": [
+      "15",
+      "17",
+      "16",
+      "14"
+    ],
+    "answerIndex": 0,
+    "explanation": "2.5×6=15。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-08",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "3.5 × 2 = ?",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "answerIndex": 2,
+    "explanation": "3.5×2=7。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-09",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "9.5 × 8 = ?",
+    "options": [
+      "78",
+      "76",
+      "77",
+      "75"
+    ],
+    "answerIndex": 1,
+    "explanation": "9.5×8=76。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-10",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "小数乘除法",
+    "stem": "4.5 × 7 = ?",
+    "options": [
+      "30.5",
+      "31.5",
+      "32.5",
+      "33.5"
+    ],
+    "answerIndex": 1,
+    "explanation": "4.5×7=31.5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-11",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "分数加减法",
+    "stem": "1/2 + 1/4 = ?",
+    "options": [
+      "1/4",
+      "1/3",
+      "3/4",
+      "1/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "1/2=2/4，2/4+1/4=3/4。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-12",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "分数加减法",
+    "stem": "3/5 - 1/5 = ?",
+    "options": [
+      "1/5",
+      "2/5",
+      "4/5",
+      "1/2"
+    ],
+    "answerIndex": 1,
+    "explanation": "同分母分数相减，分母不变，分子相减，3-1=2，是2/5。",
+    "difficulty": 1
+  },
+  {
+    "id": "beijing-g5-math-13",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是10厘米，宽是12厘米，面积是多少平方厘米？",
+    "options": [
+      "126",
+      "120",
+      "123",
+      "117"
+    ],
+    "answerIndex": 1,
+    "explanation": "长方形面积=长×宽，10×12=120平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g5-math-14",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是11厘米，宽是9厘米，面积是多少平方厘米？",
+    "options": [
+      "99",
+      "96",
+      "102",
+      "105"
+    ],
+    "answerIndex": 0,
+    "explanation": "长方形面积=长×宽，11×9=99平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g5-math-15",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "多边形面积",
+    "stem": "长方形的长是6厘米，宽是6厘米，面积是多少平方厘米？",
+    "options": [
+      "33",
+      "42",
+      "36",
+      "39"
+    ],
+    "answerIndex": 2,
+    "explanation": "长方形面积=长×宽，6×6=36平方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g5-math-16",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "长方体与正方体",
+    "stem": "正方体的棱长是5厘米，它的体积是多少立方厘米？",
+    "options": [
+      "135",
+      "130",
+      "120",
+      "125"
+    ],
+    "answerIndex": 3,
+    "explanation": "正方体体积=棱长³，5³=125立方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g5-math-17",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "长方体与正方体",
+    "stem": "正方体的棱长是6厘米，它的体积是多少立方厘米？",
+    "options": [
+      "211",
+      "216",
+      "221",
+      "226"
+    ],
+    "answerIndex": 1,
+    "explanation": "正方体体积=棱长³，6³=216立方厘米。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g5-math-18",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "30 + 15 = ?",
+    "options": [
+      "46",
+      "45",
+      "47",
+      "44"
+    ],
+    "answerIndex": 1,
+    "explanation": "30+15=45。",
+    "difficulty": 2
+  },
+  {
+    "id": "beijing-g5-math-19",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "33 + 32 = ?",
+    "options": [
+      "65",
+      "64",
+      "66",
+      "67"
+    ],
+    "answerIndex": 0,
+    "explanation": "33+32=65。",
+    "difficulty": 3
+  },
+  {
+    "id": "beijing-g5-math-20",
+    "city": "beijing",
+    "grade": 5,
+    "subject": "math",
+    "knowledgePoint": "四位数加减与乘法",
+    "stem": "34 + 9 = ?",
+    "options": [
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "answerIndex": 1,
+    "explanation": "34+9=43。",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "guangzhou-g6-chinese-01",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "词语辨析与病句",
+    "stem": "“广州不但有珠江，而且有白云山”中“不但……而且……”表示？",
+    "options": [
+      "转折",
+      "因果",
+      "递进",
+      "并列"
+    ],
+    "answerIndex": 2,
+    "explanation": "“不但……而且……”表示递进。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-02",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "名著常识",
+    "stem": "《红楼梦》的作者是？",
+    "options": [
+      "吴承恩",
+      "施耐庵",
+      "曹雪芹",
+      "罗贯中"
+    ],
+    "answerIndex": 2,
+    "explanation": "《红楼梦》的作者是曹雪芹。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-03",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "“海内存知己”的下一句是？",
+    "options": [
+      "天涯若比邻",
+      "更上一层楼",
+      "疑是银河落九天",
+      "春风又绿江南岸"
+    ],
+    "answerIndex": 0,
+    "explanation": "《送杜少府之任蜀州》：海内存知己，天涯若比邻。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-04",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "词语辨析与病句",
+    "stem": "“因为……所以……”表示什么关系？",
+    "options": [
+      "转折",
+      "因果",
+      "并列",
+      "条件"
+    ],
+    "answerIndex": 1,
+    "explanation": "“因为……所以……”表示因果关系。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-05",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "《望岳》的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "王维",
+      "白居易"
+    ],
+    "answerIndex": 1,
+    "explanation": "《望岳》是杜甫的诗。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-06",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "“会当凌绝顶”的下一句是？",
+    "options": [
+      "一览众山小",
+      "更上一层楼",
+      "疑是银河落九天",
+      "天涯若比邻"
+    ],
+    "answerIndex": 0,
+    "explanation": "《望岳》：会当凌绝顶，一览众山小。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-07",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "名著常识",
+    "stem": "《水浒传》中绰号“及时雨”的是谁？",
+    "options": [
+      "林冲",
+      "武松",
+      "宋江",
+      "鲁智深"
+    ],
+    "answerIndex": 2,
+    "explanation": "宋江绰号“及时雨”。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-08",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作",
+    "stem": "“绝知此事要躬行”中“躬行”是什么意思？",
+    "options": [
+      "亲自去做",
+      "读书",
+      "写字",
+      "睡觉"
+    ],
+    "answerIndex": 0,
+    "explanation": "“躬行”指亲自去做、实践。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-09",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "“天涯若比邻”中的“天涯”指什么？",
+    "options": [
+      "很远的地方",
+      "海边",
+      "山顶",
+      "天空"
+    ],
+    "answerIndex": 0,
+    "explanation": "“天涯”指极远的地方。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-10",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "词语辨析与病句",
+    "stem": "“虽然天气很冷，但是他坚持跑步”中“虽然”和“但是”是什么关系？",
+    "options": [
+      "并列",
+      "转折",
+      "因果",
+      "条件"
+    ],
+    "answerIndex": 1,
+    "explanation": "“虽然……但是……”表示转折。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-11",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作",
+    "stem": "写广州游记，开头一般先写什么？",
+    "options": [
+      "时间、地点和游览目的",
+      "结尾感想",
+      "别人的评价",
+      "天气预报"
+    ],
+    "answerIndex": 0,
+    "explanation": "游记开头一般写时间、地点和目的。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-12",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "词语辨析与病句",
+    "stem": "“虽然广州很热，但是冬天也很舒服”中“虽然……但是……”表示？",
+    "options": [
+      "转折",
+      "因果",
+      "递进",
+      "并列"
+    ],
+    "answerIndex": 0,
+    "explanation": "“虽然……但是……”表示转折。",
+    "difficulty": 1
+  },
+  {
+    "id": "guangzhou-g6-chinese-13",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "名著常识",
+    "stem": "《西游记》的主人公不包括谁？",
+    "options": [
+      "孙悟空",
+      "猪八戒",
+      "林黛玉",
+      "唐僧"
+    ],
+    "answerIndex": 2,
+    "explanation": "林黛玉是《红楼梦》的人物。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g6-chinese-14",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "阅读理解与写作",
+    "stem": "写作文时，开头一般要做到什么？",
+    "options": [
+      "点明中心，吸引读者",
+      "写得很长",
+      "抄别人的开头",
+      "不写题目"
+    ],
+    "answerIndex": 0,
+    "explanation": "开头要点明中心、吸引读者。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g6-chinese-15",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "“沉舟侧畔千帆过”的下一句是？",
+    "options": [
+      "病树前头万木春",
+      "一览众山小",
+      "天涯若比邻",
+      "更上一层楼"
+    ],
+    "answerIndex": 0,
+    "explanation": "《酬乐天扬州初逢席上见赠》：沉舟侧畔千帆过，病树前头万木春。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g6-chinese-16",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "李白被称为？",
+    "options": [
+      "诗圣",
+      "诗仙",
+      "诗鬼",
+      "诗佛"
+    ],
+    "answerIndex": 1,
+    "explanation": "李白被称为“诗仙”，杜甫是“诗圣”。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g6-chinese-17",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "词语辨析与病句",
+    "stem": "“不但……而且……”表示什么关系？",
+    "options": [
+      "转折",
+      "因果",
+      "递进",
+      "并列"
+    ],
+    "answerIndex": 2,
+    "explanation": "“不但……而且……”表示递进关系。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g6-chinese-18",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "名著常识",
+    "stem": "《三国演义》中“草船借箭”的主角是？",
+    "options": [
+      "刘备",
+      "关羽",
+      "诸葛亮",
+      "曹操"
+    ],
+    "answerIndex": 2,
+    "explanation": "“草船借箭”是诸葛亮的故事。",
+    "difficulty": 2
+  },
+  {
+    "id": "guangzhou-g6-chinese-19",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "古诗文综合",
+    "stem": "“纸上得来终觉浅”的下一句是？",
+    "options": [
+      "绝知此事要躬行",
+      "更上一层楼",
+      "一览众山小",
+      "天涯若比邻"
+    ],
+    "answerIndex": 0,
+    "explanation": "《冬夜读书示子聿》：纸上得来终觉浅，绝知此事要躬行。",
+    "difficulty": 3
+  },
+  {
+    "id": "guangzhou-g6-chinese-20",
+    "city": "guangzhou",
+    "grade": 6,
+    "subject": "chinese",
+    "knowledgePoint": "词语辨析与病句",
+    "stem": "下面哪个句子没有语病？",
+    "options": [
+      "他把作业认真地做完了。",
+      "他认真地把作业做完了。",
+      "他把作业做完了认真地。",
+      "他作业把认真地做完了。"
+    ],
+    "answerIndex": 1,
+    "explanation": "“他认真地把作业做完了”语序正确。",
+    "difficulty": 3
+  }
+]
