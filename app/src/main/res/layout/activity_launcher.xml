@@ -44,6 +44,11 @@
         android:layout_marginTop="32dp"
         android:text="支持的电视：查看你家电视能不能装" android:textSize="24sp" android:focusable="true" />
 
+    <Button android:id="@+id/btn_parent_settings"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="家长设置（选省份 / 城市 / 年级）" android:textSize="24sp" android:focusable="true" />
+
     <View android:id="@+id/corner_hotspot"
         android:layout_width="80dp" android:layout_height="80dp"
         android:layout_gravity="end" />
