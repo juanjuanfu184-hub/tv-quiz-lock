@@ -17,13 +17,14 @@ class QuizAccessibilityService : AccessibilityService() {
 
     companion object {
         @Volatile var lockActive: Boolean = false
-        fun requestPause(service: QuizAccessibilityService) {
-            // dispatchKeyEvent is the supported injection path; some vendor
-            // players ignore it — overlay + mute is the fallback, see
-            // OverlayLockService. Do not use shell/input commands here.
-            service.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PAUSE))
-            service.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_MEDIA_PAUSE))
-        }
+    }
+
+    fun requestPause() {
+        // dispatchKeyEvent is protected, so this must be an instance method.
+        // Some vendor players ignore it — overlay + mute is the fallback,
+        // see OverlayLockService. Do not use shell/input commands here.
+        dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PAUSE))
+        dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_MEDIA_PAUSE))
     }
 
     override fun onAccessibilityEvent(event: AccessibilityEvent?) { /* monitoring only */ }
