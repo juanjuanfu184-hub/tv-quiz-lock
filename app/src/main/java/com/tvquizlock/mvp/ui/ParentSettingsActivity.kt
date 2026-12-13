@@ -33,6 +33,13 @@ class ParentSettingsActivity : AppCompatActivity() {
 
     companion object {
         const val DEFAULT_PIN = "1234"
+        val PROVINCES = listOf(
+            "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江",
+            "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南",
+            "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州",
+            "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆",
+            "香港", "澳门", "台湾"
+        )
         fun defaultIntervalMinutes(grade: Int): Int = when (grade) {
             in 1..3 -> 10
             in 4..6 -> 15
@@ -140,9 +147,15 @@ class ParentSettingsActivity : AppCompatActivity() {
 
     // ---- Settings binding ----
 
+    private fun setupProvinceSpinner() {
+        val spinner = findViewById<Spinner>(R.id.sp_province)
+        spinner.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, PROVINCES)
+            .apply { setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item) }
+    }
+
     private fun setupGradeSpinner() {
         val spinner = findViewById<Spinner>(R.id.sp_grade)
-        val labels = (1..6).map { "$it 年级" }
+        val labels = (1..9).map { "$it 年级" }
         spinner.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, labels)
             .apply { setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item) }
         spinner.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
@@ -159,11 +172,11 @@ class ParentSettingsActivity : AppCompatActivity() {
 
     private fun loadSettingsIntoViews() {
         val p = prefs()
-        val city = p.getString("city", "beijing") ?: "beijing"
-        findViewById<RadioButton>(
-            if (city == "guangzhou") R.id.rb_guangzhou else R.id.rb_beijing
-        ).isChecked = true
-        val grade = p.getInt("grade", 3).coerceIn(1, 6)
+        setupProvinceSpinner()
+        val city = p.getString("city", "广东") ?: "广东"
+        val idx = PROVINCES.indexOf(city).let { if (it < 0) PROVINCES.indexOf("广东") else it }
+        findViewById<Spinner>(R.id.sp_province).setSelection(idx)
+        val grade = p.getInt("grade", 3).coerceIn(1, 9)
         findViewById<Spinner>(R.id.sp_grade).setSelection(grade - 1)
         val subjects = p.getStringSet("subjects", setOf("chinese", "math", "english"))
             ?: setOf("chinese", "math", "english")
@@ -192,8 +205,7 @@ class ParentSettingsActivity : AppCompatActivity() {
             daily == null || daily !in 30..480 -> msg.text = "每天总时长必须是 30–480 分钟"
             subjects.isEmpty() -> msg.text = "至少选 1 个科目"
             else -> {
-                val city =
-                    if (findViewById<RadioButton>(R.id.rb_guangzhou).isChecked) "guangzhou" else "beijing"
+                val city = PROVINCES[findViewById<Spinner>(R.id.sp_province).selectedItemPosition]
                 prefs().edit()
                     .putString("city", city)
                     .putInt("grade", grade)
