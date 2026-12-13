@@ -1,5 +1,6 @@
 package com.tvquizlock.mvp.ui
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.AdapterView
@@ -76,6 +77,13 @@ class ParentSettingsActivity : AppCompatActivity() {
         }
         setupGradeSpinner()
         loadSettingsIntoViews()
+        if (intent.getBooleanExtra("first_setup", false)) {
+            pinGate.visibility = View.GONE
+            pinChange.visibility = View.GONE
+            settingsRoot.visibility = View.VISIBLE
+            findViewById<TextView>(R.id.tv_save_msg).text =
+                "首次设置：请选择省份、城市和年级，然后点保存设置"
+        }
     }
 
     // ---- PIN gate ----
@@ -176,6 +184,7 @@ class ParentSettingsActivity : AppCompatActivity() {
         val city = p.getString("city", "广东") ?: "广东"
         val idx = PROVINCES.indexOf(city).let { if (it < 0) PROVINCES.indexOf("广东") else it }
         findViewById<Spinner>(R.id.sp_province).setSelection(idx)
+        findViewById<EditText>(R.id.et_city).setText(p.getString("city_name", "") ?: "")
         val grade = p.getInt("grade", 3).coerceIn(1, 9)
         findViewById<Spinner>(R.id.sp_grade).setSelection(grade - 1)
         val subjects = p.getStringSet("subjects", setOf("chinese", "math", "english"))
@@ -206,8 +215,12 @@ class ParentSettingsActivity : AppCompatActivity() {
             subjects.isEmpty() -> msg.text = "至少选 1 个科目"
             else -> {
                 val city = PROVINCES[findViewById<Spinner>(R.id.sp_province).selectedItemPosition]
+                val cityName = findViewById<EditText>(R.id.et_city).text.toString().trim()
                 prefs().edit()
                     .putString("city", city)
+                    .putString("province", city)
+                    .putString("city_name", cityName)
+                    .putBoolean("setup_done", true)
                     .putInt("grade", grade)
                     .putStringSet("subjects", subjects)
                     .putString("subject", subjects.sorted().first()) // legacy single-subject key
@@ -216,7 +229,14 @@ class ParentSettingsActivity : AppCompatActivity() {
                     .apply()
                 // New interval applies from the next cycle, not mid-interval.
                 TimerService.restartInterval(this)
-                msg.text = "已保存：$city ${grade}年级，间隔 $interval 分钟，每天 $daily 分钟"
+                msg.text = "已保存：$city $cityName ${grade}年级，间隔 $interval 分钟，每天 $daily 分钟"
+                if (intent.getBooleanExtra("first_setup", false)) {
+                    startActivity(
+                        Intent(this, LauncherActivity::class.java)
+                            .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                    )
+                    finish()
+                }
             }
         }
     }
