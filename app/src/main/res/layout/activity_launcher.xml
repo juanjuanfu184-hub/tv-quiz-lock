@@ -49,6 +49,10 @@
         android:layout_marginTop="24dp"
         android:text="家长设置（选省份 / 城市 / 年级）" android:textSize="24sp" android:focusable="true" />
 
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="版本 0.1.1" android:textSize="18sp" android:textColor="#AAAAAA" />
+
     <View android:id="@+id/corner_hotspot"
         android:layout_width="80dp" android:layout_height="80dp"
         android:layout_gravity="end" />
