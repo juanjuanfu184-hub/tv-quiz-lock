@@ -174,6 +174,9 @@ class TimerService : Service() {
     }
 
     private fun armLockAlarm(seconds: Long) {
+        prefs().edit()
+            .putLong("deadlineWallMs", System.currentTimeMillis() + seconds * 1000L)
+            .apply()
         val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
         val pi = PendingIntent.getBroadcast(
             this, 7, Intent(this, LockAlarmReceiver::class.java),

@@ -1,8 +1,14 @@
 package com.tvquizlock.mvp.ui
 
+import android.app.PictureInPictureParams
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.content.res.Configuration
+import android.os.Build
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.util.Rational
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
@@ -41,6 +47,63 @@ class LauncherActivity : AppCompatActivity() {
 
     private var cornerTaps = 0
     private var lastTapMs = 0L
+
+    private val pipHandler = Handler(Looper.getMainLooper())
+    private var pipTicking = false
+
+    override fun onUserLeaveHint() {
+        super.onUserLeaveHint()
+        val prefs = getSharedPreferences("quiz", MODE_PRIVATE)
+        val deadline = prefs.getLong("deadlineWallMs", 0)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
+            prefs.getBoolean("setup_done", false) &&
+            deadline > System.currentTimeMillis() &&
+            packageManager.hasSystemFeature(PackageManager.FEATURE_PICTURE_IN_PICTURE)
+        ) {
+            try {
+                enterPictureInPictureMode(
+                    PictureInPictureParams.Builder()
+                        .setAspectRatio(Rational(16, 9))
+                        .build()
+                )
+            } catch (e: Exception) {
+            }
+        }
+    }
+
+    override fun onPictureInPictureModeChanged(
+        isInPictureInPictureMode: Boolean,
+        newConfig: Configuration
+    ) {
+        super.onPictureInPictureModeChanged(isInPictureInPictureMode, newConfig)
+        if (isInPictureInPictureMode) startPipTicker() else pipTicking = false
+    }
+
+    private fun startPipTicker() {
+        if (pipTicking) return
+        pipTicking = true
+        pipHandler.post(object : Runnable {
+            override fun run() {
+                if (!pipTicking) return
+                val deadline = getSharedPreferences("quiz", MODE_PRIVATE)
+                    .getLong("deadlineWallMs", 0)
+                val remainMs = deadline - System.currentTimeMillis()
+                val text = findViewById<TextView>(R.id.tv_remaining)
+                if (remainMs <= 0) {
+                    pipTicking = false
+                    text.text = "时间到，答题！"
+                    startActivity(
+                        Intent(this@LauncherActivity, QuizLockActivity::class.java)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                    )
+                    return
+                }
+                val s = remainMs / 1000
+                text.text = "还能看 ${s / 60} 分 ${s % 60} 秒"
+                pipHandler.postDelayed(this, 1000)
+            }
+        })
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
