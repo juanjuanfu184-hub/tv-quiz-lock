@@ -71,7 +71,9 @@ class LauncherActivity : AppCompatActivity() {
             )
             return
         }
-        if (!PermissionWizardActivity.allGranted(this)) {
+        val degraded = getSharedPreferences("wizard", MODE_PRIVATE)
+            .getBoolean("degraded_confirmed", false)
+        if (!PermissionWizardActivity.allGranted(this) && !degraded) {
             routedFirstRun = true
             startActivity(Intent(this, PermissionWizardActivity::class.java))
             return

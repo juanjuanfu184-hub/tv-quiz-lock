@@ -12,6 +12,7 @@ import android.os.Build
 import android.os.CountDownTimer
 import android.os.IBinder
 import android.os.SystemClock
+import android.provider.Settings
 import androidx.core.app.NotificationCompat
 import com.tvquizlock.mvp.R
 import com.tvquizlock.mvp.monitor.ForegroundAppMonitor
@@ -175,7 +176,9 @@ class TimerService : Service() {
         timer = null
         prefs().edit().putBoolean("locked", true).apply()
         ForegroundAppMonitor.startLoop(this, serviceScope)
-        OverlayLockService.start(this)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || Settings.canDrawOverlays(this)) {
+            OverlayLockService.start(this)
+        }
         val i = Intent(this, QuizLockActivity::class.java)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
         startActivity(i)

@@ -1,5 +1,7 @@
 package com.tvquizlock.mvp.service
 
+import android.app.NotificationChannel
+import android.app.NotificationManager
 import android.app.Service
 import android.content.Context
 import android.content.Intent
@@ -10,6 +12,7 @@ import android.os.IBinder
 import android.view.Gravity
 import android.view.View
 import android.view.WindowManager
+import androidx.core.app.NotificationCompat
 
 /**
  * Full-screen overlay shown over third-party video apps (iQIYI, Tencent…).
@@ -41,6 +44,19 @@ class OverlayLockService : Service() {
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val ch = NotificationChannel("overlay", "锁屏", NotificationManager.IMPORTANCE_LOW)
+            (getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager).createNotificationChannel(ch)
+        }
+        startForeground(
+            2,
+            NotificationCompat.Builder(this, "overlay")
+                .setContentTitle("电视答题锁")
+                .setContentText("答对题才能继续看电视")
+                .setSmallIcon(android.R.drawable.ic_lock_lock)
+                .setOngoing(true)
+                .build()
+        )
         showOverlay()
         return START_STICKY
     }

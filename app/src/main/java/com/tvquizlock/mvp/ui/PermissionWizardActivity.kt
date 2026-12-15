@@ -95,6 +95,11 @@ class PermissionWizardActivity : AppCompatActivity() {
         findViewById<android.view.View>(R.id.btn_finish).setOnClickListener {
             if (allGranted(this)) finish() // returns to LauncherActivity
         }
+        findViewById<android.view.View>(R.id.btn_skip_degraded).setOnClickListener {
+            getSharedPreferences("wizard", Context.MODE_PRIVATE).edit()
+                .putBoolean("degraded_confirmed", true).apply()
+            finish()
+        }
         findViewById<android.view.View>(R.id.btn_supported_tvs).setOnClickListener {
             startActivity(Intent(this, SupportedTvsActivity::class.java))
         }
