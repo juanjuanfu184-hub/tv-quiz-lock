@@ -1,6 +1,8 @@
 package com.tvquizlock.mvp.ui
 
 import android.app.AppOpsManager
+import android.content.ActivityNotFoundException
+import android.graphics.Color
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -9,6 +11,8 @@ import android.os.Bundle
 import android.os.PowerManager
 import android.provider.Settings
 import android.view.accessibility.AccessibilityManager
+import android.widget.TextView
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.tvquizlock.mvp.R
 import com.tvquizlock.mvp.service.QuizAccessibilityService
@@ -72,16 +76,16 @@ class PermissionWizardActivity : AppCompatActivity() {
         // Buttons in the layout call these intents; each returns here and
         // onResume() re-checks and re-renders red/green per item.
         findViewById<android.view.View>(R.id.btn_overlay).setOnClickListener {
-            startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")))
+            openSettings(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")), "这台电视没有悬浮窗设置页，请在电视设置的应用权限里找电视答题锁")
         }
         findViewById<android.view.View>(R.id.btn_usage).setOnClickListener {
-            startActivity(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS))
+            openSettings(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS), "这台电视没有使用情况访问设置页，请在电视设置里找应用权限")
         }
         findViewById<android.view.View>(R.id.btn_accessibility).setOnClickListener {
-            startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+            openSettings(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS), "这台电视没有无障碍设置页，请在电视设置里找无障碍")
         }
         findViewById<android.view.View>(R.id.btn_battery).setOnClickListener {
-            startActivity(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:$packageName")))
+            openSettings(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:$packageName")), "这台电视没有电池优化设置页，可跳过这一项")
         }
         findViewById<android.view.View>(R.id.btn_boot_confirm).setOnClickListener {
             getSharedPreferences("wizard", Context.MODE_PRIVATE).edit()
@@ -96,11 +100,34 @@ class PermissionWizardActivity : AppCompatActivity() {
         }
     }
 
+    private fun openSettings(intent: Intent, fallbackMsg: String) {
+        try {
+            startActivity(intent)
+        } catch (e: ActivityNotFoundException) {
+            try {
+                startActivity(
+                    Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))
+                )
+                Toast.makeText(this, fallbackMsg, Toast.LENGTH_LONG).show()
+            } catch (e2: ActivityNotFoundException) {
+                Toast.makeText(this, fallbackMsg, Toast.LENGTH_LONG).show()
+            }
+        }
+    }
+
     override fun onResume() { super.onResume(); render() }
 
     private fun render() {
         // Layout rows R.id.row_overlay etc. are tinted red/green here.
         // Finish is enabled only at 5/5 — enforced in code, not just UI.
+        fun tint(id: Int, granted: Boolean) {
+            findViewById<TextView>(id).setTextColor(if (granted) Color.parseColor("#69F0AE") else Color.parseColor("#FF5252"))
+        }
+        tint(R.id.row_overlay, hasOverlay(this))
+        tint(R.id.row_usage, hasUsageStats(this))
+        tint(R.id.row_accessibility, hasAccessibility(this))
+        tint(R.id.row_battery, hasBatteryExemption(this))
+        tint(R.id.row_boot, hasBootExplained(this))
         findViewById<android.view.View>(R.id.btn_finish).isEnabled = allGranted(this)
     }
 }
