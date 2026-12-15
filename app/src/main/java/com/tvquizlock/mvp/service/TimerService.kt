@@ -16,6 +16,7 @@ import android.provider.Settings
 import androidx.core.app.NotificationCompat
 import com.tvquizlock.mvp.R
 import com.tvquizlock.mvp.monitor.ForegroundAppMonitor
+import com.tvquizlock.mvp.receiver.LockAlarmReceiver
 import com.tvquizlock.mvp.ui.QuizLockActivity
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -174,8 +175,8 @@ class TimerService : Service() {
 
     private fun armLockAlarm(seconds: Long) {
         val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
-        val pi = PendingIntent.getService(
-            this, 7, Intent(this, TimerService::class.java).setAction(ACTION_LOCK_NOW),
+        val pi = PendingIntent.getBroadcast(
+            this, 7, Intent(this, LockAlarmReceiver::class.java),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
         val at = SystemClock.elapsedRealtime() + seconds * 1000L
