@@ -116,6 +116,14 @@ class LauncherActivity : AppCompatActivity() {
             Toast.makeText(this, "内置视频 Week 2 接入，当前仅支持已安装的视频 App", Toast.LENGTH_SHORT).show()
         }
         findViewById<View>(R.id.corner_hotspot).setOnClickListener { onCornerTap() }
+        findViewById<Button>(R.id.btn_start_timer).setOnClickListener {
+            TimerService.restartInterval(this)
+            val minutes = getSharedPreferences("quiz", MODE_PRIVATE)
+                .getInt("intervalMinutes", 10)
+            val pip = if (packageManager.hasSystemFeature(PackageManager.FEATURE_PICTURE_IN_PICTURE)) "支持小窗" else "不支持小窗"
+            Toast.makeText(this, "已开始计时，${minutes}分钟后弹题（${pip}）", Toast.LENGTH_LONG).show()
+        }
+
         findViewById<Button>(R.id.btn_parent_settings).setOnClickListener {
             startActivity(Intent(this, ParentSettingsActivity::class.java))
         }

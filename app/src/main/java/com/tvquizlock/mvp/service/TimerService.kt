@@ -86,7 +86,10 @@ class TimerService : Service() {
         when (intent?.action) {
             ACTION_LOCK_NOW -> lockNow()
             ACTION_RESTART_INTERVAL -> {
-                prefs().edit().putBoolean("locked", false).apply()
+                prefs().edit().putBoolean("locked", false)
+                    .putLong("remainingSeconds", -1)
+                    .putLong("remainingSavedAt", 0)
+                    .apply()
                 ForegroundAppMonitor.stopLoop()
                 startCountdown()
             }
