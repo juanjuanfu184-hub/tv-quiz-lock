@@ -101,17 +101,41 @@ class LauncherActivity : AppCompatActivity() {
 
     private fun bindVideoEntries() {
         val pm: PackageManager = packageManager
+        val usedPackages = mutableSetOf<String>()
+        val emptyButtons = mutableListOf<Button>()
         for (app in videoApps) {
             val button = findViewById<Button>(app.buttonId)
-            val launchIntent = app.candidatePackages.firstNotNullOfOrNull { pkg ->
-                try { pm.getLaunchIntentForPackage(pkg) } catch (e: Exception) { null }
+            val found = app.candidatePackages.firstNotNullOfOrNull { pkg ->
+                try { pm.getLaunchIntentForPackage(pkg)?.let { pkg to it } } catch (e: Exception) { null }
             }
-            if (launchIntent == null) {
-                button.visibility = View.GONE // not installed: hide, don't show a dead entry
+            if (found == null) {
+                button.visibility = View.GONE
+                emptyButtons.add(button)
             } else {
+                usedPackages.add(found.first)
                 button.visibility = View.VISIBLE
-                button.setOnClickListener { startActivity(launchIntent) }
+                button.setOnClickListener { startActivity(found.second) }
             }
+        }
+        if (emptyButtons.isEmpty()) return
+        val keywords = listOf("视频", "影院", "电视", "奇异果", "芒果", "极光", "哔哩", "优酷", "爱奇艺", "腾讯", "影视", "CIBN")
+        val query = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
+        val candidates = try {
+            pm.queryIntentActivities(query, 0)
+        } catch (e: Exception) {
+            emptyList()
+        }.filter { ri ->
+            val pkg = ri.activityInfo.packageName
+            val label = ri.loadLabel(pm).toString()
+            pkg != packageName && pkg !in usedPackages &&
+                (keywords.any { label.contains(it) } || pkg.contains("video") || pkg.contains(".tv"))
+        }.distinctBy { it.activityInfo.packageName }
+        for ((button, ri) in emptyButtons.zip(candidates)) {
+            val pkg = ri.activityInfo.packageName
+            val launchIntent = pm.getLaunchIntentForPackage(pkg) ?: continue
+            button.text = ri.loadLabel(pm).toString()
+            button.visibility = View.VISIBLE
+            button.setOnClickListener { startActivity(launchIntent) }
         }
     }
 

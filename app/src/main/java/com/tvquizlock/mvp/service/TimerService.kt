@@ -125,6 +125,7 @@ class TimerService : Service() {
             intervalMinutes * 60L
         }
         lastPersistedMinuteBucket = -1
+        armLockAlarm(remainingSeconds)
         timer = object : CountDownTimer(remainingSeconds * 1000L, 1000L) {
             override fun onTick(millisUntilFinished: Long) {
                 remainingSeconds = millisUntilFinished / 1000L
@@ -171,6 +172,20 @@ class TimerService : Service() {
         )
     }
 
+    private fun armLockAlarm(seconds: Long) {
+        val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        val pi = PendingIntent.getService(
+            this, 7, Intent(this, TimerService::class.java).setAction(ACTION_LOCK_NOW),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val at = SystemClock.elapsedRealtime() + seconds * 1000L
+        try {
+            am.setExactAndAllowWhileIdle(AlarmManager.ELAPSED_REALTIME_WAKEUP, at, pi)
+        } catch (e: SecurityException) {
+            am.setAndAllowWhileIdle(AlarmManager.ELAPSED_REALTIME_WAKEUP, at, pi)
+        }
+    }
+
     private fun lockNow() {
         timer?.cancel()
         timer = null
@@ -181,6 +196,26 @@ class TimerService : Service() {
         }
         val i = Intent(this, QuizLockActivity::class.java)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val ch = NotificationChannel("lock", "答题锁", NotificationManager.IMPORTANCE_HIGH)
+            (getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager)
+                .createNotificationChannel(ch)
+        }
+        val fullScreenPi = PendingIntent.getActivity(
+            this, 8, i,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val lockNotification = NotificationCompat.Builder(this, "lock")
+            .setContentTitle("时间到")
+            .setContentText("答对题才能继续看电视")
+            .setSmallIcon(android.R.drawable.ic_lock_lock)
+            .setCategory(NotificationCompat.CATEGORY_ALARM)
+            .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setFullScreenIntent(fullScreenPi, true)
+            .setAutoCancel(true)
+            .build()
+        (getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager)
+            .notify(3, lockNotification)
         startActivity(i)
         armWatchdog()
     }
