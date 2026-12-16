@@ -11,10 +11,19 @@ android {
         applicationId = "com.tvquizlock.mvp"
         minSdk = 23
         targetSdk = 34
-        versionCode = 9
-        versionName = "0.1.8"
+        versionCode = 10
+        versionName = "0.1.9"
     }
 
+    signingConfigs {
+        create("stableDebug") {
+            storeFile = file("../debug.p12")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+            storeType = "PKCS12"
+        }
+    }
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -25,6 +34,7 @@ android {
         }
         debug {
             applicationIdSuffix = ".debug"
+            signingConfig = signingConfigs.getByName("stableDebug")
         }
     }
     compileOptions {
