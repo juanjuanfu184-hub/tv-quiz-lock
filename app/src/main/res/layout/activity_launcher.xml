@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Child launcher: big focusable cards, large text. R.id.corner_hotspot is
-     the invisible 5-tap parent entry (see LauncherActivity). -->
+<!--
+  TV launcher home. Two rows of big focusable cards + a parent-settings
+  entry. D-pad first: every card is focusable, focus is visible via
+  @drawable/focus_selector. No touch assumptions anywhere.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -54,9 +57,14 @@
         android:layout_marginTop="24dp"
         android:text="家长设置（选省份 / 城市 / 年级）" android:textSize="24sp" android:focusable="true" />
 
+    <Button android:id="@+id/btn_check_update"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="检查更新" android:textSize="24sp" android:focusable="true" />
+
     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="版本 0.1.8" android:textSize="18sp" android:textColor="#AAAAAA" />
+        android:text="版本 0.1.9" android:textSize="18sp" android:textColor="#AAAAAA" />
 
     <View android:id="@+id/corner_hotspot"
         android:layout_width="80dp" android:layout_height="80dp"
