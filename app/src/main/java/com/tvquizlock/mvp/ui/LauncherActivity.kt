@@ -16,6 +16,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.tvquizlock.mvp.R
 import com.tvquizlock.mvp.service.TimerService
+import com.tvquizlock.mvp.update.UpdateChecker
 
 /**
  * Child desktop. This Activity owns the HOME intent-filter (see Manifest):
@@ -127,6 +128,10 @@ class LauncherActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btn_parent_settings).setOnClickListener {
             startActivity(Intent(this, ParentSettingsActivity::class.java))
         }
+        findViewById<Button>(R.id.btn_check_update).setOnClickListener {
+            UpdateChecker.check(this, manual = true)
+        }
+        UpdateChecker.check(this, manual = false)
     }
 
     private var routedFirstRun = false
@@ -156,15 +161,75 @@ class LauncherActivity : AppCompatActivity() {
         super.onResume()
         routedFirstRun = false
         routeFirstRun()
+        if (gateExpired()) {
+            startActivity(
+                Intent(this, QuizLockActivity::class.java)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+            )
+            return
+        }
         updateRemaining()
+        startGateTicker()
+    }
+
+    override fun onPause() {
+        super.onPause()
+        gateTicking = false
+    }
+
+    private var gateTicking = false
+
+    private fun gateExpired(): Boolean {
+        val prefs = getSharedPreferences("quiz", MODE_PRIVATE)
+        if (!prefs.getBoolean("setup_done", false)) return false
+        if (prefs.getBoolean("locked", false)) return true
+        val deadline = prefs.getLong("deadlineWallMs", 0)
+        return deadline in 1..System.currentTimeMillis()
+    }
+
+    private fun startGateTicker() {
+        if (gateTicking) return
+        gateTicking = true
+        pipHandler.post(object : Runnable {
+            override fun run() {
+                if (!gateTicking) return
+                if (gateExpired()) {
+                    gateTicking = false
+                    startActivity(
+                        Intent(this@LauncherActivity, QuizLockActivity::class.java)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                    )
+                    return
+                }
+                updateRemaining()
+                pipHandler.postDelayed(this, 1000)
+            }
+        })
+    }
+
+    private fun openVideo(intent: Intent) {
+        if (gateExpired()) {
+            startActivity(
+                Intent(this, QuizLockActivity::class.java)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+            )
+            return
+        }
+        val prefs = getSharedPreferences("quiz", MODE_PRIVATE)
+        if (prefs.getLong("deadlineWallMs", 0) <= System.currentTimeMillis()) {
+            TimerService.restartInterval(this)
+        }
+        startActivity(intent)
     }
 
     private fun updateRemaining() {
-        val remaining = getSharedPreferences("quiz", MODE_PRIVATE)
-            .getLong("remainingSeconds", -1)
+        val deadline = getSharedPreferences("quiz", MODE_PRIVATE)
+            .getLong("deadlineWallMs", 0)
         val text = findViewById<TextView>(R.id.tv_remaining)
-        text.text = if (remaining >= 0) {
-            "还能看 ${remaining / 60} 分钟"
+        val remainMs = deadline - System.currentTimeMillis()
+        text.text = if (remainMs > 0) {
+            val sec = remainMs / 1000
+            "还能看 ${sec / 60} 分 ${sec % 60} 秒，时间到先答题"
         } else {
             "正在计时"
         }
@@ -185,7 +250,7 @@ class LauncherActivity : AppCompatActivity() {
             } else {
                 usedPackages.add(found.first)
                 button.visibility = View.VISIBLE
-                button.setOnClickListener { startActivity(found.second) }
+                button.setOnClickListener { openVideo(found.second) }
             }
         }
         if (emptyButtons.isEmpty()) return
@@ -206,7 +271,7 @@ class LauncherActivity : AppCompatActivity() {
             val launchIntent = pm.getLaunchIntentForPackage(pkg) ?: continue
             button.text = ri.loadLabel(pm).toString()
             button.visibility = View.VISIBLE
-            button.setOnClickListener { startActivity(launchIntent) }
+            button.setOnClickListener { openVideo(launchIntent) }
         }
     }
 
