@@ -7,12 +7,12 @@
     "knowledgePoint": "现在进行时",
     "stem": "She is ___ Beijing Opera now.",
     "options": [
+      "watching",
       "watch",
       "watches",
-      "watching",
       "watched"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "现在进行时用 watching。",
     "difficulty": 2
   },
@@ -60,10 +60,10 @@
     "options": [
       "read",
       "reads",
-      "reading",
-      "readed"
+      "readed",
+      "reading"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "回答现在进行时用 reading。",
     "difficulty": 3
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "比较级与最高级",
     "stem": "The Great Wall is ___ than the Summer Palace wall.",
     "options": [
-      "long",
       "longer",
+      "long",
       "longest",
       "longly"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "比较级用 longer。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "“公共汽车”的英文是？",
     "options": [
       "car",
-      "bus",
       "bike",
-      "train"
+      "train",
+      "bus"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "公共汽车是 bus。",
     "difficulty": 1
   },
@@ -178,11 +178,11 @@
     "stem": "“地铁”的英文是？",
     "options": [
       "bus",
-      "subway",
       "bike",
+      "subway",
       "train"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "地铁是 subway。",
     "difficulty": 3
   },
@@ -195,11 +195,11 @@
     "stem": "I am ___ now.",
     "options": [
       "read",
-      "reading",
       "reads",
-      "readed"
+      "readed",
+      "reading"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "现在进行时用 be + 动词-ing：reading。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "交通与购物用语",
     "stem": "“多少钱”用英语怎么说？",
     "options": [
-      "How many",
       "How much",
+      "How many",
       "How old",
       "How big"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "多少钱用 How much。",
     "difficulty": 2
   },
@@ -229,11 +229,11 @@
     "stem": "She is ___ TV now.",
     "options": [
       "watch",
-      "watches",
       "watching",
+      "watches",
       "watched"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "现在进行时用 watching。",
     "difficulty": 1
   },
@@ -264,10 +264,10 @@
     "options": [
       "play",
       "plays",
-      "playing",
-      "played"
+      "played",
+      "playing"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "现在进行时用 playing。",
     "difficulty": 2
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "比较级与最高级",
     "stem": "This book is ___ than that one.",
     "options": [
-      "big",
       "bigger",
+      "big",
       "biggest",
       "bigly"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "比较级用 bigger。",
     "difficulty": 1
   },
@@ -297,11 +297,11 @@
     "stem": "“自行车”的英文是？",
     "options": [
       "bus",
-      "car",
       "bike",
+      "car",
       "train"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "自行车是 bike。",
     "difficulty": 1
   },
@@ -314,11 +314,11 @@
     "stem": "在北京坐地铁用英语怎么说？",
     "options": [
       "by bus",
-      "by subway",
       "by bike",
+      "by subway",
       "by train"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "坐地铁是 by subway。",
     "difficulty": 1
   },
@@ -331,11 +331,11 @@
     "stem": "My bag is ___ than yours.",
     "options": [
       "heavy",
-      "heavier",
       "heaviest",
-      "heavily"
+      "heavily",
+      "heavier"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "比较级用 heavier。",
     "difficulty": 2
   }

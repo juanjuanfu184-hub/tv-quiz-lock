@@ -7,12 +7,12 @@
     "knowledgePoint": "文言文初步",
     "stem": "“学而时习之”中“时”的意思是？",
     "options": [
-      "时间",
       "经常、按时",
+      "时间",
       "时钟",
       "时候"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“时习”指按时、经常温习。",
     "difficulty": 1
   },
@@ -24,12 +24,12 @@
     "knowledgePoint": "阅读理解与概括",
     "stem": "北京的“四合院”有什么特点？",
     "options": [
-      "四面围合的院子",
       "高楼大厦",
+      "四面围合的院子",
       "圆形房子",
       "地下房子"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "四合院是四面房屋围合的院子。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "文言文初步",
     "stem": "“三人行，必有我师焉”出自哪本书？",
     "options": [
-      "《论语》",
       "《孟子》",
       "《诗经》",
+      "《论语》",
       "《史记》"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "出自《论语》。",
     "difficulty": 1
   },
@@ -59,11 +59,11 @@
     "stem": "王安石是哪个朝代的诗人？",
     "options": [
       "唐朝",
-      "宋朝",
       "明朝",
-      "清朝"
+      "清朝",
+      "宋朝"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "王安石是宋代诗人。",
     "difficulty": 1
   },
@@ -90,15 +90,15 @@
     "grade": 5,
     "subject": "chinese",
     "knowledgePoint": "说明方法",
-    "stem": "“鲸的鼻孔长在脑袋顶上”这句话主要用了什么？",
+    "stem": "“鲸喷出的水柱像花园里的喷泉”这句话主要用了什么说明方法？",
     "options": [
       "列数字",
       "打比方",
       "作比较",
       "下定义"
     ],
-    "answerIndex": 2,
-    "explanation": "与一般动物鼻孔位置比较，是作比较。",
+    "answerIndex": 1,
+    "explanation": "把水柱比作喷泉，是打比方。",
     "difficulty": 1
   },
   {
@@ -110,11 +110,11 @@
     "stem": "《泊船瓜洲》的作者是？",
     "options": [
       "苏轼",
-      "王安石",
       "李白",
+      "王安石",
       "杜甫"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "《泊船瓜洲》是王安石的诗。",
     "difficulty": 1
   },
@@ -126,12 +126,12 @@
     "knowledgePoint": "阅读理解与概括",
     "stem": "《泊船瓜洲》中“绿”字好在哪里？",
     "options": [
-      "写出春天的生机",
       "写出冬天的寒冷",
       "写出秋天的萧瑟",
-      "写出夏天的炎热"
+      "写出夏天的炎热",
+      "写出春天的生机"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“绿”字生动写出春风吹绿江南的生机。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "说明方法",
     "stem": "“大象的体重相当于六头牛”用了哪种说明方法？",
     "options": [
-      "列数字",
       "作比较",
+      "列数字",
       "打比方",
       "举例子"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "用牛作比较，是作比较。",
     "difficulty": 1
   },
@@ -160,12 +160,12 @@
     "knowledgePoint": "文言文初步",
     "stem": "“学而时习之”的下一句是？",
     "options": [
-      "不亦说乎",
       "温故而知新",
+      "不亦说乎",
       "三人行必有我师",
       "学而不思则罔"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "《论语》：学而时习之，不亦说乎。",
     "difficulty": 1
   },
@@ -178,11 +178,11 @@
     "stem": "“太阳离我们约有一亿五千万千米远”用了哪种说明方法？",
     "options": [
       "打比方",
-      "列数字",
       "举例子",
+      "列数字",
       "作比较"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "用具体数字说明，是列数字。",
     "difficulty": 1
   },
@@ -194,12 +194,12 @@
     "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
     "stem": "“春风又绿江南岸”的下一句是？",
     "options": [
-      "明月何时照我还",
       "洛阳城里见秋风",
       "欲作家书意万重",
-      "秋风萧瑟天气凉"
+      "秋风萧瑟天气凉",
+      "明月何时照我还"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "《泊船瓜洲》：春风又绿江南岸，明月何时照我还。",
     "difficulty": 1
   },
@@ -245,12 +245,12 @@
     "knowledgePoint": "古诗《泊船瓜洲》《秋思》",
     "stem": "“复恐匆匆说不尽”的下一句是？",
     "options": [
-      "行人临发又开封",
       "明月何时照我还",
       "欲作家书意万重",
+      "行人临发又开封",
       "春风又绿江南岸"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "《秋思》：复恐匆匆说不尽，行人临发又开封。",
     "difficulty": 2
   },
@@ -263,11 +263,11 @@
     "stem": "“鲸每天要吃三吨食物”用了哪种说明方法？",
     "options": [
       "打比方",
-      "列数字",
       "举例子",
-      "作比较"
+      "作比较",
+      "列数字"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "用具体数字，是列数字。",
     "difficulty": 2
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "阅读理解与概括",
     "stem": "概括文章主要内容，一般要抓住什么？",
     "options": [
-      "主要人物和主要事件",
       "所有细节",
       "第一句话",
+      "主要人物和主要事件",
       "最后一句话"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "概括要抓住主要人物和主要事件。",
     "difficulty": 3
   },
@@ -330,12 +330,12 @@
     "knowledgePoint": "文言文初步",
     "stem": "“温故而知新”的意思是？",
     "options": [
-      "复习旧知识，获得新理解",
       "只学新知识",
       "忘记旧知识",
-      "不学习"
+      "不学习",
+      "复习旧知识，获得新理解"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "温习旧知识，能有新体会。",
     "difficulty": 3
   }

@@ -25,11 +25,11 @@
     "stem": "《三国演义》中“草船借箭”的主角是？",
     "options": [
       "刘备",
-      "关羽",
       "诸葛亮",
+      "关羽",
       "曹操"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "“草船借箭”是诸葛亮的故事。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "阅读理解与写作",
     "stem": "“纸上得来终觉浅”中“纸上”比喻什么？",
     "options": [
-      "书本上的知识",
       "纸张",
       "报纸",
+      "书本上的知识",
       "信件"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“纸上”比喻书本上的知识。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "古诗文综合",
     "stem": "“沉舟侧畔千帆过”的下一句是？",
     "options": [
-      "病树前头万木春",
       "一览众山小",
       "天涯若比邻",
-      "更上一层楼"
+      "更上一层楼",
+      "病树前头万木春"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "《酬乐天扬州初逢席上见赠》：沉舟侧畔千帆过，病树前头万木春。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "词语辨析与病句",
     "stem": "“不但北京有长城，而且全国各地都有名胜”中“不但……而且……”表示？",
     "options": [
+      "递进",
       "转折",
       "因果",
-      "递进",
       "并列"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "“不但……而且……”表示递进。",
     "difficulty": 1
   },
@@ -90,7 +90,7 @@
     "grade": 6,
     "subject": "chinese",
     "knowledgePoint": "词语辨析与病句",
-    "stem": "“北京是我国的首都，也是政治中心”中“也”表示什么？",
+    "stem": "“他不但学习好，而且乐于助人”中“不但……而且……”表示什么？",
     "options": [
       "转折",
       "递进",
@@ -98,7 +98,7 @@
       "并列"
     ],
     "answerIndex": 1,
-    "explanation": "“也”表示递进补充。",
+    "explanation": "“不但……而且……”表示递进。",
     "difficulty": 1
   },
   {
@@ -109,12 +109,12 @@
     "knowledgePoint": "古诗文综合",
     "stem": "“纸上得来终觉浅”的下一句是？",
     "options": [
-      "绝知此事要躬行",
       "更上一层楼",
       "一览众山小",
+      "绝知此事要躬行",
       "天涯若比邻"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "《冬夜读书示子聿》：纸上得来终觉浅，绝知此事要躬行。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "杜甫被称为？",
     "options": [
       "诗仙",
-      "诗圣",
       "诗鬼",
-      "诗佛"
+      "诗佛",
+      "诗圣"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "杜甫被称为“诗圣”，李白是“诗仙”。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "词语辨析与病句",
     "stem": "“虽然天气很冷，但是他坚持跑步”中“虽然”和“但是”是什么关系？",
     "options": [
-      "并列",
       "转折",
+      "并列",
       "因果",
       "条件"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“虽然……但是……”表示转折。",
     "difficulty": 1
   },
@@ -161,11 +161,11 @@
     "stem": "《西游记》的主人公不包括谁？",
     "options": [
       "孙悟空",
-      "猪八戒",
       "林黛玉",
+      "猪八戒",
       "唐僧"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "林黛玉是《红楼梦》的人物。",
     "difficulty": 1
   },
@@ -194,12 +194,12 @@
     "knowledgePoint": "阅读理解与写作",
     "stem": "写北京游记，开头一般先写什么？",
     "options": [
-      "时间、地点和游览目的",
       "结尾感想",
       "别人的评价",
-      "天气预报"
+      "天气预报",
+      "时间、地点和游览目的"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "游记开头一般写时间、地点和目的。",
     "difficulty": 1
   },
@@ -229,11 +229,11 @@
     "stem": "《水浒传》中绰号“及时雨”的是谁？",
     "options": [
       "林冲",
-      "武松",
       "宋江",
+      "武松",
       "鲁智深"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "宋江绰号“及时雨”。",
     "difficulty": 2
   },
@@ -245,12 +245,12 @@
     "knowledgePoint": "古诗文综合",
     "stem": "“会当凌绝顶”中的“凌绝顶”指什么？",
     "options": [
-      "登上最高峰",
       "站在山脚",
       "走进山谷",
+      "登上最高峰",
       "飞上天空"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“凌绝顶”指登上泰山最高峰。",
     "difficulty": 2
   },
@@ -260,15 +260,15 @@
     "grade": 6,
     "subject": "chinese",
     "knowledgePoint": "名著常识",
-    "stem": "《西游记》中孙悟空的家乡花果山在传说中与哪座山有关？",
+    "stem": "《西游记》的作者是？",
     "options": [
-      "泰山",
-      "五台山",
-      "花果山在江苏连云港",
-      "黄山"
+      "罗贯中",
+      "施耐庵",
+      "曹雪芹",
+      "吴承恩"
     ],
-    "answerIndex": 2,
-    "explanation": "花果山传说在江苏连云港。",
+    "answerIndex": 3,
+    "explanation": "《西游记》的作者是吴承恩。",
     "difficulty": 2
   },
   {
@@ -314,11 +314,11 @@
     "stem": "“因为……所以……”表示什么关系？",
     "options": [
       "转折",
-      "因果",
       "并列",
+      "因果",
       "条件"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“因为……所以……”表示因果关系。",
     "difficulty": 3
   },
@@ -330,13 +330,13 @@
     "knowledgePoint": "词语辨析与病句",
     "stem": "下面哪个句子没有语病？",
     "options": [
-      "他把作业认真地做完了。",
-      "他认真地把作业做完了。",
+      "通过这次活动，使我受到了教育。",
       "他把作业做完了认真地。",
-      "他作业把认真地做完了。"
+      "他作业把认真地做完了。",
+      "他认真地把作业做完了。"
     ],
-    "answerIndex": 1,
-    "explanation": "“他认真地把作业做完了”语序正确。",
+    "answerIndex": 3,
+    "explanation": "第一句缺少主语；“他认真地把作业做完了”语序正确，没有语病。",
     "difficulty": 3
   }
 ]

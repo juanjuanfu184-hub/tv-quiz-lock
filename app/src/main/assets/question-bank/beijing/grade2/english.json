@@ -39,15 +39,15 @@
     "grade": 2,
     "subject": "english",
     "knowledgePoint": "数字11-20",
-    "stem": "11 + 2 = ?",
+    "stem": "“十三”用英语怎么说？",
     "options": [
-      "12",
-      "13",
-      "14",
-      "15"
+      "twelve",
+      "fourteen",
+      "thirteen",
+      "fifteen"
     ],
-    "answerIndex": 1,
-    "explanation": "11+2=13。",
+    "answerIndex": 2,
+    "explanation": "thirteen 是十三。",
     "difficulty": 1
   },
   {
@@ -59,11 +59,11 @@
     "stem": "“苹果”的英文是？",
     "options": [
       "banana",
-      "apple",
       "orange",
-      "pear"
+      "pear",
+      "apple"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "苹果是 apple。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "动物与食物单词",
     "stem": "“香蕉”的英文是？",
     "options": [
-      "apple",
       "banana",
+      "apple",
       "orange",
       "grape"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "香蕉是 banana。",
     "difficulty": 1
   },
@@ -93,11 +93,11 @@
     "stem": "北京有 16 个区，16 用英语怎么说？",
     "options": [
       "fourteen",
-      "fifteen",
       "sixteen",
+      "fifteen",
       "seventeen"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "16 是 sixteen。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "“猫”的英文是？",
     "options": [
       "dog",
-      "cat",
       "bird",
+      "cat",
       "fish"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "猫是 cat。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "“今天天气晴朗”用英语怎么说？",
     "options": [
       "It is rainy today.",
-      "It is sunny today.",
       "It is snowy today.",
-      "It is cloudy today."
+      "It is cloudy today.",
+      "It is sunny today."
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "晴朗是 sunny。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "星期与天气",
     "stem": "星期天用英语怎么说？",
     "options": [
-      "Saturday",
       "Sunday",
+      "Saturday",
       "Monday",
       "Friday"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "星期天是 Sunday。",
     "difficulty": 1
   },
@@ -160,12 +160,12 @@
     "knowledgePoint": "动物与食物单词",
     "stem": "北京的特色小吃“糖葫芦”的英文常怎么说？",
     "options": [
-      "candied hawthorn",
       "apple pie",
+      "candied hawthorn",
       "banana cake",
       "rice cake"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "糖葫芦常译为 candied hawthorn。",
     "difficulty": 1
   },
@@ -229,11 +229,11 @@
     "stem": "What animal says “moo”?",
     "options": [
       "dog",
-      "cat",
       "cow",
+      "cat",
       "bird"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "牛叫 moo。",
     "difficulty": 2
   },
@@ -246,11 +246,11 @@
     "stem": "下雨天用英语怎么说？",
     "options": [
       "sunny",
-      "rainy",
       "windy",
+      "rainy",
       "cloudy"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "下雨是 rainy。",
     "difficulty": 2
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "句型 This is / I like",
     "stem": "“这是我的书”用英语怎么说？",
     "options": [
-      "This is my book.",
       "That is my book.",
       "This is my pen.",
-      "This is your book."
+      "This is your book.",
+      "This is my book."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "这是我的书：This is my book.。",
     "difficulty": 2
   },
@@ -297,11 +297,11 @@
     "stem": "“鱼”的英文是？",
     "options": [
       "bird",
-      "cat",
       "fish",
+      "cat",
       "dog"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "鱼是 fish。",
     "difficulty": 2
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "星期与天气",
     "stem": "“北京今天很冷”用英语怎么说？",
     "options": [
-      "It is cold in Beijing today.",
       "It is hot in Beijing today.",
       "It is warm in Beijing today.",
+      "It is cold in Beijing today.",
       "It is cool in Beijing today."
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "今天很冷：It is cold today.。",
     "difficulty": 3
   },
@@ -330,12 +330,12 @@
     "knowledgePoint": "句型 This is / I like",
     "stem": "“这是天安门”用英语怎么说？",
     "options": [
-      "This is Tian'anmen.",
       "That is Tian'anmen.",
       "This is Beijing.",
-      "This is the Great Wall."
+      "This is the Great Wall.",
+      "This is Tian'anmen."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "这是天安门：This is Tian'anmen.。",
     "difficulty": 3
   }

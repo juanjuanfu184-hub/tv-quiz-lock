@@ -42,11 +42,11 @@
     "stem": "“画蛇添足”的意思是？",
     "options": [
       "画蛇很简单",
-      "做了多余的事，反而坏事",
       "蛇画得很像",
+      "做了多余的事，反而坏事",
       "要多画几笔"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“画蛇添足”指做了多余的事，反而弄巧成拙。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "成语积累",
     "stem": "“井底之蛙”比喻什么人？",
     "options": [
-      "见识短浅的人",
       "住在井里的人",
       "喜欢青蛙的人",
-      "会游泳的人"
+      "会游泳的人",
+      "见识短浅的人"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“井底之蛙”比喻见识短浅的人。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "“天安门广场上人山人海”用了什么修辞？",
     "options": [
       "比喻",
-      "夸张",
       "拟人",
+      "夸张",
       "排比"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“人山人海”是夸张。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "“一心一意”的意思是？",
     "options": [
       "三心二意",
-      "专心致志",
       "一会儿这样一会儿那样",
-      "心不在焉"
+      "心不在焉",
+      "专心致志"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“一心一意”指专心致志。",
     "difficulty": 1
   },
@@ -194,12 +194,12 @@
     "knowledgePoint": "古诗《题西林壁》《游山西村》",
     "stem": "“山重水复疑无路”的下一句是？",
     "options": [
-      "柳暗花明又一村",
       "只缘身在此山中",
       "远近高低各不同",
-      "更上一层楼"
+      "更上一层楼",
+      "柳暗花明又一村"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "《游山西村》：山重水复疑无路，柳暗花明又一村。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "说明文阅读常识",
     "stem": "说明文常用的说明方法不包括哪一个？",
     "options": [
+      "写对话",
       "举例子",
       "列数字",
-      "打比方",
-      "写对话"
+      "打比方"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "写对话不是说明方法。",
     "difficulty": 2
   },
@@ -228,12 +228,12 @@
     "knowledgePoint": "成语积累",
     "stem": "“气势磅礴”最适合形容什么？",
     "options": [
-      "长城",
       "一朵花",
+      "长城",
       "一滴水",
       "一片叶子"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "“气势磅礴”形容气势宏大，如长城。",
     "difficulty": 2
   },
@@ -245,12 +245,12 @@
     "knowledgePoint": "说明文阅读常识",
     "stem": "“列数字”这种说明方法的作用是？",
     "options": [
-      "让说明更准确具体",
       "让文章更生动",
       "让读者发笑",
+      "让说明更准确具体",
       "让文章更长"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "列数字使说明更准确、具体。",
     "difficulty": 2
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "成语积累",
     "stem": "“一望无际”可以形容什么？",
     "options": [
-      "长城",
       "一本书",
       "一只蚂蚁",
-      "一粒米"
+      "一粒米",
+      "长城"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“一望无际”形容非常辽阔，如长城内外。",
     "difficulty": 2
   },
@@ -314,11 +314,11 @@
     "stem": "苏轼是哪个朝代的文学家？",
     "options": [
       "唐朝",
-      "宋朝",
       "明朝",
+      "宋朝",
       "清朝"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "苏轼是宋代文学家。",
     "difficulty": 3
   },
@@ -332,10 +332,10 @@
     "options": [
       "比喻",
       "拟人",
-      "夸张",
-      "排比"
+      "排比",
+      "夸张"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "“深千尺”是夸张。",
     "difficulty": 3
   }

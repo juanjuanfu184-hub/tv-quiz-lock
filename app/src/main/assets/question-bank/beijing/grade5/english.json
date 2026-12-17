@@ -7,12 +7,12 @@
     "knowledgePoint": "学校生活与兴趣爱好",
     "stem": "“音乐”的英文是？",
     "options": [
-      "art",
       "music",
+      "art",
       "sport",
       "math"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "音乐是 music。",
     "difficulty": 2
   },
@@ -25,11 +25,11 @@
     "stem": "He ___ to Tian'anmen last week.",
     "options": [
       "go",
-      "goes",
       "went",
+      "goes",
       "going"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "上周用过去时 went。",
     "difficulty": 2
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "阅读理解短句",
     "stem": "Tom has a dog. The dog is ___.",
     "options": [
-      "Tom's",
       "Toms",
       "Tom",
+      "Tom's",
       "Tomes"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "Tom 的狗：Tom's dog。",
     "difficulty": 2
   },
@@ -60,10 +60,10 @@
     "options": [
       "today",
       "tomorrow",
-      "yesterday",
-      "now"
+      "now",
+      "yesterday"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "昨天是 yesterday。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "过去时",
     "stem": "He ___ happy yesterday.",
     "options": [
+      "was",
       "is",
       "are",
-      "was",
       "were"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "昨天用过去时 was。",
     "difficulty": 2
   },
@@ -109,12 +109,12 @@
     "knowledgePoint": "学校生活与兴趣爱好",
     "stem": "“我喜欢京剧”用英语怎么说？",
     "options": [
-      "I like Beijing Opera.",
-      "I like Beijing opera.",
+      "I like beijing opera.",
       "I likes Beijing Opera.",
+      "I like Beijing Opera.",
       "I like Beijing Operas."
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "我喜欢京剧：I like Beijing Opera.。",
     "difficulty": 1
   },
@@ -128,10 +128,10 @@
     "options": [
       "go",
       "goes",
-      "went",
-      "going"
+      "going",
+      "went"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "昨天用过去时 went。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "过去时",
     "stem": "We ___ the Great Wall yesterday.",
     "options": [
+      "visited",
       "visit",
       "visits",
-      "visited",
       "visiting"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "昨天用过去时 visited。",
     "difficulty": 1
   },
@@ -160,12 +160,12 @@
     "knowledgePoint": "过去时",
     "stem": "She ___ a book last night.",
     "options": [
-      "read",
       "reads",
+      "read",
       "reading",
       "readed"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "read 的过去式仍是 read（读音不同）。",
     "difficulty": 1
   },
@@ -177,12 +177,12 @@
     "knowledgePoint": "句型 Can you / Could you",
     "stem": "“你能带我去故宫吗？”用英语怎么说？",
     "options": [
-      "Can you take me to the Forbidden City?",
       "Can you take me to Beijing?",
       "Can you take me to school?",
+      "Can you take me to the Forbidden City?",
       "Can you take me to the park?"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "带我去故宫：take me to the Forbidden City。",
     "difficulty": 1
   },
@@ -194,12 +194,12 @@
     "knowledgePoint": "句型 Can you / Could you",
     "stem": "“你会游泳吗？”用英语怎么说？",
     "options": [
-      "Can you swim?",
       "Do you swim?",
       "Are you swim?",
-      "You can swim?"
+      "You can swim?",
+      "Can you swim?"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "你会游泳吗：Can you swim?。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "阅读理解短句",
     "stem": "“我昨天去了公园”用英语怎么说？",
     "options": [
-      "I go to the park yesterday.",
       "I went to the park yesterday.",
+      "I go to the park yesterday.",
       "I goes to the park yesterday.",
       "I going to the park yesterday."
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "昨天用过去时 went。",
     "difficulty": 1
   },
@@ -228,12 +228,12 @@
     "knowledgePoint": "阅读理解短句",
     "stem": "“长城很长”用英语怎么说？",
     "options": [
-      "The Great Wall is long.",
       "The Great Wall is short.",
+      "The Great Wall is long.",
       "The Great Wall is high.",
       "The Great Wall is wide."
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "长城很长：The Great Wall is long.。",
     "difficulty": 3
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "句型 Can you / Could you",
     "stem": "— Can you sing? — ___",
     "options": [
-      "Yes, I can.",
       "Yes, I do.",
       "Yes, I am.",
-      "Yes, I have."
+      "Yes, I have.",
+      "Yes, I can."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "Can 引导的问句回答 Yes, I can.。",
     "difficulty": 2
   },
@@ -297,11 +297,11 @@
     "stem": "“他昨天买了一本书”中“买”的过去式是？",
     "options": [
       "buy",
-      "buys",
       "bought",
+      "buys",
       "buying"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "buy 的过去式是 bought。",
     "difficulty": 3
   },
@@ -314,11 +314,11 @@
     "stem": "Beijing is the capital of China. Beijing is ___.",
     "options": [
       "a city in China",
-      "the capital of China",
       "a village",
+      "the capital of China",
       "a town in the USA"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "北京是中国的首都。",
     "difficulty": 1
   },
@@ -330,12 +330,12 @@
     "knowledgePoint": "学校生活与兴趣爱好",
     "stem": "“我喜欢画画”用英语怎么说？",
     "options": [
-      "I like drawing.",
       "I like draw.",
       "I likes drawing.",
-      "I like draws."
+      "I like draws.",
+      "I like drawing."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "喜欢做某事用 like + 动词-ing：drawing。",
     "difficulty": 1
   }

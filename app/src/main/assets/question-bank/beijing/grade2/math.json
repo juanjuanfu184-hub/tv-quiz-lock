@@ -7,12 +7,12 @@
     "knowledgePoint": "乘法口诀",
     "stem": "9 × 2 = ?",
     "options": [
+      "18",
       "22",
       "20",
-      "16",
-      "18"
+      "16"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "9乘2等于18。",
     "difficulty": 1
   },
@@ -25,11 +25,11 @@
     "stem": "8 × 3 = ?",
     "options": [
       "28",
+      "24",
       "22",
-      "26",
-      "24"
+      "26"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "8乘3等于24。",
     "difficulty": 1
   },
@@ -42,11 +42,11 @@
     "stem": "6 × 8 = ?",
     "options": [
       "46",
-      "48",
       "52",
+      "48",
       "50"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "6乘8等于48。",
     "difficulty": 1
   },
@@ -59,11 +59,11 @@
     "stem": "3 × 2 = ?",
     "options": [
       "4",
-      "6",
       "8",
-      "10"
+      "10",
+      "6"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "3乘2等于6。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "乘法口诀",
     "stem": "8 × 7 = ?",
     "options": [
+      "56",
       "60",
       "54",
-      "56",
       "58"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "8乘7等于56。",
     "difficulty": 1
   },
@@ -93,11 +93,11 @@
     "stem": "6 × 3 = ?",
     "options": [
       "20",
-      "22",
       "18",
+      "22",
       "16"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "6乘3等于18。",
     "difficulty": 1
   },
@@ -111,10 +111,10 @@
     "options": [
       "8",
       "10",
-      "4",
-      "6"
+      "6",
+      "4"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "2乘3等于6。",
     "difficulty": 1
   },
@@ -128,10 +128,10 @@
     "options": [
       "47",
       "51",
-      "49",
-      "53"
+      "53",
+      "49"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "7乘7等于49。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "乘法口诀",
     "stem": "4 × 6 = ?",
     "options": [
+      "24",
       "26",
       "28",
-      "22",
-      "24"
+      "22"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "4乘6等于24。",
     "difficulty": 1
   },
@@ -161,11 +161,11 @@
     "stem": "4 × 3 = ?",
     "options": [
       "14",
+      "12",
       "10",
-      "16",
-      "12"
+      "16"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "4乘3等于12。",
     "difficulty": 1
   },
@@ -196,10 +196,10 @@
     "options": [
       "30分钟",
       "45分钟",
-      "60分钟",
-      "90分钟"
+      "90分钟",
+      "60分钟"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "1小时=60分钟。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "100以内加减法",
     "stem": "44 + 54 = ?",
     "options": [
-      "97",
       "98",
+      "97",
       "100",
       "99"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "44加54等于98。",
     "difficulty": 2
   },
@@ -228,12 +228,12 @@
     "knowledgePoint": "100以内加减法",
     "stem": "68 + 18 = ?",
     "options": [
-      "86",
       "85",
+      "86",
       "87",
       "88"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "68加18等于86。",
     "difficulty": 2
   },
@@ -247,10 +247,10 @@
     "options": [
       "97",
       "98",
-      "95",
-      "96"
+      "96",
+      "95"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "90加6等于96。",
     "difficulty": 2
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "乘法口诀",
     "stem": "每排有5个座位，8排一共有多少个座位？",
     "options": [
+      "40",
       "37",
       "46",
-      "43",
-      "40"
+      "43"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "5×8=40，一共40个。",
     "difficulty": 2
   },
@@ -296,12 +296,12 @@
     "knowledgePoint": "四位数加减与乘法",
     "stem": "14 + 34 = ?",
     "options": [
-      "48",
       "50",
+      "48",
       "49",
       "47"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "14+34=48。",
     "difficulty": 2
   },
@@ -310,16 +310,16 @@
     "city": "beijing",
     "grade": 2,
     "subject": "math",
-    "knowledgePoint": "四位数加减与乘法",
-    "stem": "36 + 24 = ?",
+    "knowledgePoint": "三位数加减法",
+    "stem": "456 + 278 = ?",
     "options": [
-      "62",
-      "59",
-      "61",
-      "60"
+      "724",
+      "744",
+      "734",
+      "634"
     ],
-    "answerIndex": 3,
-    "explanation": "36+24=60。",
+    "answerIndex": 2,
+    "explanation": "456+278=734。",
     "difficulty": 3
   },
   {
@@ -327,16 +327,16 @@
     "city": "beijing",
     "grade": 2,
     "subject": "math",
-    "knowledgePoint": "四位数加减与乘法",
-    "stem": "16 + 25 = ?",
+    "knowledgePoint": "三位数加减法",
+    "stem": "1000 - 365 = ?",
     "options": [
-      "41",
-      "42",
-      "43",
-      "40"
+      "645",
+      "625",
+      "735",
+      "635"
     ],
-    "answerIndex": 0,
-    "explanation": "16+25=41。",
+    "answerIndex": 3,
+    "explanation": "1000-365=635。",
     "difficulty": 3
   }
 ]

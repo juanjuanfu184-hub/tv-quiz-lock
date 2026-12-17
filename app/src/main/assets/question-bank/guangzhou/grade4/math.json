@@ -25,11 +25,11 @@
     "stem": "1344 + 178 = ?",
     "options": [
       "1422",
+      "1522",
       "1722",
-      "1622",
-      "1522"
+      "1622"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "1344加178等于1522。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "四位数加减与乘法",
     "stem": "7218 + 840 = ?",
     "options": [
-      "8058",
       "8258",
       "7958",
-      "8158"
+      "8158",
+      "8058"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "7218加840等于8058。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "四位数加减与乘法",
     "stem": "4700 + 103 = ?",
     "options": [
-      "5003",
       "4803",
+      "5003",
       "4903",
       "4703"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "4700加103等于4803。",
     "difficulty": 1
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "四位数加减与乘法",
     "stem": "2863 + 803 = ?",
     "options": [
-      "3666",
       "3566",
+      "3666",
       "3766",
       "3866"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "2863加803等于3666。",
     "difficulty": 1
   },
@@ -111,10 +111,10 @@
     "options": [
       "5199",
       "5499",
-      "5399",
-      "5299"
+      "5299",
+      "5399"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "5044加255等于5299。",
     "difficulty": 1
   },
@@ -126,12 +126,12 @@
     "knowledgePoint": "四位数加减与乘法",
     "stem": "7856 + 715 = ?",
     "options": [
-      "8571",
       "8471",
       "8671",
-      "8771"
+      "8771",
+      "8571"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "7856加715等于8571。",
     "difficulty": 1
   },
@@ -178,11 +178,11 @@
     "stem": "直角是多少度？",
     "options": [
       "45度",
-      "90度",
       "180度",
+      "90度",
       "360度"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "直角是90度。",
     "difficulty": 1
   },
@@ -195,11 +195,11 @@
     "stem": "条形统计图中，条形越长表示数量怎么样？",
     "options": [
       "越少",
-      "越多",
       "不变",
-      "无法判断"
+      "无法判断",
+      "越多"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "条形越长，数量越多。",
     "difficulty": 1
   },
@@ -229,11 +229,11 @@
     "stem": "70 × 4 = ?",
     "options": [
       "275",
+      "280",
       "285",
-      "290",
-      "280"
+      "290"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "70乘4等于280。",
     "difficulty": 2
   },
@@ -246,11 +246,11 @@
     "stem": "15 × 7 = ?",
     "options": [
       "100",
-      "105",
       "110",
+      "105",
       "115"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "15乘7等于105。",
     "difficulty": 2
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "四位数加减与乘法",
     "stem": "36 × 4 = ?",
     "options": [
-      "144",
       "154",
       "139",
-      "149"
+      "149",
+      "144"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "36乘4等于144。",
     "difficulty": 2
   },
@@ -297,11 +297,11 @@
     "stem": "82 × 7 = ?",
     "options": [
       "584",
-      "579",
       "574",
+      "579",
       "569"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "82乘7等于574。",
     "difficulty": 2
   },

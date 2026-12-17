@@ -41,12 +41,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "“春眠不觉晓”中的“春眠”指什么？",
     "options": [
-      "春天的睡眠",
       "夏天的睡眠",
       "秋天的睡眠",
+      "春天的睡眠",
       "冬天的睡眠"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“春眠”指春天的睡眠。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "词语搭配与近义词",
     "stem": "广州的“骑楼”指的是什么？",
     "options": [
-      "楼下可以走路的楼房",
       "高楼",
       "平房",
-      "地下室"
+      "地下室",
+      "楼下可以走路的楼房"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "骑楼是楼下留出人行道的楼房，岭南特色。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "词语搭配与近义词",
     "stem": "“一（ ）红花”填什么量词？",
     "options": [
-      "条",
       "朵",
+      "条",
       "只",
       "头"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“一朵红花”是正确搭配。",
     "difficulty": 2
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "拼音与多音字",
     "stem": "“珠江”的“珠”读？",
     "options": [
-      "zhū",
       "zhu",
+      "zhū",
       "zhú",
       "zhù"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "“珠”读 zhū。",
     "difficulty": 3
   },
@@ -127,11 +127,11 @@
     "stem": "“乐”在“音乐”中读？",
     "options": [
       "lè",
-      "yuè",
       "yào",
-      "lào"
+      "lào",
+      "yuè"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“音乐”的“乐”读 yuè。",
     "difficulty": 1
   },
@@ -161,11 +161,11 @@
     "stem": "“高兴”的近义词是？",
     "options": [
       "难过",
-      "伤心",
       "快乐",
+      "伤心",
       "生气"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "“高兴”的近义词是“快乐”。",
     "difficulty": 1
   },
@@ -196,10 +196,10 @@
     "options": [
       "白日依山尽",
       "黄河入海流",
-      "更上一层楼",
-      "处处闻啼鸟"
+      "处处闻啼鸟",
+      "更上一层楼"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "《登鹳雀楼》：欲穷千里目，更上一层楼。",
     "difficulty": 2
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "词语搭配与近义词",
     "stem": "“美丽”的近义词是？",
     "options": [
-      "丑陋",
       "漂亮",
+      "丑陋",
       "难看",
       "安静"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“美丽”的近义词是“漂亮”。",
     "difficulty": 1
   },
@@ -245,12 +245,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "孟浩然是哪个朝代的诗人？",
     "options": [
-      "唐朝",
       "宋朝",
       "明朝",
+      "唐朝",
       "清朝"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "孟浩然是唐代诗人。",
     "difficulty": 2
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "“春眠不觉晓”的下一句是？",
     "options": [
-      "处处闻啼鸟",
       "夜来风雨声",
       "花落知多少",
-      "白日依山尽"
+      "白日依山尽",
+      "处处闻啼鸟"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "《春晓》：春眠不觉晓，处处闻啼鸟。",
     "difficulty": 1
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "拼音与多音字",
     "stem": "“都”在“首都”中读？",
     "options": [
-      "dōu",
       "dū",
+      "dōu",
       "dú",
       "dù"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“首都”的“都”读 dū。",
     "difficulty": 3
   },
@@ -296,12 +296,12 @@
     "knowledgePoint": "拼音与多音字",
     "stem": "“长”在“长短”中读？",
     "options": [
-      "cháng",
       "zhǎng",
+      "cháng",
       "chàng",
       "zhang"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "“长短”的“长”读 cháng。",
     "difficulty": 1
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "“白日依山尽”的下一句是？",
     "options": [
-      "黄河入海流",
       "欲穷千里目",
       "更上一层楼",
+      "黄河入海流",
       "春眠不觉晓"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "《登鹳雀楼》：白日依山尽，黄河入海流。",
     "difficulty": 1
   },
@@ -331,11 +331,11 @@
     "stem": "“大”的反义词是？",
     "options": [
       "多",
-      "小",
       "高",
-      "长"
+      "长",
+      "小"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“大”的反义词是“小”。",
     "difficulty": 1
   }

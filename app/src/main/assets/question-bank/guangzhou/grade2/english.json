@@ -7,12 +7,12 @@
     "knowledgePoint": "星期与天气",
     "stem": "“今天天气晴朗”用英语怎么说？",
     "options": [
-      "It is rainy today.",
       "It is sunny today.",
+      "It is rainy today.",
       "It is snowy today.",
       "It is cloudy today."
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "晴朗是 sunny。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "星期与天气",
     "stem": "“广州今天很热”用英语怎么说？",
     "options": [
-      "It is hot in Guangzhou today.",
       "It is cold in Guangzhou today.",
       "It is warm in Guangzhou today.",
+      "It is hot in Guangzhou today.",
       "It is cool in Guangzhou today."
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "今天很热：It is hot today.。",
     "difficulty": 1
   },
@@ -59,11 +59,11 @@
     "stem": "下雨天用英语怎么说？",
     "options": [
       "sunny",
-      "rainy",
       "windy",
-      "cloudy"
+      "cloudy",
+      "rainy"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "下雨是 rainy。",
     "difficulty": 1
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "动物与食物单词",
     "stem": "广州的特色小吃“肠粉”的英文常怎么说？",
     "options": [
-      "rice noodle roll",
       "apple pie",
+      "rice noodle roll",
       "banana cake",
       "rice cake"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "肠粉常译为 rice noodle roll。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "星期天用英语怎么说？",
     "options": [
       "Saturday",
-      "Sunday",
       "Monday",
+      "Sunday",
       "Friday"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "星期天是 Sunday。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "广州有 11 个区，11 用英语怎么说？",
     "options": [
       "ten",
-      "eleven",
       "twelve",
-      "thirteen"
+      "thirteen",
+      "eleven"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "11 是 eleven。",
     "difficulty": 1
   },
@@ -161,11 +161,11 @@
     "stem": "“鱼”的英文是？",
     "options": [
       "bird",
-      "cat",
       "fish",
+      "cat",
       "dog"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "鱼是 fish。",
     "difficulty": 1
   },
@@ -175,15 +175,15 @@
     "grade": 2,
     "subject": "english",
     "knowledgePoint": "数字11-20",
-    "stem": "11 + 2 = ?",
+    "stem": "“十三”用英语怎么说？",
     "options": [
-      "12",
-      "13",
-      "14",
-      "15"
+      "twelve",
+      "fourteen",
+      "thirteen",
+      "fifteen"
     ],
-    "answerIndex": 1,
-    "explanation": "11+2=13。",
+    "answerIndex": 2,
+    "explanation": "thirteen 是十三。",
     "difficulty": 1
   },
   {
@@ -194,12 +194,12 @@
     "knowledgePoint": "句型 This is / I like",
     "stem": "“这是广州塔”用英语怎么说？",
     "options": [
-      "This is Canton Tower.",
       "That is Canton Tower.",
       "This is Guangzhou.",
-      "This is the Pearl River."
+      "This is the Pearl River.",
+      "This is Canton Tower."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "这是广州塔：This is Canton Tower.。",
     "difficulty": 1
   },
@@ -228,12 +228,12 @@
     "knowledgePoint": "动物与食物单词",
     "stem": "“木棉花”是广州的市花，英文怎么说？",
     "options": [
-      "kapok flower",
       "rose",
+      "kapok flower",
       "lotus",
       "peony"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "木棉花是 kapok flower。",
     "difficulty": 2
   },
@@ -247,10 +247,10 @@
     "options": [
       "12",
       "15",
-      "18",
-      "20"
+      "20",
+      "18"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "twenty 是 20。",
     "difficulty": 2
   },
@@ -264,10 +264,10 @@
     "options": [
       "10",
       "11",
-      "12",
-      "20"
+      "20",
+      "12"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "twelve 是 12。",
     "difficulty": 2
   },
@@ -314,11 +314,11 @@
     "stem": "“苹果”的英文是？",
     "options": [
       "banana",
-      "apple",
       "orange",
+      "apple",
       "pear"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "苹果是 apple。",
     "difficulty": 3
   },
@@ -332,10 +332,10 @@
     "options": [
       "dog",
       "cat",
-      "cow",
-      "bird"
+      "bird",
+      "cow"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "牛叫 moo。",
     "difficulty": 3
   }

@@ -7,12 +7,12 @@
     "knowledgePoint": "比较级与最高级",
     "stem": "This book is ___ than that one.",
     "options": [
-      "big",
       "bigger",
+      "big",
       "biggest",
       "bigly"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "比较级用 bigger。",
     "difficulty": 1
   },
@@ -42,11 +42,11 @@
     "stem": "在广州坐地铁用英语怎么说？",
     "options": [
       "by bus",
-      "by subway",
       "by bike",
+      "by subway",
       "by train"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "坐地铁是 by subway。",
     "difficulty": 1
   },
@@ -59,11 +59,11 @@
     "stem": "How many ___ are there in the classroom?",
     "options": [
       "water",
-      "students",
       "milk",
-      "rice"
+      "rice",
+      "students"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "How many 后接可数名词 students。",
     "difficulty": 2
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "现在进行时",
     "stem": "I am ___ now.",
     "options": [
-      "read",
       "reading",
+      "read",
       "reads",
       "readed"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "现在进行时用 be + 动词-ing：reading。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "“多少钱”用英语怎么说？",
     "options": [
       "How many",
-      "How much",
       "How old",
-      "How big"
+      "How big",
+      "How much"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "多少钱用 How much。",
     "difficulty": 2
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "比较级与最高级",
     "stem": "Tom is taller than Jim. Jim is ___ than Tom.",
     "options": [
-      "taller",
       "shorter",
+      "taller",
       "tallest",
       "shortest"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "Tom 比 Jim 高，Jim 比 Tom 矮：shorter。",
     "difficulty": 3
   },
@@ -161,11 +161,11 @@
     "stem": "He is the ___ boy in our class.",
     "options": [
       "tall",
-      "taller",
       "tallest",
+      "taller",
       "tallly"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "最高级用 tallest。",
     "difficulty": 1
   },
@@ -195,11 +195,11 @@
     "stem": "“这本书多少钱？”用英语怎么说？",
     "options": [
       "How many is this book?",
-      "How much is this book?",
       "How old is this book?",
-      "How big is this book?"
+      "How big is this book?",
+      "How much is this book?"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "价格用 How much。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "比较级与最高级",
     "stem": "This is the ___ river in China.",
     "options": [
+      "longest",
       "long",
       "longer",
-      "longest",
       "longly"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "最高级用 longest。",
     "difficulty": 2
   },
@@ -229,11 +229,11 @@
     "stem": "They are ___ football now.",
     "options": [
       "play",
-      "plays",
       "playing",
+      "plays",
       "played"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "现在进行时用 playing。",
     "difficulty": 2
   },
@@ -246,11 +246,11 @@
     "stem": "Canton Tower is ___ than most buildings in Guangzhou.",
     "options": [
       "tall",
-      "taller",
       "tallest",
+      "taller",
       "tallly"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "比较级用 taller。",
     "difficulty": 1
   },
@@ -264,10 +264,10 @@
     "options": [
       "eat",
       "eats",
-      "eating",
-      "ate"
+      "ate",
+      "eating"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "现在进行时用 eating。",
     "difficulty": 2
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "句型 How many / How much",
     "stem": "“你有多少本书？”用英语怎么说？",
     "options": [
-      "How much books do you have?",
       "How many books do you have?",
+      "How much books do you have?",
       "How old are you?",
       "How are you?"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "可数名词用 How many。",
     "difficulty": 1
   },
@@ -296,12 +296,12 @@
     "knowledgePoint": "句型 How many / How much",
     "stem": "“广州有多少个区？”用英语怎么说？",
     "options": [
-      "How many districts are there in Guangzhou?",
       "How much districts are there in Guangzhou?",
+      "How many districts are there in Guangzhou?",
       "How old is Guangzhou?",
       "How big is Guangzhou?"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "多少个区用 How many。",
     "difficulty": 1
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "交通与购物用语",
     "stem": "“点心”的英文常怎么说？",
     "options": [
-      "dim sum",
       "rice",
       "noodles",
+      "dim sum",
       "bread"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "点心常译为 dim sum。",
     "difficulty": 3
   },
@@ -332,10 +332,10 @@
     "options": [
       "bus",
       "car",
-      "train",
-      "bike"
+      "bike",
+      "train"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "火车是 train。",
     "difficulty": 1
   }

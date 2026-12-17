@@ -7,12 +7,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "9 + 2 = ?",
     "options": [
+      "11",
       "13",
       "12",
-      "10",
-      "11"
+      "10"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "9加2等于11。",
     "difficulty": 1
   },
@@ -25,11 +25,11 @@
     "stem": "4 + 5 = ?",
     "options": [
       "11",
+      "9",
       "8",
-      "10",
-      "9"
+      "10"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "4加5等于9。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "4 + 10 = ?",
     "options": [
-      "14",
       "13",
       "16",
+      "14",
       "15"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "4加10等于14。",
     "difficulty": 1
   },
@@ -60,10 +60,10 @@
     "options": [
       "19",
       "18",
-      "17",
-      "16"
+      "16",
+      "17"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "10加7等于17。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "9 + 1 = ?",
     "options": [
-      "11",
       "10",
+      "11",
       "12",
       "9"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "9加1等于10。",
     "difficulty": 1
   },
@@ -111,10 +111,10 @@
     "options": [
       "16",
       "19",
-      "18",
-      "17"
+      "17",
+      "18"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "9加8等于17。",
     "difficulty": 1
   },
@@ -128,10 +128,10 @@
     "options": [
       "13",
       "11",
-      "12",
-      "14"
+      "14",
+      "12"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "7加5等于12。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "5 + 4 = ?",
     "options": [
+      "9",
       "11",
       "8",
-      "10",
-      "9"
+      "10"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "5加4等于9。",
     "difficulty": 1
   },
@@ -161,11 +161,11 @@
     "stem": "6 + 7 = ?",
     "options": [
       "12",
+      "13",
       "15",
-      "14",
-      "13"
+      "14"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "6加7等于13。",
     "difficulty": 1
   },
@@ -178,11 +178,11 @@
     "stem": "哪个图形有3条边？",
     "options": [
       "圆形",
-      "三角形",
       "正方形",
+      "三角形",
       "长方形"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "三角形有3条边。",
     "difficulty": 1
   },
@@ -196,10 +196,10 @@
     "options": [
       "10个",
       "11个",
-      "12个",
-      "13个"
+      "13个",
+      "12个"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "钟面上有12个数字。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "9 - 7 = ?",
     "options": [
+      "2",
       "1",
       "4",
-      "3",
-      "2"
+      "3"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "9减7等于2。",
     "difficulty": 2
   },
@@ -247,10 +247,10 @@
     "options": [
       "9",
       "12",
-      "11",
-      "10"
+      "10",
+      "11"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "19减9等于10。",
     "difficulty": 2
   },
@@ -264,10 +264,10 @@
     "options": [
       "3",
       "4",
-      "2",
-      "1"
+      "1",
+      "2"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "5减3等于2。",
     "difficulty": 2
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "10 - 5 = ?",
     "options": [
+      "5",
       "7",
       "6",
-      "4",
-      "5"
+      "4"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "10减5等于5。",
     "difficulty": 2
   },
@@ -296,12 +296,12 @@
     "knowledgePoint": "20以内加减法",
     "stem": "小明有8个苹果，又买了9个，一共有多少个？",
     "options": [
-      "17",
       "19",
+      "17",
       "18",
       "16"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "8+9=17，一共17个。",
     "difficulty": 2
   },
@@ -315,10 +315,10 @@
     "options": [
       "13",
       "14",
-      "11",
-      "12"
+      "12",
+      "11"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "7+5=12，一共12个。",
     "difficulty": 3
   },

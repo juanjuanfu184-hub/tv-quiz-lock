@@ -7,12 +7,12 @@
     "knowledgePoint": "近义词与反义词",
     "stem": "“快乐”的反义词是？",
     "options": [
+      "悲伤",
       "高兴",
       "开心",
-      "悲伤",
       "愉快"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "“快乐”的反义词是“悲伤”。",
     "difficulty": 1
   },
@@ -42,11 +42,11 @@
     "stem": "“仔细”的近义词是？",
     "options": [
       "马虎",
-      "认真",
       "粗心",
+      "认真",
       "大意"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“仔细”的近义词是“认真”。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "近义词与反义词",
     "stem": "“弯曲”的反义词是？",
     "options": [
-      "笔直",
       "弯弯",
       "曲折",
-      "弯曲"
+      "弯腰",
+      "笔直"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“弯曲”的反义词是“笔直”。",
     "difficulty": 2
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "阅读理解与写作常识",
     "stem": "北京的“颐和园”是什么地方？",
     "options": [
-      "皇家园林",
       "学校",
+      "皇家园林",
       "市场",
       "车站"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "颐和园是皇家园林。",
     "difficulty": 1
   },
@@ -109,12 +109,12 @@
     "knowledgePoint": "阅读理解与写作常识",
     "stem": "比喻句中，“弯弯的月亮像小船”把月亮比作什么？",
     "options": [
-      "小船",
       "星星",
       "太阳",
+      "小船",
       "云朵"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "把月亮比作小船。",
     "difficulty": 1
   },
@@ -123,15 +123,15 @@
     "city": "beijing",
     "grade": 3,
     "subject": "chinese",
-    "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
-    "stem": "北京版课文里常读的《咏柳》的作者是？",
+    "knowledgePoint": "古诗《咏柳》",
+    "stem": "《咏柳》的作者是？",
     "options": [
       "李白",
-      "贺知章",
       "杜甫",
-      "白居易"
+      "白居易",
+      "贺知章"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "《咏柳》是贺知章的诗。",
     "difficulty": 1
   },
@@ -177,12 +177,12 @@
     "knowledgePoint": "多音字与形近字",
     "stem": "“尽”在“尽力”中读？",
     "options": [
-      "jìn",
       "jǐn",
       "jīng",
+      "jìn",
       "jìng"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“尽力”的“尽”读 jìn。",
     "difficulty": 2
   },
@@ -195,11 +195,11 @@
     "stem": "“雄伟”的近义词是？",
     "options": [
       "矮小",
-      "壮观",
       "平凡",
-      "普通"
+      "普通",
+      "壮观"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“雄伟”的近义词是“壮观”。",
     "difficulty": 1
   },
@@ -245,12 +245,12 @@
     "knowledgePoint": "多音字与形近字",
     "stem": "“首都”的“首”是什么意思？",
     "options": [
-      "头、第一",
       "手",
       "脚",
+      "头、第一",
       "尾巴"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“首”有头、第一的意思。",
     "difficulty": 1
   },
@@ -263,11 +263,11 @@
     "stem": "“行”在“银行”中读？",
     "options": [
       "xíng",
-      "háng",
       "xìng",
-      "hàng"
+      "hàng",
+      "háng"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“银行”的“行”读 háng。",
     "difficulty": 2
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
     "stem": "“飞流直下三千尺”的下一句是？",
     "options": [
-      "疑是银河落九天",
       "黄河入海流",
       "更上一层楼",
+      "疑是银河落九天",
       "处处闻啼鸟"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "《望庐山瀑布》：飞流直下三千尺，疑是银河落九天。",
     "difficulty": 1
   },
@@ -330,12 +330,12 @@
     "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
     "stem": "“萧萧梧叶送寒声”出自哪首诗？",
     "options": [
-      "《夜书所见》",
       "《望庐山瀑布》",
       "《春晓》",
-      "《静夜思》"
+      "《静夜思》",
+      "《夜书所见》"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“萧萧梧叶送寒声”出自《夜书所见》。",
     "difficulty": 2
   }

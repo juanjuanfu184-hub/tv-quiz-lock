@@ -25,11 +25,11 @@
     "stem": "5.5 × 2 = ?",
     "options": [
       "13",
-      "12",
       "11",
+      "12",
       "10"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "5.5×2=11。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "小数乘除法",
     "stem": "6.5 × 8 = ?",
     "options": [
-      "52",
       "54",
       "53",
+      "52",
       "51"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "6.5×8=52。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "小数乘除法",
     "stem": "7.5 × 3 = ?",
     "options": [
-      "22.5",
       "21.5",
       "24.5",
-      "23.5"
+      "23.5",
+      "22.5"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "7.5×3=22.5。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "小数乘除法",
     "stem": "4.5 × 5 = ?",
     "options": [
+      "22.5",
       "24.5",
       "21.5",
-      "22.5",
       "23.5"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "4.5×5=22.5。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "3.5 × 7 = ?",
     "options": [
       "25.5",
-      "24.5",
       "23.5",
+      "24.5",
       "26.5"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "3.5×7=24.5。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "9.5 × 8 = ?",
     "options": [
       "77",
-      "76",
       "78",
-      "75"
+      "75",
+      "76"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "9.5×8=76。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "小数乘除法",
     "stem": "6.5 × 9 = ?",
     "options": [
+      "58.5",
       "59.5",
       "57.5",
-      "58.5",
       "60.5"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "6.5×9=58.5。",
     "difficulty": 1
   },
@@ -160,12 +160,12 @@
     "knowledgePoint": "小数乘除法",
     "stem": "9.5 × 3 = ?",
     "options": [
-      "28.5",
       "27.5",
+      "28.5",
       "30.5",
       "29.5"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "9.5×3=28.5。",
     "difficulty": 1
   },
@@ -195,11 +195,11 @@
     "stem": "3/5 - 1/5 = ?",
     "options": [
       "1/5",
-      "2/5",
       "4/5",
-      "1/2"
+      "1/2",
+      "2/5"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "同分母分数相减，分母不变，分子相减，3-1=2，是2/5。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "多边形面积",
     "stem": "长方形的长是12厘米，宽是5厘米，面积是多少平方厘米？",
     "options": [
-      "57",
       "60",
+      "57",
       "66",
       "63"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "长方形面积=长×宽，12×5=60平方厘米。",
     "difficulty": 2
   },
@@ -229,11 +229,11 @@
     "stem": "长方形的长是10厘米，宽是3厘米，面积是多少平方厘米？",
     "options": [
       "33",
+      "30",
       "36",
-      "27",
-      "30"
+      "27"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "长方形面积=长×宽，10×3=30平方厘米。",
     "difficulty": 2
   },
@@ -263,11 +263,11 @@
     "stem": "长方形的长是8厘米，宽是11厘米，面积是多少平方厘米？",
     "options": [
       "94",
-      "88",
       "85",
-      "91"
+      "91",
+      "88"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "长方形面积=长×宽，8×11=88平方厘米。",
     "difficulty": 2
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "多边形面积",
     "stem": "长方形的长是4厘米，宽是10厘米，面积是多少平方厘米？",
     "options": [
+      "40",
       "46",
       "37",
-      "43",
-      "40"
+      "43"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "长方形面积=长×宽，4×10=40平方厘米。",
     "difficulty": 2
   },
@@ -297,11 +297,11 @@
     "stem": "正方体的棱长是4厘米，它的体积是多少立方厘米？",
     "options": [
       "59",
-      "74",
       "64",
+      "74",
       "69"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "正方体体积=棱长³，4³=64立方厘米。",
     "difficulty": 2
   },
@@ -315,10 +315,10 @@
     "options": [
       "120",
       "135",
-      "130",
-      "125"
+      "125",
+      "130"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "正方体体积=棱长³，5³=125立方厘米。",
     "difficulty": 3
   },
@@ -327,16 +327,16 @@
     "city": "guangzhou",
     "grade": 5,
     "subject": "math",
-    "knowledgePoint": "四位数加减与乘法",
-    "stem": "44 + 50 = ?",
+    "knowledgePoint": "小数乘法",
+    "stem": "3.6 × 2.5 = ?",
     "options": [
-      "95",
-      "93",
-      "96",
-      "94"
+      "8.0",
+      "9.6",
+      "7.5",
+      "9.0"
     ],
     "answerIndex": 3,
-    "explanation": "44+50=94。",
+    "explanation": "3.6×2.5=9.0。",
     "difficulty": 3
   }
 ]

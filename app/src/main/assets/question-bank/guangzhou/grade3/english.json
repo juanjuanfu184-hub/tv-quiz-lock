@@ -7,12 +7,12 @@
     "knowledgePoint": "职业与场所单词",
     "stem": "“学校”的英文是？",
     "options": [
-      "hospital",
       "school",
+      "hospital",
       "park",
       "shop"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "学校是 school。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "月份与季节",
     "stem": "广州的冬天天气怎么样？",
     "options": [
-      "It is warm in winter in Guangzhou.",
       "It is cold in winter in Guangzhou.",
       "It is snowy in winter in Guangzhou.",
-      "It is freezing in winter in Guangzhou."
+      "It is freezing in winter in Guangzhou.",
+      "It is warm in winter in Guangzhou."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "广州冬天温暖。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "一般现在时",
     "stem": "She ___ apples.",
     "options": [
-      "like",
       "likes",
+      "like",
       "liking",
       "liked"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "she 作主语，like 加 s：likes。",
     "difficulty": 1
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "句型 What is this? / Where is",
     "stem": "“这是什么？”用英语怎么说？",
     "options": [
-      "What is this?",
       "Where is this?",
+      "What is this?",
       "Who is this?",
       "How is this?"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "这是什么：What is this?。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "“我的书在哪里？”用英语怎么说？",
     "options": [
       "What is my book?",
-      "Where is my book?",
       "Who is my book?",
+      "Where is my book?",
       "How is my book?"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "我的书在哪里：Where is my book?。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "He ___ to school every day.",
     "options": [
       "go",
-      "goes",
       "going",
-      "went"
+      "went",
+      "goes"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "he 作主语，一般现在时动词加 s：goes。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "职业与场所单词",
     "stem": "“公园”的英文是？",
     "options": [
-      "school",
       "park",
+      "school",
       "shop",
       "hospital"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "公园是 park。",
     "difficulty": 2
   },
@@ -178,11 +178,11 @@
     "stem": "They ___ football on Sunday.",
     "options": [
       "plays",
-      "play",
       "playing",
+      "play",
       "played"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "they 作主语，动词用原形 play。",
     "difficulty": 2
   },
@@ -196,10 +196,10 @@
     "options": [
       "teacher",
       "doctor",
-      "cook",
-      "farmer"
+      "farmer",
+      "cook"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "厨师是 cook。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "月份与季节",
     "stem": "“六月”的英文是？",
     "options": [
-      "May",
       "June",
+      "May",
       "July",
       "August"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "六月是 June。",
     "difficulty": 3
   },
@@ -229,11 +229,11 @@
     "stem": "一年有几个月？",
     "options": [
       "10",
-      "11",
       "12",
+      "11",
       "13"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "一年有 12 个月。",
     "difficulty": 2
   },
@@ -246,11 +246,11 @@
     "stem": "“医生”的英文是？",
     "options": [
       "teacher",
-      "doctor",
       "farmer",
+      "doctor",
       "driver"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "医生是 doctor。",
     "difficulty": 1
   },
@@ -264,10 +264,10 @@
     "options": [
       "November",
       "October",
-      "December",
-      "September"
+      "September",
+      "December"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "十二月是 December。",
     "difficulty": 3
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "月份与季节",
     "stem": "“春天”的英文是？",
     "options": [
+      "spring",
       "summer",
       "autumn",
-      "winter",
-      "spring"
+      "winter"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "春天是 spring。",
     "difficulty": 1
   },
@@ -331,11 +331,11 @@
     "stem": "They ___ morning tea every Sunday.",
     "options": [
       "has",
-      "have",
       "having",
-      "had"
+      "had",
+      "have"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "they 作主语，用 have。",
     "difficulty": 2
   }

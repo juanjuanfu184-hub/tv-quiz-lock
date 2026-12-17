@@ -25,11 +25,11 @@
     "stem": "What number is “three”?",
     "options": [
       "1",
-      "2",
       "3",
+      "2",
       "4"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "three 是 3。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "颜色与数字1-10",
     "stem": "广州塔“小蛮腰”晚上常亮什么颜色的灯？",
     "options": [
-      "colourful lights",
       "only white lights",
       "only black lights",
+      "colourful lights",
       "no lights"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "广州塔晚上常亮彩色灯光。",
     "difficulty": 2
   },
@@ -59,11 +59,11 @@
     "stem": "“鼻子”的英文是？",
     "options": [
       "mouth",
-      "nose",
       "eye",
-      "ear"
+      "ear",
+      "nose"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "鼻子是 nose。",
     "difficulty": 3
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "身体部位与家庭成员",
     "stem": "What is this? (手)",
     "options": [
-      "foot",
       "hand",
+      "foot",
       "head",
       "leg"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "手是 hand。",
     "difficulty": 1
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "日常问候",
     "stem": "“你好，广州欢迎你”用英语怎么说？",
     "options": [
-      "Hello, welcome to Guangzhou.",
       "Goodbye, Guangzhou.",
+      "Hello, welcome to Guangzhou.",
       "Thank you, Guangzhou.",
       "Sorry, Guangzhou."
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "欢迎来广州：welcome to Guangzhou。",
     "difficulty": 1
   },
@@ -109,12 +109,12 @@
     "knowledgePoint": "身体部位与家庭成员",
     "stem": "“早茶”的英文常怎么说？",
     "options": [
-      "morning tea",
       "afternoon tea",
       "evening tea",
+      "morning tea",
       "night tea"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "早茶常译为 morning tea。",
     "difficulty": 3
   },
@@ -126,12 +126,12 @@
     "knowledgePoint": "身体部位与家庭成员",
     "stem": "What is this? (眼睛)",
     "options": [
-      "eye",
       "ear",
       "nose",
-      "mouth"
+      "mouth",
+      "eye"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "眼睛是 eye。",
     "difficulty": 1
   },
@@ -196,10 +196,10 @@
     "options": [
       "Sorry.",
       "Hello.",
-      "Thank you.",
-      "Goodbye."
+      "Goodbye.",
+      "Thank you."
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "谢谢是 Thank you.。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "日常问候",
     "stem": "“再见”的英文是？",
     "options": [
+      "Goodbye.",
       "Hello.",
       "Good morning.",
-      "Goodbye.",
       "Thank you."
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "再见是 Goodbye.。",
     "difficulty": 2
   },
@@ -228,12 +228,12 @@
     "knowledgePoint": "身体部位与家庭成员",
     "stem": "“珠江”的英文是？",
     "options": [
-      "the Pearl River",
       "the Yellow River",
+      "the Pearl River",
       "the Yangtze River",
       "the Pearl Lake"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "珠江是 the Pearl River。",
     "difficulty": 1
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "日常问候",
     "stem": "别人说 “How are you?” 你可以回答？",
     "options": [
-      "I am fine, thank you.",
       "Goodbye.",
       "Thank you.",
-      "Sorry."
+      "Sorry.",
+      "I am fine, thank you."
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "可以回答 I am fine, thank you.。",
     "difficulty": 2
   },
@@ -314,11 +314,11 @@
     "stem": "Which letter is the first letter of “Guangzhou”?",
     "options": [
       "F",
-      "G",
       "H",
+      "G",
       "I"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Guangzhou 的首字母是 G。",
     "difficulty": 1
   },
@@ -331,11 +331,11 @@
     "stem": "“耳朵”的英文是？",
     "options": [
       "eye",
-      "ear",
       "nose",
-      "mouth"
+      "mouth",
+      "ear"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "耳朵是 ear。",
     "difficulty": 2
   }

@@ -24,12 +24,12 @@
     "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
     "stem": "“飞流直下三千尺”的下一句是？",
     "options": [
-      "疑是银河落九天",
       "黄河入海流",
+      "疑是银河落九天",
       "更上一层楼",
       "处处闻啼鸟"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "《望庐山瀑布》：飞流直下三千尺，疑是银河落九天。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "近义词与反义词",
     "stem": "“著名”的近义词是？",
     "options": [
-      "出名",
       "无名",
       "平凡",
+      "出名",
       "普通"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“著名”的近义词是“出名”。",
     "difficulty": 3
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "多音字与形近字",
     "stem": "“羊城”的“羊”和下面哪个字是形近字？",
     "options": [
-      "洋",
-      "羊",
       "美",
-      "善"
+      "善",
+      "差",
+      "洋"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“羊”和“洋”字形相近。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "近义词与反义词",
     "stem": "“快乐”的反义词是？",
     "options": [
+      "悲伤",
       "高兴",
       "开心",
-      "悲伤",
       "愉快"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "“快乐”的反义词是“悲伤”。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "“仔细”的近义词是？",
     "options": [
       "马虎",
-      "认真",
       "粗心",
+      "认真",
       "大意"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“仔细”的近义词是“认真”。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "《望庐山瀑布》的作者是？",
     "options": [
       "杜甫",
-      "李白",
       "白居易",
-      "苏轼"
+      "苏轼",
+      "李白"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "《望庐山瀑布》是李白的诗。",
     "difficulty": 1
   },
@@ -143,13 +143,13 @@
     "knowledgePoint": "古诗《望庐山瀑布》《夜书所见》",
     "stem": "《夜书所见》中“夜书”是什么意思？",
     "options": [
-      "夜里读书",
       "夜里写字",
+      "夜里读书",
       "夜里睡觉",
       "夜里看月亮"
     ],
     "answerIndex": 0,
-    "explanation": "“夜书”指夜里读书、写诗。",
+    "explanation": "“夜书”指夜里写下所见所感。",
     "difficulty": 1
   },
   {
@@ -158,15 +158,15 @@
     "grade": 3,
     "subject": "chinese",
     "knowledgePoint": "近义词与反义词",
-    "stem": "“美丽”的近义词是？",
+    "stem": "“高兴”的近义词是？",
     "options": [
-      "丑陋",
-      "漂亮",
-      "难看",
+      "难过",
+      "快乐",
+      "生气",
       "安静"
     ],
     "answerIndex": 1,
-    "explanation": "“美丽”的近义词是“漂亮”。",
+    "explanation": "“高兴”的近义词是“快乐”。",
     "difficulty": 1
   },
   {
@@ -178,11 +178,11 @@
     "stem": "“兴”在“高兴”中读？",
     "options": [
       "xīng",
-      "xìng",
       "xíng",
+      "xìng",
       "xiǎng"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“高兴”的“兴”读 xìng。",
     "difficulty": 1
   },
@@ -194,12 +194,12 @@
     "knowledgePoint": "阅读理解与写作常识",
     "stem": "广州的“小蛮腰”指的是什么？",
     "options": [
-      "广州塔",
       "白云山",
       "珠江",
-      "陈家祠"
+      "陈家祠",
+      "广州塔"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "“小蛮腰”是广州塔的别称。",
     "difficulty": 1
   },
@@ -228,12 +228,12 @@
     "knowledgePoint": "阅读理解与写作常识",
     "stem": "比喻句中，“弯弯的月亮像小船”把月亮比作什么？",
     "options": [
-      "小船",
       "星星",
+      "小船",
       "太阳",
       "云朵"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "把月亮比作小船。",
     "difficulty": 1
   },
@@ -245,12 +245,12 @@
     "knowledgePoint": "多音字与形近字",
     "stem": "“尽”在“尽力”中读？",
     "options": [
-      "jìn",
       "jǐn",
       "jīng",
+      "jìn",
       "jìng"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“尽力”的“尽”读 jìn。",
     "difficulty": 2
   },
@@ -262,12 +262,12 @@
     "knowledgePoint": "阅读理解与写作常识",
     "stem": "写一件事，一般要写清楚什么？",
     "options": [
-      "时间、地点、人物、事情",
       "只写时间",
       "只写地点",
-      "只写人物"
+      "只写人物",
+      "时间、地点、人物、事情"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "记事要写清时间、地点、人物和事情经过。",
     "difficulty": 1
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "近义词与反义词",
     "stem": "“弯曲”的反义词是？",
     "options": [
-      "笔直",
       "弯弯",
       "曲折",
-      "弯曲"
+      "笔直",
+      "弯腰"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“弯曲”的反义词是“笔直”。",
     "difficulty": 2
   },
@@ -331,11 +331,11 @@
     "stem": "“炎热”的反义词是？",
     "options": [
       "温暖",
-      "寒冷",
       "凉爽",
-      "燥热"
+      "燥热",
+      "寒冷"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“炎热”的反义词是“寒冷”。",
     "difficulty": 2
   }

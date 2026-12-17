@@ -25,11 +25,11 @@
     "stem": "I ___ visit Canton Tower tomorrow.",
     "options": [
       "am",
-      "is",
       "will",
+      "is",
       "was"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "明天用将来时 will。",
     "difficulty": 1
   },
@@ -41,12 +41,12 @@
     "knowledgePoint": "句型 If / Because",
     "stem": "If you come to Guangzhou, you ___ try morning tea.",
     "options": [
-      "will",
       "was",
       "were",
+      "will",
       "are"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "条件句主句用将来时 will。",
     "difficulty": 2
   },
@@ -60,10 +60,10 @@
     "options": [
       "mooncakes",
       "dumplings",
-      "zongzi",
-      "noodles"
+      "noodles",
+      "zongzi"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "端午节吃粽子 zongzi。",
     "difficulty": 3
   },
@@ -126,12 +126,12 @@
     "knowledgePoint": "阅读理解短文",
     "stem": "“白云山”的英文是？",
     "options": [
-      "Baiyun Mountain",
       "the Great Wall",
       "the Forbidden City",
-      "the Summer Palace"
+      "the Summer Palace",
+      "Baiyun Mountain"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "白云山是 Baiyun Mountain。",
     "difficulty": 3
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "将来时与情态动词",
     "stem": "“明天会下雨”用英语怎么说？",
     "options": [
-      "It rains tomorrow.",
       "It will rain tomorrow.",
+      "It rains tomorrow.",
       "It rained tomorrow.",
       "It is rain tomorrow."
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "明天用将来时 will rain。",
     "difficulty": 1
   },
@@ -161,11 +161,11 @@
     "stem": "I like Guangzhou ___ it is warm in winter.",
     "options": [
       "but",
-      "so",
       "because",
+      "so",
       "if"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "因为冬天温暖：because。",
     "difficulty": 1
   },
@@ -178,11 +178,11 @@
     "stem": "“因为下雨，所以我们待在家里”中“因为”对应哪个英文词？",
     "options": [
       "so",
-      "because",
       "but",
+      "because",
       "if"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "因为是 because。",
     "difficulty": 1
   },
@@ -195,11 +195,11 @@
     "stem": "“春节”的英文是？",
     "options": [
       "Mid-Autumn Festival",
-      "Spring Festival",
       "Dragon Boat Festival",
-      "Christmas"
+      "Christmas",
+      "Spring Festival"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "春节是 Spring Festival。",
     "difficulty": 1
   },
@@ -243,15 +243,15 @@
     "grade": 6,
     "subject": "english",
     "knowledgePoint": "句型 If / Because",
-    "stem": "I am happy ___ I pass the exam.",
+    "stem": "I am happy ___ I passed the exam yesterday.",
     "options": [
-      "because",
       "if",
       "but",
+      "because",
       "so"
     ],
-    "answerIndex": 0,
-    "explanation": "因为用 because。",
+    "answerIndex": 2,
+    "explanation": "已经通过考试是高兴的原因，用 because。",
     "difficulty": 1
   },
   {
@@ -264,10 +264,10 @@
     "options": [
       "am",
       "is",
-      "will",
-      "was"
+      "was",
+      "will"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "明天用将来时 will。",
     "difficulty": 1
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "文化与节日话题",
     "stem": "“圣诞节”的英文是？",
     "options": [
-      "Spring Festival",
       "Christmas",
+      "Spring Festival",
       "Mid-Autumn Festival",
       "Dragon Boat Festival"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "圣诞节是 Christmas。",
     "difficulty": 2
   },
@@ -296,12 +296,12 @@
     "knowledgePoint": "阅读理解短文",
     "stem": "Guangzhou is in Guangdong. It is in the south of China. Guangzhou is in the ___ of China.",
     "options": [
-      "south",
       "north",
+      "south",
       "east",
       "west"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "广州在中国南方。",
     "difficulty": 1
   },
@@ -311,15 +311,15 @@
     "grade": 6,
     "subject": "english",
     "knowledgePoint": "将来时与情态动词",
-    "stem": "You ___ finish your homework first.",
+    "stem": "老师说“你必须先完成作业”：You ___ finish your homework first.",
     "options": [
-      "must",
       "may",
       "can",
+      "must",
       "will"
     ],
-    "answerIndex": 0,
-    "explanation": "必须先完成作业：must。",
+    "answerIndex": 2,
+    "explanation": "“必须”用 must。",
     "difficulty": 1
   },
   {
@@ -331,11 +331,11 @@
     "stem": "“他每天早上七点起床”中“每天”用英语怎么说？",
     "options": [
       "yesterday",
-      "every day",
       "tomorrow",
-      "last week"
+      "last week",
+      "every day"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "每天是 every day。",
     "difficulty": 2
   }

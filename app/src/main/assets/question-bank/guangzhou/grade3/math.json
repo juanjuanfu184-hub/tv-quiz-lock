@@ -7,12 +7,12 @@
     "knowledgePoint": "三位数加减法",
     "stem": "701 + 96 = ?",
     "options": [
-      "817",
       "797",
+      "817",
       "807",
       "787"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "701加96等于797。",
     "difficulty": 1
   },
@@ -25,11 +25,11 @@
     "stem": "708 + 97 = ?",
     "options": [
       "825",
-      "795",
       "805",
+      "795",
       "815"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "708加97等于805。",
     "difficulty": 1
   },
@@ -58,12 +58,12 @@
     "knowledgePoint": "三位数加减法",
     "stem": "245 + 76 = ?",
     "options": [
-      "321",
       "341",
       "311",
-      "331"
+      "331",
+      "321"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "245加76等于321。",
     "difficulty": 1
   },
@@ -92,12 +92,12 @@
     "knowledgePoint": "三位数加减法",
     "stem": "829 + 69 = ?",
     "options": [
-      "898",
       "918",
+      "898",
       "888",
       "908"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "829加69等于898。",
     "difficulty": 1
   },
@@ -110,11 +110,11 @@
     "stem": "725 + 36 = ?",
     "options": [
       "771",
-      "761",
       "781",
+      "761",
       "751"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "725加36等于761。",
     "difficulty": 1
   },
@@ -128,10 +128,10 @@
     "options": [
       "814",
       "834",
-      "824",
-      "844"
+      "844",
+      "824"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "806加18等于824。",
     "difficulty": 1
   },
@@ -177,12 +177,12 @@
     "knowledgePoint": "分数初步认识",
     "stem": "把一个苹果平均分成4份，每份是这个苹果的几分之几？",
     "options": [
-      "四分之一",
       "二分之一",
       "三分之一",
+      "四分之一",
       "四分之三"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "平均分成4份，每份是四分之一。",
     "difficulty": 1
   },
@@ -195,11 +195,11 @@
     "stem": "1天有24小时，8小时是1天的几分之几？",
     "options": [
       "二分之一",
-      "三分之一",
       "四分之一",
-      "六分之一"
+      "六分之一",
+      "三分之一"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "8÷24=1/3，是三分之一。",
     "difficulty": 1
   },
@@ -211,12 +211,12 @@
     "knowledgePoint": "表内乘除法",
     "stem": "546 ÷ 6 = ?",
     "options": [
+      "91",
       "93",
       "89",
-      "95",
-      "91"
+      "95"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "546除以6等于91。",
     "difficulty": 2
   },
@@ -229,11 +229,11 @@
     "stem": "159 ÷ 3 = ?",
     "options": [
       "55",
+      "53",
       "57",
-      "51",
-      "53"
+      "51"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "159除以3等于53。",
     "difficulty": 2
   },
@@ -247,10 +247,10 @@
     "options": [
       "90",
       "86",
-      "92",
-      "88"
+      "88",
+      "92"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "616除以7等于88。",
     "difficulty": 2
   },
@@ -264,10 +264,10 @@
     "options": [
       "92",
       "88",
-      "90",
-      "94"
+      "94",
+      "90"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "810除以9等于90。",
     "difficulty": 2
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "表内乘除法",
     "stem": "204 ÷ 4 = ?",
     "options": [
+      "51",
       "49",
       "55",
-      "53",
-      "51"
+      "53"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "204除以4等于51。",
     "difficulty": 2
   },
@@ -297,11 +297,11 @@
     "stem": "88 ÷ 4 = ?",
     "options": [
       "20",
-      "24",
       "22",
+      "24",
       "26"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "88除以4等于22。",
     "difficulty": 2
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "周长与面积初步",
     "stem": "正方形的边长是6厘米，它的周长是多少厘米？",
     "options": [
-      "24",
       "28",
       "22",
+      "24",
       "26"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "正方形周长=边长×4，6×4=24厘米。",
     "difficulty": 3
   },
@@ -332,10 +332,10 @@
     "options": [
       "30",
       "34",
-      "32",
-      "36"
+      "36",
+      "32"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "正方形周长=边长×4，8×4=32厘米。",
     "difficulty": 3
   }

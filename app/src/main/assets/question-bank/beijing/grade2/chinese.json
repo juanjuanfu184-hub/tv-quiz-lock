@@ -42,11 +42,11 @@
     "stem": "“美丽”的近义词是？",
     "options": [
       "丑陋",
-      "漂亮",
       "难看",
+      "漂亮",
       "安静"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "“美丽”的近义词是“漂亮”。",
     "difficulty": 1
   },
@@ -60,10 +60,10 @@
     "options": [
       "句号",
       "逗号",
-      "问号",
-      "顿号"
+      "顿号",
+      "问号"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "疑问句句末用问号。",
     "difficulty": 1
   },
@@ -75,12 +75,12 @@
     "knowledgePoint": "词语搭配与近义词",
     "stem": "“一（ ）红花”填什么量词？",
     "options": [
-      "条",
       "朵",
+      "条",
       "只",
       "头"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“一朵红花”是正确搭配。",
     "difficulty": 2
   },
@@ -93,11 +93,11 @@
     "stem": "“欲穷千里目”的下一句是？",
     "options": [
       "白日依山尽",
-      "黄河入海流",
       "更上一层楼",
+      "黄河入海流",
       "处处闻啼鸟"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "《登鹳雀楼》：欲穷千里目，更上一层楼。",
     "difficulty": 2
   },
@@ -109,12 +109,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "“春眠不觉晓”的下一句是？",
     "options": [
-      "处处闻啼鸟",
       "夜来风雨声",
       "花落知多少",
+      "处处闻啼鸟",
       "白日依山尽"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "《春晓》：春眠不觉晓，处处闻啼鸟。",
     "difficulty": 1
   },
@@ -127,11 +127,11 @@
     "stem": "“大”的反义词是？",
     "options": [
       "多",
-      "小",
       "高",
-      "长"
+      "长",
+      "小"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“大”的反义词是“小”。",
     "difficulty": 1
   },
@@ -143,12 +143,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "《春晓》的作者是？",
     "options": [
+      "孟浩然",
       "李白",
       "杜甫",
-      "孟浩然",
       "王维"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "《春晓》是孟浩然的诗。",
     "difficulty": 2
   },
@@ -160,12 +160,12 @@
     "knowledgePoint": "拼音与多音字",
     "stem": "“长”在“长短”中读？",
     "options": [
-      "cháng",
       "zhǎng",
+      "cháng",
       "chàng",
       "zhang"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "“长短”的“长”读 cháng。",
     "difficulty": 1
   },
@@ -194,12 +194,12 @@
     "knowledgePoint": "词语搭配与近义词",
     "stem": "北京的“胡同”指的是什么？",
     "options": [
-      "小巷子",
       "大马路",
       "高楼",
-      "广场"
+      "广场",
+      "小巷子"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "胡同是北京特有的小巷子。",
     "difficulty": 1
   },
@@ -209,7 +209,7 @@
     "grade": 2,
     "subject": "chinese",
     "knowledgePoint": "词语搭配与近义词",
-    "stem": "“故宫”的近义词说法是？",
+    "stem": "“故宫”的别称是？",
     "options": [
       "紫禁城",
       "颐和园",
@@ -217,7 +217,7 @@
       "长城"
     ],
     "answerIndex": 0,
-    "explanation": "故宫又叫紫禁城。",
+    "explanation": "故宫又称紫禁城。",
     "difficulty": 2
   },
   {
@@ -245,12 +245,12 @@
     "knowledgePoint": "词语搭配与近义词",
     "stem": "“一（ ）小河”填什么量词？",
     "options": [
-      "条",
       "只",
       "个",
+      "条",
       "朵"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“一条小河”是正确搭配。",
     "difficulty": 2
   },
@@ -263,11 +263,11 @@
     "stem": "一句话说完，应该用什么标点？",
     "options": [
       "逗号",
-      "句号",
       "问号",
-      "感叹号"
+      "感叹号",
+      "句号"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "陈述句句末用句号。",
     "difficulty": 1
   },
@@ -279,12 +279,12 @@
     "knowledgePoint": "拼音与多音字",
     "stem": "“都”在“首都北京”中读？",
     "options": [
-      "dōu",
       "dū",
+      "dōu",
       "dú",
       "dù"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "“首都”的“都”读 dū。",
     "difficulty": 1
   },
@@ -296,12 +296,12 @@
     "knowledgePoint": "古诗《春晓》《登鹳雀楼》",
     "stem": "“白日依山尽”中的“白日”指什么？",
     "options": [
-      "太阳",
       "月亮",
+      "太阳",
       "星星",
       "灯光"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "“白日”指太阳。",
     "difficulty": 1
   },
@@ -313,12 +313,12 @@
     "knowledgePoint": "拼音与多音字",
     "stem": "“长城”的“长”读？",
     "options": [
-      "cháng",
       "zhǎng",
       "chàng",
+      "cháng",
       "zhang"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "“长城”的“长”读 cháng。",
     "difficulty": 3
   },
@@ -331,11 +331,11 @@
     "stem": "“乐”在“快乐”中读？",
     "options": [
       "yuè",
-      "lè",
       "yào",
-      "lào"
+      "lào",
+      "lè"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "“快乐”的“乐”读 lè。",
     "difficulty": 1
   }
