@@ -144,5 +144,15 @@
         <receiver
             android:name=".receiver.LockAlarmReceiver"
             android:exported="false" />
-    </application>
+        <service android:name=".trigger.QuizDreamService" android:label="电视答题锁" android:exported="true" android:permission="android.permission.BIND_DREAM_SERVICE">
+            <intent-filter><action android:name="android.service.dreams.DreamService" /></intent-filter>
+        </service>
+        <service android:name=".trigger.QuizWallpaperService" android:label="电视答题锁" android:exported="true" android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter><action android:name="android.service.wallpaper.WallpaperService" /></intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper" />
+        </service>
+        <service android:name=".trigger.QuizNotificationListener" android:label="电视答题锁" android:exported="false" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService" /></intent-filter>
+        </service>
+</application>
 </manifest>
